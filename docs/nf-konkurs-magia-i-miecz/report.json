@@ -2,18 +2,18 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-11-28T16:08:43+01:00",
+  "updatedAt": "2026-11-28T22:10:33+01:00",
   "summary": {
     "stories": 27,
     "authors": 27,
-    "comments": 1188,
-    "substantiveComments": 1077
+    "comments": 1197,
+    "substantiveComments": 1083
   },
   "users": [
     {
       "username": "Szafirowy Smok",
       "submittedStories": 1,
-      "comments": 122,
+      "comments": 124,
       "substantiveComments": 104,
       "ownStoryComments": 33,
       "storiesCommented": 25
@@ -29,10 +29,10 @@
     {
       "username": "Finkla",
       "submittedStories": 1,
-      "comments": 76,
-      "substantiveComments": 69,
+      "comments": 77,
+      "substantiveComments": 70,
       "ownStoryComments": 34,
-      "storiesCommented": 15
+      "storiesCommented": 16
     },
     {
       "username": "bruce",
@@ -45,10 +45,10 @@
     {
       "username": "regulatorzy",
       "submittedStories": 0,
-      "comments": 59,
-      "substantiveComments": 52,
+      "comments": 62,
+      "substantiveComments": 54,
       "ownStoryComments": 0,
-      "storiesCommented": 23
+      "storiesCommented": 24
     },
     {
       "username": "MichaelBullfinch",
@@ -107,6 +107,14 @@
       "storiesCommented": 3
     },
     {
+      "username": "Marszawa",
+      "submittedStories": 1,
+      "comments": 27,
+      "substantiveComments": 25,
+      "ownStoryComments": 10,
+      "storiesCommented": 14
+    },
+    {
       "username": "Zielony_Rycerz",
       "submittedStories": 0,
       "comments": 27,
@@ -121,14 +129,6 @@
       "substantiveComments": 12,
       "ownStoryComments": 9,
       "storiesCommented": 16
-    },
-    {
-      "username": "Marszawa",
-      "submittedStories": 1,
-      "comments": 25,
-      "substantiveComments": 23,
-      "ownStoryComments": 9,
-      "storiesCommented": 13
     },
     {
       "username": "Storm",
@@ -363,20 +363,20 @@
       "storiesCommented": 2
     },
     {
+      "username": "mcharazka",
+      "submittedStories": 1,
+      "comments": 2,
+      "substantiveComments": 2,
+      "ownStoryComments": 2,
+      "storiesCommented": 1
+    },
+    {
       "username": "zygfryd89",
       "submittedStories": 0,
       "comments": 2,
       "substantiveComments": 2,
       "ownStoryComments": 0,
       "storiesCommented": 2
-    },
-    {
-      "username": "mcharazka",
-      "submittedStories": 1,
-      "comments": 1,
-      "substantiveComments": 1,
-      "ownStoryComments": 1,
-      "storiesCommented": 1
     },
     {
       "username": "Caern",
@@ -502,8 +502,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35783",
       "author": "AP",
       "publishedAt": "2026-11-27T10:17+01:00",
-      "comments": 11,
-      "substantiveComments": 9,
+      "comments": 12,
+      "substantiveComments": 10,
       "commenters": [
         {
           "username": "AP",
@@ -529,6 +529,11 @@
           "username": "Hesket",
           "comments": 1,
           "substantiveComments": 1
+        },
+        {
+          "username": "regulatorzy",
+          "comments": 1,
+          "substantiveComments": 1
         }
       ]
     },
@@ -537,13 +542,23 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35832",
       "author": "mcharazka",
       "publishedAt": "2026-11-26T22:50+01:00",
-      "comments": 7,
-      "substantiveComments": 7,
+      "comments": 12,
+      "substantiveComments": 9,
       "commenters": [
         {
           "username": "Szafirowy Smok",
-          "comments": 3,
+          "comments": 5,
           "substantiveComments": 3
+        },
+        {
+          "username": "regulatorzy",
+          "comments": 3,
+          "substantiveComments": 2
+        },
+        {
+          "username": "mcharazka",
+          "comments": 2,
+          "substantiveComments": 2
         },
         {
           "username": "Hesket",
@@ -551,17 +566,7 @@
           "substantiveComments": 1
         },
         {
-          "username": "mcharazka",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
           "username": "OneTwo",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
-          "username": "regulatorzy",
           "comments": 1,
           "substantiveComments": 1
         }
@@ -712,13 +717,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35752",
       "author": "Marszawa",
       "publishedAt": "2026-11-20T11:42+01:00",
-      "comments": 29,
-      "substantiveComments": 25,
+      "comments": 31,
+      "substantiveComments": 27,
       "commenters": [
         {
           "username": "Marszawa",
-          "comments": 9,
-          "substantiveComments": 8
+          "comments": 10,
+          "substantiveComments": 9
         },
         {
           "username": "Ajas",
@@ -757,6 +762,11 @@
         },
         {
           "username": "Darkside",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "Finkla",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -1832,8 +1842,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35707",
       "author": "JolkaK",
       "publishedAt": "2026-10-28T21:05+01:00",
-      "comments": 41,
-      "substantiveComments": 38,
+      "comments": 42,
+      "substantiveComments": 39,
       "commenters": [
         {
           "username": "JolkaK",
@@ -1892,6 +1902,11 @@
         },
         {
           "username": "GalicyjskiZakapior",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "Marszawa",
           "comments": 1,
           "substantiveComments": 1
         },
