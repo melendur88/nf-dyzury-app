@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "period": "01.11.2026 - 15.12.2026",
-  "updatedAt": "2026-11-27T21:31:48+01:00",
+  "updatedAt": "2026-11-28T21:31:49+01:00",
   "results": [
     {
       "username": "Ambush",
@@ -64,10 +64,10 @@
         "sroda",
         "sobota"
       ],
-      "eligible": 10,
+      "eligible": 11,
       "commented": 10,
       "ownStories": 0,
-      "percentage": 100.0,
+      "percentage": 90.9,
       "passed": true
     },
     {
@@ -130,10 +130,10 @@
       "weekdays": [
         "sobota"
       ],
-      "eligible": 5,
+      "eligible": 6,
       "commented": 5,
       "ownStories": 0,
-      "percentage": 100.0,
+      "percentage": 83.3,
       "passed": true
     },
     {
