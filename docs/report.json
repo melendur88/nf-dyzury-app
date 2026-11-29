@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "period": "01.11.2026 - 15.12.2026",
-  "updatedAt": "2026-11-28T21:31:49+01:00",
+  "updatedAt": "2026-11-29T21:31:55+01:00",
   "results": [
     {
       "username": "Ambush",
@@ -65,9 +65,9 @@
         "sobota"
       ],
       "eligible": 11,
-      "commented": 10,
+      "commented": 11,
       "ownStories": 0,
-      "percentage": 90.9,
+      "percentage": 100.0,
       "passed": true
     },
     {
@@ -131,9 +131,9 @@
         "sobota"
       ],
       "eligible": 6,
-      "commented": 5,
+      "commented": 6,
       "ownStories": 0,
-      "percentage": 83.3,
+      "percentage": 100.0,
       "passed": true
     },
     {
