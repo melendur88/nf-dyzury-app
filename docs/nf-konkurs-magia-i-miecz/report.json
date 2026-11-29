@@ -2,19 +2,19 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-11-29T10:14:12+01:00",
+  "updatedAt": "2026-11-29T16:16:07+01:00",
   "summary": {
-    "stories": 27,
-    "authors": 27,
-    "comments": 1203,
-    "substantiveComments": 1089
+    "stories": 28,
+    "authors": 28,
+    "comments": 1210,
+    "substantiveComments": 1094
   },
   "users": [
     {
       "username": "Szafirowy Smok",
       "submittedStories": 1,
-      "comments": 124,
-      "substantiveComments": 104,
+      "comments": 125,
+      "substantiveComments": 105,
       "ownStoryComments": 33,
       "storiesCommented": 25
     },
@@ -37,7 +37,7 @@
     {
       "username": "bruce",
       "submittedStories": 0,
-      "comments": 65,
+      "comments": 66,
       "substantiveComments": 57,
       "ownStoryComments": 0,
       "storiesCommented": 18
@@ -45,8 +45,8 @@
     {
       "username": "regulatorzy",
       "submittedStories": 0,
-      "comments": 62,
-      "substantiveComments": 54,
+      "comments": 63,
+      "substantiveComments": 55,
       "ownStoryComments": 0,
       "storiesCommented": 24
     },
@@ -85,10 +85,10 @@
     {
       "username": "OneTwo",
       "submittedStories": 1,
-      "comments": 40,
-      "substantiveComments": 39,
+      "comments": 41,
+      "substantiveComments": 40,
       "ownStoryComments": 13,
-      "storiesCommented": 24
+      "storiesCommented": 25
     },
     {
       "username": "barniusz",
@@ -205,10 +205,10 @@
     {
       "username": "Darkside",
       "submittedStories": 0,
-      "comments": 16,
-      "substantiveComments": 16,
+      "comments": 17,
+      "substantiveComments": 17,
       "ownStoryComments": 0,
-      "storiesCommented": 13
+      "storiesCommented": 14
     },
     {
       "username": "Robert Raks",
@@ -217,6 +217,14 @@
       "substantiveComments": 16,
       "ownStoryComments": 0,
       "storiesCommented": 14
+    },
+    {
+      "username": "BioHazard",
+      "submittedStories": 1,
+      "comments": 14,
+      "substantiveComments": 14,
+      "ownStoryComments": 7,
+      "storiesCommented": 8
     },
     {
       "username": "CZARNA2",
@@ -241,14 +249,6 @@
       "substantiveComments": 14,
       "ownStoryComments": 0,
       "storiesCommented": 13
-    },
-    {
-      "username": "BioHazard",
-      "submittedStories": 1,
-      "comments": 13,
-      "substantiveComments": 13,
-      "ownStoryComments": 6,
-      "storiesCommented": 8
     },
     {
       "username": "Tarnina",
@@ -387,6 +387,14 @@
       "storiesCommented": 2
     },
     {
+      "username": "Anet",
+      "submittedStories": 0,
+      "comments": 1,
+      "substantiveComments": 0,
+      "ownStoryComments": 0,
+      "storiesCommented": 1
+    },
+    {
       "username": "Caern",
       "submittedStories": 0,
       "comments": 1,
@@ -459,6 +467,14 @@
       "storiesCommented": 1
     },
     {
+      "username": "MeridaHolmes",
+      "submittedStories": 1,
+      "comments": 0,
+      "substantiveComments": 0,
+      "ownStoryComments": 0,
+      "storiesCommented": 0
+    },
+    {
       "username": "mszop",
       "submittedStories": 1,
       "comments": 0,
@@ -469,16 +485,25 @@
   ],
   "stories": [
     {
+      "title": "Bractwo Spętanych Żywiołów",
+      "url": "https://www.fantastyka.pl/opowiadania/pokaz/35851",
+      "author": "MeridaHolmes",
+      "publishedAt": "2026-11-29T14:07+01:00",
+      "comments": 0,
+      "substantiveComments": 0,
+      "commenters": []
+    },
+    {
       "title": "Co przyniesie jutro?",
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35846",
       "author": "ManeTekelFares",
       "publishedAt": "2026-11-28T13:46+01:00",
-      "comments": 5,
-      "substantiveComments": 5,
+      "comments": 7,
+      "substantiveComments": 6,
       "commenters": [
         {
           "username": "bruce",
-          "comments": 2,
+          "comments": 3,
           "substantiveComments": 2
         },
         {
@@ -490,6 +515,11 @@
           "username": "dawidiq150",
           "comments": 1,
           "substantiveComments": 1
+        },
+        {
+          "username": "OneTwo",
+          "comments": 1,
+          "substantiveComments": 1
         }
       ]
     },
@@ -498,9 +528,15 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35844",
       "author": "mszop",
       "publishedAt": "2026-11-27T22:32+01:00",
-      "comments": 0,
-      "substantiveComments": 0,
-      "commenters": []
+      "comments": 1,
+      "substantiveComments": 1,
+      "commenters": [
+        {
+          "username": "Darkside",
+          "comments": 1,
+          "substantiveComments": 1
+        }
+      ]
     },
     {
       "title": "Regencja",
@@ -552,23 +588,23 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35832",
       "author": "mcharazka",
       "publishedAt": "2026-11-26T22:50+01:00",
-      "comments": 13,
-      "substantiveComments": 10,
+      "comments": 15,
+      "substantiveComments": 12,
       "commenters": [
         {
           "username": "Szafirowy Smok",
-          "comments": 5,
+          "comments": 6,
+          "substantiveComments": 4
+        },
+        {
+          "username": "regulatorzy",
+          "comments": 4,
           "substantiveComments": 3
         },
         {
           "username": "mcharazka",
           "comments": 3,
           "substantiveComments": 3
-        },
-        {
-          "username": "regulatorzy",
-          "comments": 3,
-          "substantiveComments": 2
         },
         {
           "username": "Hesket",
@@ -812,13 +848,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35800",
       "author": "BioHazard",
       "publishedAt": "2026-11-18T13:56+01:00",
-      "comments": 18,
-      "substantiveComments": 17,
+      "comments": 19,
+      "substantiveComments": 18,
       "commenters": [
         {
           "username": "BioHazard",
-          "comments": 6,
-          "substantiveComments": 6
+          "comments": 7,
+          "substantiveComments": 7
         },
         {
           "username": "regulatorzy",
@@ -872,7 +908,7 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35552",
       "author": "Unfall",
       "publishedAt": "2026-11-16T23:00+01:00",
-      "comments": 19,
+      "comments": 20,
       "substantiveComments": 19,
       "commenters": [
         {
@@ -889,6 +925,11 @@
           "username": "regulatorzy",
           "comments": 2,
           "substantiveComments": 2
+        },
+        {
+          "username": "Anet",
+          "comments": 1,
+          "substantiveComments": 0
         },
         {
           "username": "AP",
