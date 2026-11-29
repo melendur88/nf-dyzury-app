@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-11-29T04:12:21+01:00",
+  "updatedAt": "2026-11-29T10:14:12+01:00",
   "summary": {
     "stories": 27,
     "authors": 27,
-    "comments": 1197,
-    "substantiveComments": 1083
+    "comments": 1203,
+    "substantiveComments": 1089
   },
   "users": [
     {
@@ -37,8 +37,8 @@
     {
       "username": "bruce",
       "submittedStories": 0,
-      "comments": 64,
-      "substantiveComments": 56,
+      "comments": 65,
+      "substantiveComments": 57,
       "ownStoryComments": 0,
       "storiesCommented": 18
     },
@@ -85,10 +85,10 @@
     {
       "username": "OneTwo",
       "submittedStories": 1,
-      "comments": 39,
-      "substantiveComments": 38,
+      "comments": 40,
+      "substantiveComments": 39,
       "ownStoryComments": 13,
-      "storiesCommented": 23
+      "storiesCommented": 24
     },
     {
       "username": "barniusz",
@@ -339,6 +339,22 @@
       "storiesCommented": 4
     },
     {
+      "username": "ManeTekelFares",
+      "submittedStories": 1,
+      "comments": 3,
+      "substantiveComments": 3,
+      "ownStoryComments": 2,
+      "storiesCommented": 2
+    },
+    {
+      "username": "mcharazka",
+      "submittedStories": 1,
+      "comments": 3,
+      "substantiveComments": 3,
+      "ownStoryComments": 3,
+      "storiesCommented": 1
+    },
+    {
       "username": "Grzesiek_W",
       "submittedStories": 0,
       "comments": 3,
@@ -361,14 +377,6 @@
       "substantiveComments": 3,
       "ownStoryComments": 0,
       "storiesCommented": 2
-    },
-    {
-      "username": "mcharazka",
-      "submittedStories": 1,
-      "comments": 2,
-      "substantiveComments": 2,
-      "ownStoryComments": 2,
-      "storiesCommented": 1
     },
     {
       "username": "zygfryd89",
@@ -451,14 +459,6 @@
       "storiesCommented": 1
     },
     {
-      "username": "ManeTekelFares",
-      "submittedStories": 1,
-      "comments": 0,
-      "substantiveComments": 0,
-      "ownStoryComments": 0,
-      "storiesCommented": 0
-    },
-    {
       "username": "mszop",
       "submittedStories": 1,
       "comments": 0,
@@ -473,13 +473,18 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35846",
       "author": "ManeTekelFares",
       "publishedAt": "2026-11-28T13:46+01:00",
-      "comments": 2,
-      "substantiveComments": 2,
+      "comments": 5,
+      "substantiveComments": 5,
       "commenters": [
         {
           "username": "bruce",
-          "comments": 1,
-          "substantiveComments": 1
+          "comments": 2,
+          "substantiveComments": 2
+        },
+        {
+          "username": "ManeTekelFares",
+          "comments": 2,
+          "substantiveComments": 2
         },
         {
           "username": "dawidiq150",
@@ -502,8 +507,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35783",
       "author": "AP",
       "publishedAt": "2026-11-27T10:17+01:00",
-      "comments": 12,
-      "substantiveComments": 10,
+      "comments": 13,
+      "substantiveComments": 11,
       "commenters": [
         {
           "username": "AP",
@@ -531,6 +536,11 @@
           "substantiveComments": 1
         },
         {
+          "username": "OneTwo",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
           "username": "regulatorzy",
           "comments": 1,
           "substantiveComments": 1
@@ -542,8 +552,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35832",
       "author": "mcharazka",
       "publishedAt": "2026-11-26T22:50+01:00",
-      "comments": 12,
-      "substantiveComments": 9,
+      "comments": 13,
+      "substantiveComments": 10,
       "commenters": [
         {
           "username": "Szafirowy Smok",
@@ -551,13 +561,13 @@
           "substantiveComments": 3
         },
         {
-          "username": "regulatorzy",
+          "username": "mcharazka",
           "comments": 3,
-          "substantiveComments": 2
+          "substantiveComments": 3
         },
         {
-          "username": "mcharazka",
-          "comments": 2,
+          "username": "regulatorzy",
+          "comments": 3,
           "substantiveComments": 2
         },
         {
@@ -1427,8 +1437,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35726",
       "author": "CZARNA2",
       "publishedAt": "2026-11-02T15:54+01:00",
-      "comments": 53,
-      "substantiveComments": 44,
+      "comments": 54,
+      "substantiveComments": 45,
       "commenters": [
         {
           "username": "marzan",
@@ -1512,6 +1522,11 @@
         },
         {
           "username": "jonaszf",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "ManeTekelFares",
           "comments": 1,
           "substantiveComments": 1
         },
