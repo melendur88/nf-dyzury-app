@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-01T16:46:33+01:00",
+  "updatedAt": "2026-12-01T22:48:48+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1262,
-    "substantiveComments": 1141
+    "comments": 1270,
+    "substantiveComments": 1147
   },
   "users": [
     {
@@ -21,10 +21,10 @@
     {
       "username": "marzan",
       "submittedStories": 1,
-      "comments": 114,
-      "substantiveComments": 111,
+      "comments": 116,
+      "substantiveComments": 113,
       "ownStoryComments": 31,
-      "storiesCommented": 27
+      "storiesCommented": 28
     },
     {
       "username": "Finkla",
@@ -45,10 +45,10 @@
     {
       "username": "regulatorzy",
       "submittedStories": 0,
-      "comments": 65,
-      "substantiveComments": 57,
+      "comments": 66,
+      "substantiveComments": 58,
       "ownStoryComments": 0,
-      "storiesCommented": 25
+      "storiesCommented": 26
     },
     {
       "username": "MichaelBullfinch",
@@ -69,8 +69,8 @@
     {
       "username": "beeeecki",
       "submittedStories": 1,
-      "comments": 48,
-      "substantiveComments": 45,
+      "comments": 49,
+      "substantiveComments": 46,
       "ownStoryComments": 29,
       "storiesCommented": 10
     },
@@ -123,6 +123,14 @@
       "storiesCommented": 13
     },
     {
+      "username": "AP",
+      "submittedStories": 1,
+      "comments": 26,
+      "substantiveComments": 24,
+      "ownStoryComments": 9,
+      "storiesCommented": 12
+    },
+    {
       "username": "melendur88",
       "submittedStories": 1,
       "comments": 26,
@@ -136,14 +144,6 @@
       "comments": 25,
       "substantiveComments": 24,
       "ownStoryComments": 13,
-      "storiesCommented": 12
-    },
-    {
-      "username": "AP",
-      "submittedStories": 1,
-      "comments": 24,
-      "substantiveComments": 23,
-      "ownStoryComments": 7,
       "storiesCommented": 12
     },
     {
@@ -165,10 +165,10 @@
     {
       "username": "Sanderka",
       "submittedStories": 1,
-      "comments": 21,
-      "substantiveComments": 20,
+      "comments": 22,
+      "substantiveComments": 21,
       "ownStoryComments": 9,
-      "storiesCommented": 11
+      "storiesCommented": 12
     },
     {
       "username": "OldGuard",
@@ -219,6 +219,14 @@
       "storiesCommented": 14
     },
     {
+      "username": "Tarnina",
+      "submittedStories": 0,
+      "comments": 16,
+      "substantiveComments": 14,
+      "ownStoryComments": 0,
+      "storiesCommented": 2
+    },
+    {
       "username": "BioHazard",
       "submittedStories": 1,
       "comments": 15,
@@ -233,14 +241,6 @@
       "substantiveComments": 15,
       "ownStoryComments": 0,
       "storiesCommented": 14
-    },
-    {
-      "username": "Tarnina",
-      "submittedStories": 0,
-      "comments": 15,
-      "substantiveComments": 14,
-      "ownStoryComments": 0,
-      "storiesCommented": 2
     },
     {
       "username": "CZARNA2",
@@ -611,9 +611,15 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35855",
       "author": "Lolainchaos",
       "publishedAt": "2026-11-30T23:04+01:00",
-      "comments": 0,
-      "substantiveComments": 0,
-      "commenters": []
+      "comments": 2,
+      "substantiveComments": 2,
+      "commenters": [
+        {
+          "username": "marzan",
+          "comments": 2,
+          "substantiveComments": 2
+        }
+      ]
     },
     {
       "title": "Instynkt samozachowawczy",
@@ -695,8 +701,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35846",
       "author": "ManeTekelFares",
       "publishedAt": "2026-11-28T13:46+01:00",
-      "comments": 11,
-      "substantiveComments": 10,
+      "comments": 12,
+      "substantiveComments": 11,
       "commenters": [
         {
           "username": "ManeTekelFares",
@@ -720,6 +726,11 @@
         },
         {
           "username": "OneTwo",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "regulatorzy",
           "comments": 1,
           "substantiveComments": 1
         }
@@ -755,13 +766,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35783",
       "author": "AP",
       "publishedAt": "2026-11-27T10:17+01:00",
-      "comments": 18,
-      "substantiveComments": 16,
+      "comments": 20,
+      "substantiveComments": 17,
       "commenters": [
         {
           "username": "AP",
-          "comments": 7,
-          "substantiveComments": 6
+          "comments": 9,
+          "substantiveComments": 7
         },
         {
           "username": "Szafirowy Smok",
@@ -1075,7 +1086,7 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35800",
       "author": "BioHazard",
       "publishedAt": "2026-11-18T13:56+01:00",
-      "comments": 22,
+      "comments": 23,
       "substantiveComments": 21,
       "commenters": [
         {
@@ -1089,12 +1100,12 @@
           "substantiveComments": 2
         },
         {
-          "username": "Szafirowy Smok",
-          "comments": 2,
+          "username": "Tarnina",
+          "comments": 3,
           "substantiveComments": 2
         },
         {
-          "username": "Tarnina",
+          "username": "Szafirowy Smok",
           "comments": 2,
           "substantiveComments": 2
         },
@@ -1455,8 +1466,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35760",
       "author": "barniusz",
       "publishedAt": "2026-11-09T10:41+01:00",
-      "comments": 33,
-      "substantiveComments": 30,
+      "comments": 34,
+      "substantiveComments": 31,
       "commenters": [
         {
           "username": "barniusz",
@@ -1465,6 +1476,11 @@
         },
         {
           "username": "Ajas",
+          "comments": 2,
+          "substantiveComments": 2
+        },
+        {
+          "username": "beeeecki",
           "comments": 2,
           "substantiveComments": 2
         },
@@ -1495,11 +1511,6 @@
         },
         {
           "username": "AP",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
-          "username": "beeeecki",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -1725,8 +1736,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35726",
       "author": "CZARNA2",
       "publishedAt": "2026-11-02T15:54+01:00",
-      "comments": 54,
-      "substantiveComments": 45,
+      "comments": 55,
+      "substantiveComments": 46,
       "commenters": [
         {
           "username": "marzan",
@@ -1830,6 +1841,11 @@
         },
         {
           "username": "regulatorzy",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "Sanderka",
           "comments": 1,
           "substantiveComments": 1
         },
