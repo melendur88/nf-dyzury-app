@@ -1,17 +1,17 @@
 {
   "month": "2026-11",
   "period": "01.11.2026 - 15.12.2026",
-  "updatedAt": "2026-11-30T21:31:52+01:00",
+  "updatedAt": "2026-12-01T21:31:59+01:00",
   "results": [
     {
       "username": "Ambush",
       "weekdays": [
         "poniedzialek"
       ],
-      "eligible": 4,
+      "eligible": 5,
       "commented": 3,
       "ownStories": 0,
-      "percentage": 75.0,
+      "percentage": 60.0,
       "passed": true
     },
     {
@@ -19,11 +19,11 @@
       "weekdays": [
         "poniedzialek"
       ],
-      "eligible": 4,
-      "commented": 1,
+      "eligible": 5,
+      "commented": 3,
       "ownStories": 0,
-      "percentage": 25.0,
-      "passed": false
+      "percentage": 60.0,
+      "passed": true
     },
     {
       "username": "zygfryd89",
