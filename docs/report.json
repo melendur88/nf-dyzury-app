@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "period": "01.11.2026 - 15.12.2026",
-  "updatedAt": "2026-12-01T21:31:59+01:00",
+  "updatedAt": "2026-12-02T21:32:04+01:00",
   "results": [
     {
       "username": "Ambush",
@@ -20,9 +20,9 @@
         "poniedzialek"
       ],
       "eligible": 5,
-      "commented": 3,
+      "commented": 4,
       "ownStories": 0,
-      "percentage": 60.0,
+      "percentage": 80.0,
       "passed": true
     },
     {
