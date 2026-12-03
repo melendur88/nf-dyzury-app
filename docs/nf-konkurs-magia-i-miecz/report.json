@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-03T17:04:19+01:00",
+  "updatedAt": "2026-12-03T23:06:34+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1361,
-    "substantiveComments": 1226
+    "comments": 1368,
+    "substantiveComments": 1233
   },
   "users": [
     {
@@ -21,26 +21,26 @@
     {
       "username": "marzan",
       "submittedStories": 1,
-      "comments": 125,
-      "substantiveComments": 121,
+      "comments": 126,
+      "substantiveComments": 122,
       "ownStoryComments": 35,
       "storiesCommented": 29
     },
     {
       "username": "Finkla",
       "submittedStories": 1,
-      "comments": 78,
-      "substantiveComments": 70,
+      "comments": 79,
+      "substantiveComments": 71,
       "ownStoryComments": 34,
-      "storiesCommented": 16
+      "storiesCommented": 17
     },
     {
       "username": "regulatorzy",
       "submittedStories": 0,
-      "comments": 72,
-      "substantiveComments": 64,
+      "comments": 73,
+      "substantiveComments": 65,
       "ownStoryComments": 0,
-      "storiesCommented": 29
+      "storiesCommented": 30
     },
     {
       "username": "bruce",
@@ -117,10 +117,10 @@
     {
       "username": "Marszawa",
       "submittedStories": 1,
-      "comments": 28,
-      "substantiveComments": 26,
-      "ownStoryComments": 11,
-      "storiesCommented": 14
+      "comments": 30,
+      "substantiveComments": 28,
+      "ownStoryComments": 12,
+      "storiesCommented": 15
     },
     {
       "username": "Zielony_Rycerz",
@@ -141,10 +141,10 @@
     {
       "username": "GalicyjskiZakapior",
       "submittedStories": 1,
-      "comments": 25,
-      "substantiveComments": 25,
+      "comments": 26,
+      "substantiveComments": 26,
       "ownStoryComments": 12,
-      "storiesCommented": 12
+      "storiesCommented": 13
     },
     {
       "username": "Storm",
@@ -259,20 +259,20 @@
       "storiesCommented": 1
     },
     {
+      "username": "MeridaHolmes",
+      "submittedStories": 1,
+      "comments": 14,
+      "substantiveComments": 14,
+      "ownStoryComments": 5,
+      "storiesCommented": 4
+    },
+    {
       "username": "mitr",
       "submittedStories": 1,
       "comments": 14,
       "substantiveComments": 14,
       "ownStoryComments": 4,
       "storiesCommented": 6
-    },
-    {
-      "username": "MeridaHolmes",
-      "submittedStories": 1,
-      "comments": 13,
-      "substantiveComments": 13,
-      "ownStoryComments": 5,
-      "storiesCommented": 3
     },
     {
       "username": "Paweł_Sawicki",
@@ -647,8 +647,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35855",
       "author": "Lolainchaos",
       "publishedAt": "2026-11-30T23:04+01:00",
-      "comments": 3,
-      "substantiveComments": 3,
+      "comments": 4,
+      "substantiveComments": 4,
       "commenters": [
         {
           "username": "marzan",
@@ -657,6 +657,11 @@
         },
         {
           "username": "Hesket",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "regulatorzy",
           "comments": 1,
           "substantiveComments": 1
         }
@@ -707,8 +712,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 8,
-      "substantiveComments": 8,
+      "comments": 9,
+      "substantiveComments": 9,
       "commenters": [
         {
           "username": "Karplona",
@@ -734,6 +739,11 @@
           "username": "marzan",
           "comments": 1,
           "substantiveComments": 1
+        },
+        {
+          "username": "MeridaHolmes",
+          "comments": 1,
+          "substantiveComments": 1
         }
       ]
     },
@@ -742,13 +752,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35851",
       "author": "MeridaHolmes",
       "publishedAt": "2026-11-29T14:07+01:00",
-      "comments": 16,
-      "substantiveComments": 16,
+      "comments": 17,
+      "substantiveComments": 17,
       "commenters": [
         {
           "username": "marzan",
-          "comments": 5,
-          "substantiveComments": 5
+          "comments": 6,
+          "substantiveComments": 6
         },
         {
           "username": "MeridaHolmes",
@@ -942,8 +952,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35825",
       "author": "Sanderka",
       "publishedAt": "2026-11-21T21:35+01:00",
-      "comments": 25,
-      "substantiveComments": 23,
+      "comments": 27,
+      "substantiveComments": 25,
       "commenters": [
         {
           "username": "Sanderka",
@@ -977,6 +987,16 @@
         },
         {
           "username": "Darkside",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "Finkla",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "Marszawa",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -1082,13 +1102,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35752",
       "author": "Marszawa",
       "publishedAt": "2026-11-20T11:42+01:00",
-      "comments": 33,
-      "substantiveComments": 29,
+      "comments": 35,
+      "substantiveComments": 31,
       "commenters": [
         {
           "username": "Marszawa",
-          "comments": 11,
-          "substantiveComments": 10
+          "comments": 12,
+          "substantiveComments": 11
         },
         {
           "username": "Ajas",
@@ -1132,6 +1152,11 @@
         },
         {
           "username": "Finkla",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "GalicyjskiZakapior",
           "comments": 1,
           "substantiveComments": 1
         },
