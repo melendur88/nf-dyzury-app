@@ -2,19 +2,19 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-03T04:59:43+01:00",
+  "updatedAt": "2026-12-03T11:02:02+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1347,
-    "substantiveComments": 1212
+    "comments": 1355,
+    "substantiveComments": 1220
   },
   "users": [
     {
       "username": "Szafirowy Smok",
       "submittedStories": 1,
-      "comments": 145,
-      "substantiveComments": 124,
+      "comments": 147,
+      "substantiveComments": 126,
       "ownStoryComments": 35,
       "storiesCommented": 34
     },
@@ -37,8 +37,8 @@
     {
       "username": "regulatorzy",
       "submittedStories": 0,
-      "comments": 70,
-      "substantiveComments": 62,
+      "comments": 71,
+      "substantiveComments": 63,
       "ownStoryComments": 0,
       "storiesCommented": 28
     },
@@ -77,9 +77,9 @@
     {
       "username": "OneTwo",
       "submittedStories": 1,
-      "comments": 43,
-      "substantiveComments": 42,
-      "ownStoryComments": 13,
+      "comments": 45,
+      "substantiveComments": 44,
+      "ownStoryComments": 14,
       "storiesCommented": 27
     },
     {
@@ -181,9 +181,9 @@
     {
       "username": "JolkaK",
       "submittedStories": 1,
-      "comments": 20,
-      "substantiveComments": 20,
-      "ownStoryComments": 12,
+      "comments": 21,
+      "substantiveComments": 21,
+      "ownStoryComments": 13,
       "storiesCommented": 8
     },
     {
@@ -261,9 +261,9 @@
     {
       "username": "mitr",
       "submittedStories": 1,
-      "comments": 13,
-      "substantiveComments": 13,
-      "ownStoryComments": 3,
+      "comments": 14,
+      "substantiveComments": 14,
+      "ownStoryComments": 4,
       "storiesCommented": 6
     },
     {
@@ -283,20 +283,20 @@
       "storiesCommented": 6
     },
     {
+      "username": "MeridaHolmes",
+      "submittedStories": 1,
+      "comments": 11,
+      "substantiveComments": 11,
+      "ownStoryComments": 4,
+      "storiesCommented": 3
+    },
+    {
       "username": "Ślimak Zagłady",
       "submittedStories": 0,
       "comments": 11,
       "substantiveComments": 11,
       "ownStoryComments": 0,
       "storiesCommented": 6
-    },
-    {
-      "username": "MeridaHolmes",
-      "submittedStories": 1,
-      "comments": 10,
-      "substantiveComments": 10,
-      "ownStoryComments": 4,
-      "storiesCommented": 3
     },
     {
       "username": "freki",
@@ -597,8 +597,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35856",
       "author": "Sagitt",
       "publishedAt": "2026-11-30T23:59+01:00",
-      "comments": 9,
-      "substantiveComments": 9,
+      "comments": 10,
+      "substantiveComments": 10,
       "commenters": [
         {
           "username": "Sagitt",
@@ -612,8 +612,8 @@
         },
         {
           "username": "OneTwo",
-          "comments": 1,
-          "substantiveComments": 1
+          "comments": 2,
+          "substantiveComments": 2
         }
       ]
     },
@@ -622,18 +622,18 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35769",
       "author": "mitr",
       "publishedAt": "2026-11-30T23:55+01:00",
-      "comments": 7,
-      "substantiveComments": 7,
+      "comments": 9,
+      "substantiveComments": 9,
       "commenters": [
         {
           "username": "mitr",
-          "comments": 3,
-          "substantiveComments": 3
+          "comments": 4,
+          "substantiveComments": 4
         },
         {
           "username": "Szafirowy Smok",
-          "comments": 3,
-          "substantiveComments": 3
+          "comments": 4,
+          "substantiveComments": 4
         },
         {
           "username": "Hesket",
@@ -667,8 +667,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35853",
       "author": "ac",
       "publishedAt": "2026-11-30T20:59+01:00",
-      "comments": 11,
-      "substantiveComments": 10,
+      "comments": 12,
+      "substantiveComments": 11,
       "commenters": [
         {
           "username": "ac",
@@ -676,12 +676,12 @@
           "substantiveComments": 4
         },
         {
-          "username": "barniusz",
-          "comments": 2,
-          "substantiveComments": 2
+          "username": "Szafirowy Smok",
+          "comments": 3,
+          "substantiveComments": 3
         },
         {
-          "username": "Szafirowy Smok",
+          "username": "barniusz",
           "comments": 2,
           "substantiveComments": 2
         },
@@ -702,11 +702,16 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 6,
-      "substantiveComments": 6,
+      "comments": 7,
+      "substantiveComments": 7,
       "commenters": [
         {
           "username": "Karplona",
+          "comments": 2,
+          "substantiveComments": 2
+        },
+        {
+          "username": "regulatorzy",
           "comments": 2,
           "substantiveComments": 2
         },
@@ -717,11 +722,6 @@
         },
         {
           "username": "Hesket",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
-          "username": "regulatorzy",
           "comments": 1,
           "substantiveComments": 1
         }
@@ -1757,13 +1757,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35663",
       "author": "OneTwo",
       "publishedAt": "2026-11-06T18:58+01:00",
-      "comments": 52,
-      "substantiveComments": 46,
+      "comments": 53,
+      "substantiveComments": 47,
       "commenters": [
         {
           "username": "OneTwo",
-          "comments": 13,
-          "substantiveComments": 13
+          "comments": 14,
+          "substantiveComments": 14
         },
         {
           "username": "Szafirowy Smok",
@@ -2302,13 +2302,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35707",
       "author": "JolkaK",
       "publishedAt": "2026-10-28T21:05+01:00",
-      "comments": 42,
-      "substantiveComments": 39,
+      "comments": 43,
+      "substantiveComments": 40,
       "commenters": [
         {
           "username": "JolkaK",
-          "comments": 12,
-          "substantiveComments": 12
+          "comments": 13,
+          "substantiveComments": 13
         },
         {
           "username": "marzan",
@@ -3297,8 +3297,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35638",
       "author": "marzan",
       "publishedAt": "2026-10-16T00:02+02:00",
-      "comments": 91,
-      "substantiveComments": 87,
+      "comments": 92,
+      "substantiveComments": 88,
       "commenters": [
         {
           "username": "marzan",
@@ -3317,8 +3317,8 @@
         },
         {
           "username": "MeridaHolmes",
-          "comments": 4,
-          "substantiveComments": 4
+          "comments": 5,
+          "substantiveComments": 5
         },
         {
           "username": "Paweł_Sawicki",
