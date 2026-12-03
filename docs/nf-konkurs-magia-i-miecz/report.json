@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-03T11:02:02+01:00",
+  "updatedAt": "2026-12-03T17:04:19+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1355,
-    "substantiveComments": 1220
+    "comments": 1361,
+    "substantiveComments": 1226
   },
   "users": [
     {
@@ -21,10 +21,10 @@
     {
       "username": "marzan",
       "submittedStories": 1,
-      "comments": 123,
-      "substantiveComments": 119,
-      "ownStoryComments": 34,
-      "storiesCommented": 28
+      "comments": 125,
+      "substantiveComments": 121,
+      "ownStoryComments": 35,
+      "storiesCommented": 29
     },
     {
       "username": "Finkla",
@@ -37,10 +37,10 @@
     {
       "username": "regulatorzy",
       "submittedStories": 0,
-      "comments": 71,
-      "substantiveComments": 63,
+      "comments": 72,
+      "substantiveComments": 64,
       "ownStoryComments": 0,
-      "storiesCommented": 28
+      "storiesCommented": 29
     },
     {
       "username": "bruce",
@@ -267,6 +267,14 @@
       "storiesCommented": 6
     },
     {
+      "username": "MeridaHolmes",
+      "submittedStories": 1,
+      "comments": 13,
+      "substantiveComments": 13,
+      "ownStoryComments": 5,
+      "storiesCommented": 3
+    },
+    {
       "username": "Paweł_Sawicki",
       "submittedStories": 0,
       "comments": 12,
@@ -281,14 +289,6 @@
       "substantiveComments": 10,
       "ownStoryComments": 5,
       "storiesCommented": 6
-    },
-    {
-      "username": "MeridaHolmes",
-      "submittedStories": 1,
-      "comments": 11,
-      "substantiveComments": 11,
-      "ownStoryComments": 4,
-      "storiesCommented": 3
     },
     {
       "username": "Ślimak Zagłady",
@@ -331,6 +331,14 @@
       "storiesCommented": 1
     },
     {
+      "username": "Unfall",
+      "submittedStories": 1,
+      "comments": 6,
+      "substantiveComments": 6,
+      "ownStoryComments": 5,
+      "storiesCommented": 2
+    },
+    {
       "username": "Ambush",
       "submittedStories": 0,
       "comments": 6,
@@ -353,14 +361,6 @@
       "substantiveComments": 5,
       "ownStoryComments": 5,
       "storiesCommented": 1
-    },
-    {
-      "username": "Unfall",
-      "submittedStories": 1,
-      "comments": 5,
-      "substantiveComments": 5,
-      "ownStoryComments": 4,
-      "storiesCommented": 2
     },
     {
       "username": "nul",
@@ -667,8 +667,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35853",
       "author": "ac",
       "publishedAt": "2026-11-30T20:59+01:00",
-      "comments": 12,
-      "substantiveComments": 11,
+      "comments": 13,
+      "substantiveComments": 12,
       "commenters": [
         {
           "username": "ac",
@@ -694,6 +694,11 @@
           "username": "marzan",
           "comments": 1,
           "substantiveComments": 1
+        },
+        {
+          "username": "regulatorzy",
+          "comments": 1,
+          "substantiveComments": 1
         }
       ]
     },
@@ -702,8 +707,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 7,
-      "substantiveComments": 7,
+      "comments": 8,
+      "substantiveComments": 8,
       "commenters": [
         {
           "username": "Karplona",
@@ -724,6 +729,11 @@
           "username": "Hesket",
           "comments": 1,
           "substantiveComments": 1
+        },
+        {
+          "username": "marzan",
+          "comments": 1,
+          "substantiveComments": 1
         }
       ]
     },
@@ -732,8 +742,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35851",
       "author": "MeridaHolmes",
       "publishedAt": "2026-11-29T14:07+01:00",
-      "comments": 15,
-      "substantiveComments": 15,
+      "comments": 16,
+      "substantiveComments": 16,
       "commenters": [
         {
           "username": "marzan",
@@ -742,8 +752,8 @@
         },
         {
           "username": "MeridaHolmes",
-          "comments": 4,
-          "substantiveComments": 4
+          "comments": 5,
+          "substantiveComments": 5
         },
         {
           "username": "regulatorzy",
@@ -1227,13 +1237,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35552",
       "author": "Unfall",
       "publishedAt": "2026-11-16T23:00+01:00",
-      "comments": 25,
-      "substantiveComments": 21,
+      "comments": 26,
+      "substantiveComments": 22,
       "commenters": [
         {
           "username": "Unfall",
-          "comments": 4,
-          "substantiveComments": 4
+          "comments": 5,
+          "substantiveComments": 5
         },
         {
           "username": "Szafirowy Smok",
@@ -3297,13 +3307,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35638",
       "author": "marzan",
       "publishedAt": "2026-10-16T00:02+02:00",
-      "comments": 92,
-      "substantiveComments": 88,
+      "comments": 94,
+      "substantiveComments": 90,
       "commenters": [
         {
           "username": "marzan",
-          "comments": 34,
-          "substantiveComments": 34
+          "comments": 35,
+          "substantiveComments": 35
         },
         {
           "username": "Szafirowy Smok",
@@ -3311,13 +3321,13 @@
           "substantiveComments": 9
         },
         {
-          "username": "regulatorzy",
+          "username": "MeridaHolmes",
           "comments": 6,
-          "substantiveComments": 5
+          "substantiveComments": 6
         },
         {
-          "username": "MeridaHolmes",
-          "comments": 5,
+          "username": "regulatorzy",
+          "comments": 6,
           "substantiveComments": 5
         },
         {
