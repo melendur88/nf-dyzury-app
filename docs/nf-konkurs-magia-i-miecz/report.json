@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-03T23:06:34+01:00",
+  "updatedAt": "2026-12-04T05:08:39+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1368,
-    "substantiveComments": 1233
+    "comments": 1372,
+    "substantiveComments": 1236
   },
   "users": [
     {
@@ -21,8 +21,8 @@
     {
       "username": "marzan",
       "submittedStories": 1,
-      "comments": 126,
-      "substantiveComments": 122,
+      "comments": 127,
+      "substantiveComments": 123,
       "ownStoryComments": 35,
       "storiesCommented": 29
     },
@@ -123,6 +123,14 @@
       "storiesCommented": 15
     },
     {
+      "username": "GalicyjskiZakapior",
+      "submittedStories": 1,
+      "comments": 28,
+      "substantiveComments": 27,
+      "ownStoryComments": 13,
+      "storiesCommented": 14
+    },
+    {
       "username": "Zielony_Rycerz",
       "submittedStories": 0,
       "comments": 27,
@@ -137,14 +145,6 @@
       "substantiveComments": 24,
       "ownStoryComments": 9,
       "storiesCommented": 12
-    },
-    {
-      "username": "GalicyjskiZakapior",
-      "submittedStories": 1,
-      "comments": 26,
-      "substantiveComments": 26,
-      "ownStoryComments": 12,
-      "storiesCommented": 13
     },
     {
       "username": "Storm",
@@ -307,19 +307,19 @@
       "storiesCommented": 7
     },
     {
+      "username": "Sagitt",
+      "submittedStories": 1,
+      "comments": 8,
+      "substantiveComments": 8,
+      "ownStoryComments": 4,
+      "storiesCommented": 4
+    },
+    {
       "username": "ManeTekelFares",
       "submittedStories": 1,
       "comments": 7,
       "substantiveComments": 7,
       "ownStoryComments": 5,
-      "storiesCommented": 3
-    },
-    {
-      "username": "Sagitt",
-      "submittedStories": 1,
-      "comments": 7,
-      "substantiveComments": 7,
-      "ownStoryComments": 4,
       "storiesCommented": 3
     },
     {
@@ -567,8 +567,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35858",
       "author": "Asant297",
       "publishedAt": "2026-11-30T23:59+01:00",
-      "comments": 11,
-      "substantiveComments": 9,
+      "comments": 12,
+      "substantiveComments": 10,
       "commenters": [
         {
           "username": "Asant297",
@@ -577,8 +577,8 @@
         },
         {
           "username": "marzan",
-          "comments": 3,
-          "substantiveComments": 2
+          "comments": 4,
+          "substantiveComments": 3
         },
         {
           "username": "Sagitt",
@@ -1012,8 +1012,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35810",
       "author": "Finkla",
       "publishedAt": "2026-11-20T15:14+01:00",
-      "comments": 76,
-      "substantiveComments": 72,
+      "comments": 77,
+      "substantiveComments": 73,
       "commenters": [
         {
           "username": "Finkla",
@@ -1067,6 +1067,11 @@
         },
         {
           "username": "BioHazard",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "GalicyjskiZakapior",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -1262,8 +1267,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35552",
       "author": "Unfall",
       "publishedAt": "2026-11-16T23:00+01:00",
-      "comments": 26,
-      "substantiveComments": 22,
+      "comments": 27,
+      "substantiveComments": 23,
       "commenters": [
         {
           "username": "Unfall",
@@ -1339,6 +1344,11 @@
           "username": "OldGuard",
           "comments": 1,
           "substantiveComments": 0
+        },
+        {
+          "username": "Sagitt",
+          "comments": 1,
+          "substantiveComments": 1
         },
         {
           "username": "Sanderka",
@@ -1507,12 +1517,12 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35770",
       "author": "GalicyjskiZakapior",
       "publishedAt": "2026-11-14T14:58+01:00",
-      "comments": 36,
+      "comments": 37,
       "substantiveComments": 34,
       "commenters": [
         {
           "username": "GalicyjskiZakapior",
-          "comments": 12,
+          "comments": 13,
           "substantiveComments": 12
         },
         {
