@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-05T11:19:46+01:00",
+  "updatedAt": "2026-12-05T17:21:59+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1415,
-    "substantiveComments": 1273
+    "comments": 1423,
+    "substantiveComments": 1281
   },
   "users": [
     {
@@ -21,8 +21,8 @@
     {
       "username": "marzan",
       "submittedStories": 1,
-      "comments": 133,
-      "substantiveComments": 129,
+      "comments": 134,
+      "substantiveComments": 130,
       "ownStoryComments": 35,
       "storiesCommented": 29
     },
@@ -37,10 +37,10 @@
     {
       "username": "regulatorzy",
       "submittedStories": 0,
-      "comments": 76,
-      "substantiveComments": 67,
+      "comments": 79,
+      "substantiveComments": 70,
       "ownStoryComments": 0,
-      "storiesCommented": 31
+      "storiesCommented": 32
     },
     {
       "username": "bruce",
@@ -59,20 +59,20 @@
       "storiesCommented": 13
     },
     {
+      "username": "beeeecki",
+      "submittedStories": 1,
+      "comments": 54,
+      "substantiveComments": 51,
+      "ownStoryComments": 31,
+      "storiesCommented": 12
+    },
+    {
       "username": "Bardjaskier",
       "submittedStories": 1,
       "comments": 53,
       "substantiveComments": 43,
       "ownStoryComments": 36,
       "storiesCommented": 8
-    },
-    {
-      "username": "beeeecki",
-      "submittedStories": 1,
-      "comments": 51,
-      "substantiveComments": 48,
-      "ownStoryComments": 30,
-      "storiesCommented": 11
     },
     {
       "username": "OneTwo",
@@ -443,6 +443,14 @@
       "storiesCommented": 1
     },
     {
+      "username": "Dawid M. Jakubek",
+      "submittedStories": 0,
+      "comments": 1,
+      "substantiveComments": 1,
+      "ownStoryComments": 0,
+      "storiesCommented": 1
+    },
+    {
       "username": "Grzesiek12",
       "submittedStories": 0,
       "comments": 1,
@@ -605,8 +613,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35856",
       "author": "Sagitt",
       "publishedAt": "2026-11-30T23:59+01:00",
-      "comments": 11,
-      "substantiveComments": 11,
+      "comments": 12,
+      "substantiveComments": 12,
       "commenters": [
         {
           "username": "Sagitt",
@@ -627,6 +635,11 @@
           "username": "Hesket",
           "comments": 1,
           "substantiveComments": 1
+        },
+        {
+          "username": "regulatorzy",
+          "comments": 1,
+          "substantiveComments": 1
         }
       ]
     },
@@ -635,8 +648,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35769",
       "author": "mitr",
       "publishedAt": "2026-11-30T23:55+01:00",
-      "comments": 12,
-      "substantiveComments": 12,
+      "comments": 13,
+      "substantiveComments": 13,
       "commenters": [
         {
           "username": "mitr",
@@ -649,17 +662,17 @@
           "substantiveComments": 4
         },
         {
+          "username": "regulatorzy",
+          "comments": 2,
+          "substantiveComments": 2
+        },
+        {
           "username": "Hesket",
           "comments": 1,
           "substantiveComments": 1
         },
         {
           "username": "OneTwo",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
-          "username": "regulatorzy",
           "comments": 1,
           "substantiveComments": 1
         }
@@ -700,8 +713,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35853",
       "author": "ac",
       "publishedAt": "2026-11-30T20:59+01:00",
-      "comments": 18,
-      "substantiveComments": 16,
+      "comments": 20,
+      "substantiveComments": 18,
       "commenters": [
         {
           "username": "ac",
@@ -725,13 +738,13 @@
         },
         {
           "username": "beeeecki",
-          "comments": 1,
-          "substantiveComments": 1
+          "comments": 2,
+          "substantiveComments": 2
         },
         {
           "username": "marzan",
-          "comments": 1,
-          "substantiveComments": 1
+          "comments": 2,
+          "substantiveComments": 2
         },
         {
           "username": "OneTwo",
@@ -745,8 +758,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 13,
-      "substantiveComments": 13,
+      "comments": 14,
+      "substantiveComments": 14,
       "commenters": [
         {
           "username": "Karplona",
@@ -760,8 +773,8 @@
         },
         {
           "username": "regulatorzy",
-          "comments": 2,
-          "substantiveComments": 2
+          "comments": 3,
+          "substantiveComments": 3
         },
         {
           "username": "Szafirowy Smok",
@@ -955,8 +968,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35832",
       "author": "mcharazka",
       "publishedAt": "2026-11-26T22:50+01:00",
-      "comments": 21,
-      "substantiveComments": 17,
+      "comments": 22,
+      "substantiveComments": 18,
       "commenters": [
         {
           "username": "mcharazka",
@@ -977,6 +990,11 @@
           "username": "marzan",
           "comments": 3,
           "substantiveComments": 3
+        },
+        {
+          "username": "Dawid M. Jakubek",
+          "comments": 1,
+          "substantiveComments": 1
         },
         {
           "username": "Hesket",
@@ -1155,8 +1173,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35752",
       "author": "Marszawa",
       "publishedAt": "2026-11-20T11:42+01:00",
-      "comments": 37,
-      "substantiveComments": 33,
+      "comments": 38,
+      "substantiveComments": 34,
       "commenters": [
         {
           "username": "Marszawa",
@@ -1190,6 +1208,11 @@
         },
         {
           "username": "AP",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "beeeecki",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -2595,13 +2618,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35651",
       "author": "beeeecki",
       "publishedAt": "2026-10-23T14:21+02:00",
-      "comments": 92,
-      "substantiveComments": 85,
+      "comments": 93,
+      "substantiveComments": 86,
       "commenters": [
         {
           "username": "beeeecki",
-          "comments": 30,
-          "substantiveComments": 29
+          "comments": 31,
+          "substantiveComments": 30
         },
         {
           "username": "Finkla",
