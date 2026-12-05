@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-04T23:15:33+01:00",
+  "updatedAt": "2026-12-05T05:17:32+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1406,
-    "substantiveComments": 1266
+    "comments": 1407,
+    "substantiveComments": 1267
   },
   "users": [
     {
@@ -147,20 +147,20 @@
       "storiesCommented": 13
     },
     {
+      "username": "Sanderka",
+      "submittedStories": 1,
+      "comments": 25,
+      "substantiveComments": 24,
+      "ownStoryComments": 10,
+      "storiesCommented": 14
+    },
+    {
       "username": "Storm",
       "submittedStories": 1,
       "comments": 25,
       "substantiveComments": 24,
       "ownStoryComments": 13,
       "storiesCommented": 12
-    },
-    {
-      "username": "Sanderka",
-      "submittedStories": 1,
-      "comments": 24,
-      "substantiveComments": 23,
-      "ownStoryComments": 9,
-      "storiesCommented": 14
     },
     {
       "username": "Ajas",
@@ -985,13 +985,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35825",
       "author": "Sanderka",
       "publishedAt": "2026-11-21T21:35+01:00",
-      "comments": 27,
-      "substantiveComments": 25,
+      "comments": 28,
+      "substantiveComments": 26,
       "commenters": [
         {
           "username": "Sanderka",
-          "comments": 9,
-          "substantiveComments": 8
+          "comments": 10,
+          "substantiveComments": 9
         },
         {
           "username": "marzan",
