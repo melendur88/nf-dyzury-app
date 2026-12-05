@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-05T05:17:32+01:00",
+  "updatedAt": "2026-12-05T11:19:46+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1407,
-    "substantiveComments": 1267
+    "comments": 1415,
+    "substantiveComments": 1273
   },
   "users": [
     {
@@ -21,17 +21,17 @@
     {
       "username": "marzan",
       "submittedStories": 1,
-      "comments": 132,
-      "substantiveComments": 128,
+      "comments": 133,
+      "substantiveComments": 129,
       "ownStoryComments": 35,
       "storiesCommented": 29
     },
     {
       "username": "Finkla",
       "submittedStories": 1,
-      "comments": 85,
-      "substantiveComments": 76,
-      "ownStoryComments": 40,
+      "comments": 87,
+      "substantiveComments": 77,
+      "ownStoryComments": 42,
       "storiesCommented": 17
     },
     {
@@ -45,7 +45,7 @@
     {
       "username": "bruce",
       "submittedStories": 0,
-      "comments": 69,
+      "comments": 70,
       "substantiveComments": 59,
       "ownStoryComments": 0,
       "storiesCommented": 18
@@ -77,10 +77,10 @@
     {
       "username": "OneTwo",
       "submittedStories": 1,
-      "comments": 46,
-      "substantiveComments": 45,
+      "comments": 48,
+      "substantiveComments": 47,
       "ownStoryComments": 14,
-      "storiesCommented": 28
+      "storiesCommented": 30
     },
     {
       "username": "tlok303",
@@ -115,20 +115,20 @@
       "storiesCommented": 15
     },
     {
+      "username": "GalicyjskiZakapior",
+      "submittedStories": 1,
+      "comments": 30,
+      "substantiveComments": 29,
+      "ownStoryComments": 13,
+      "storiesCommented": 14
+    },
+    {
       "username": "HollyHell91",
       "submittedStories": 1,
       "comments": 30,
       "substantiveComments": 28,
       "ownStoryComments": 21,
       "storiesCommented": 3
-    },
-    {
-      "username": "GalicyjskiZakapior",
-      "submittedStories": 1,
-      "comments": 29,
-      "substantiveComments": 28,
-      "ownStoryComments": 13,
-      "storiesCommented": 14
     },
     {
       "username": "AP",
@@ -251,6 +251,14 @@
       "storiesCommented": 8
     },
     {
+      "username": "mitr",
+      "submittedStories": 1,
+      "comments": 15,
+      "substantiveComments": 15,
+      "ownStoryComments": 5,
+      "storiesCommented": 6
+    },
+    {
       "username": "ac",
       "submittedStories": 1,
       "comments": 14,
@@ -273,14 +281,6 @@
       "substantiveComments": 14,
       "ownStoryComments": 14,
       "storiesCommented": 1
-    },
-    {
-      "username": "mitr",
-      "submittedStories": 1,
-      "comments": 14,
-      "substantiveComments": 14,
-      "ownStoryComments": 4,
-      "storiesCommented": 6
     },
     {
       "username": "Paweł_Sawicki",
@@ -635,13 +635,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35769",
       "author": "mitr",
       "publishedAt": "2026-11-30T23:55+01:00",
-      "comments": 10,
-      "substantiveComments": 10,
+      "comments": 12,
+      "substantiveComments": 12,
       "commenters": [
         {
           "username": "mitr",
-          "comments": 4,
-          "substantiveComments": 4
+          "comments": 5,
+          "substantiveComments": 5
         },
         {
           "username": "Szafirowy Smok",
@@ -650,6 +650,11 @@
         },
         {
           "username": "Hesket",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "OneTwo",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -740,8 +745,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 11,
-      "substantiveComments": 11,
+      "comments": 13,
+      "substantiveComments": 13,
       "commenters": [
         {
           "username": "Karplona",
@@ -750,8 +755,8 @@
         },
         {
           "username": "marzan",
-          "comments": 2,
-          "substantiveComments": 2
+          "comments": 3,
+          "substantiveComments": 3
         },
         {
           "username": "regulatorzy",
@@ -770,6 +775,11 @@
         },
         {
           "username": "MeridaHolmes",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "OneTwo",
           "comments": 1,
           "substantiveComments": 1
         }
@@ -1045,17 +1055,17 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35810",
       "author": "Finkla",
       "publishedAt": "2026-11-20T15:14+01:00",
-      "comments": 88,
-      "substantiveComments": 82,
+      "comments": 92,
+      "substantiveComments": 84,
       "commenters": [
         {
           "username": "Finkla",
-          "comments": 40,
-          "substantiveComments": 37
+          "comments": 42,
+          "substantiveComments": 38
         },
         {
           "username": "bruce",
-          "comments": 12,
+          "comments": 13,
           "substantiveComments": 11
         },
         {
@@ -1079,12 +1089,12 @@
           "substantiveComments": 3
         },
         {
-          "username": "barniusz",
-          "comments": 2,
-          "substantiveComments": 2
+          "username": "GalicyjskiZakapior",
+          "comments": 3,
+          "substantiveComments": 3
         },
         {
-          "username": "GalicyjskiZakapior",
+          "username": "barniusz",
           "comments": 2,
           "substantiveComments": 2
         },
