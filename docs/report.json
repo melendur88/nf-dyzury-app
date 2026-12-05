@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "period": "01.11.2026 - 15.12.2026",
-  "updatedAt": "2026-12-04T21:31:57+01:00",
+  "updatedAt": "2026-12-05T21:32:00+01:00",
   "results": [
     {
       "username": "Ambush",
@@ -31,9 +31,9 @@
         "wtorek"
       ],
       "eligible": 6,
-      "commented": 0,
+      "commented": 1,
       "ownStories": 0,
-      "percentage": 0.0,
+      "percentage": 16.7,
       "passed": false
     },
     {
