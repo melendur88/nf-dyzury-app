@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-05T17:21:59+01:00",
+  "updatedAt": "2026-12-05T23:24:12+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1423,
-    "substantiveComments": 1281
+    "comments": 1434,
+    "substantiveComments": 1292
   },
   "users": [
     {
@@ -21,26 +21,26 @@
     {
       "username": "marzan",
       "submittedStories": 1,
-      "comments": 134,
-      "substantiveComments": 130,
+      "comments": 136,
+      "substantiveComments": 132,
       "ownStoryComments": 35,
-      "storiesCommented": 29
+      "storiesCommented": 31
     },
     {
       "username": "Finkla",
       "submittedStories": 1,
-      "comments": 87,
-      "substantiveComments": 77,
+      "comments": 88,
+      "substantiveComments": 78,
       "ownStoryComments": 42,
-      "storiesCommented": 17
+      "storiesCommented": 18
     },
     {
       "username": "regulatorzy",
       "submittedStories": 0,
-      "comments": 79,
-      "substantiveComments": 70,
+      "comments": 81,
+      "substantiveComments": 72,
       "ownStoryComments": 0,
-      "storiesCommented": 32
+      "storiesCommented": 33
     },
     {
       "username": "bruce",
@@ -219,6 +219,14 @@
       "storiesCommented": 9
     },
     {
+      "username": "ac",
+      "submittedStories": 1,
+      "comments": 16,
+      "substantiveComments": 15,
+      "ownStoryComments": 8,
+      "storiesCommented": 6
+    },
+    {
       "username": "MeridaHolmes",
       "submittedStories": 1,
       "comments": 16,
@@ -259,14 +267,6 @@
       "storiesCommented": 6
     },
     {
-      "username": "ac",
-      "submittedStories": 1,
-      "comments": 14,
-      "substantiveComments": 13,
-      "ownStoryComments": 7,
-      "storiesCommented": 6
-    },
-    {
       "username": "CZARNA2",
       "submittedStories": 1,
       "comments": 14,
@@ -299,20 +299,20 @@
       "storiesCommented": 6
     },
     {
+      "username": "Sagitt",
+      "submittedStories": 1,
+      "comments": 9,
+      "substantiveComments": 9,
+      "ownStoryComments": 5,
+      "storiesCommented": 4
+    },
+    {
       "username": "freki",
       "submittedStories": 0,
       "comments": 9,
       "substantiveComments": 9,
       "ownStoryComments": 0,
       "storiesCommented": 7
-    },
-    {
-      "username": "Sagitt",
-      "submittedStories": 1,
-      "comments": 8,
-      "substantiveComments": 8,
-      "ownStoryComments": 4,
-      "storiesCommented": 4
     },
     {
       "username": "ManeTekelFares",
@@ -388,6 +388,14 @@
     },
     {
       "username": "Karplona",
+      "submittedStories": 1,
+      "comments": 3,
+      "substantiveComments": 3,
+      "ownStoryComments": 3,
+      "storiesCommented": 1
+    },
+    {
+      "username": "Lolainchaos",
       "submittedStories": 1,
       "comments": 3,
       "substantiveComments": 3,
@@ -531,14 +539,6 @@
       "storiesCommented": 0
     },
     {
-      "username": "Lolainchaos",
-      "submittedStories": 1,
-      "comments": 0,
-      "substantiveComments": 0,
-      "ownStoryComments": 0,
-      "storiesCommented": 0
-    },
-    {
       "username": "mszop",
       "submittedStories": 1,
       "comments": 0,
@@ -553,8 +553,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35857",
       "author": "Eldil",
       "publishedAt": "2026-12-01T01:18+01:00",
-      "comments": 4,
-      "substantiveComments": 4,
+      "comments": 5,
+      "substantiveComments": 5,
       "commenters": [
         {
           "username": "ac",
@@ -572,6 +572,11 @@
           "substantiveComments": 1
         },
         {
+          "username": "marzan",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
           "username": "Szafirowy Smok",
           "comments": 1,
           "substantiveComments": 1
@@ -583,8 +588,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35858",
       "author": "Asant297",
       "publishedAt": "2026-11-30T23:59+01:00",
-      "comments": 15,
-      "substantiveComments": 13,
+      "comments": 16,
+      "substantiveComments": 14,
       "commenters": [
         {
           "username": "marzan",
@@ -605,6 +610,11 @@
           "username": "Szafirowy Smok",
           "comments": 2,
           "substantiveComments": 1
+        },
+        {
+          "username": "regulatorzy",
+          "comments": 1,
+          "substantiveComments": 1
         }
       ]
     },
@@ -613,13 +623,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35856",
       "author": "Sagitt",
       "publishedAt": "2026-11-30T23:59+01:00",
-      "comments": 12,
-      "substantiveComments": 12,
+      "comments": 14,
+      "substantiveComments": 14,
       "commenters": [
         {
           "username": "Sagitt",
-          "comments": 4,
-          "substantiveComments": 4
+          "comments": 5,
+          "substantiveComments": 5
         },
         {
           "username": "Szafirowy Smok",
@@ -633,6 +643,11 @@
         },
         {
           "username": "Hesket",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "marzan",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -683,13 +698,23 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35855",
       "author": "Lolainchaos",
       "publishedAt": "2026-11-30T23:04+01:00",
-      "comments": 7,
-      "substantiveComments": 7,
+      "comments": 11,
+      "substantiveComments": 11,
       "commenters": [
+        {
+          "username": "Lolainchaos",
+          "comments": 3,
+          "substantiveComments": 3
+        },
         {
           "username": "marzan",
           "comments": 3,
           "substantiveComments": 3
+        },
+        {
+          "username": "regulatorzy",
+          "comments": 2,
+          "substantiveComments": 2
         },
         {
           "username": "Szafirowy Smok",
@@ -700,11 +725,6 @@
           "username": "Hesket",
           "comments": 1,
           "substantiveComments": 1
-        },
-        {
-          "username": "regulatorzy",
-          "comments": 1,
-          "substantiveComments": 1
         }
       ]
     },
@@ -713,13 +733,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35853",
       "author": "ac",
       "publishedAt": "2026-11-30T20:59+01:00",
-      "comments": 20,
-      "substantiveComments": 18,
+      "comments": 21,
+      "substantiveComments": 19,
       "commenters": [
         {
           "username": "ac",
-          "comments": 7,
-          "substantiveComments": 6
+          "comments": 8,
+          "substantiveComments": 7
         },
         {
           "username": "regulatorzy",
@@ -918,8 +938,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35783",
       "author": "AP",
       "publishedAt": "2026-11-27T10:17+01:00",
-      "comments": 20,
-      "substantiveComments": 17,
+      "comments": 21,
+      "substantiveComments": 18,
       "commenters": [
         {
           "username": "AP",
@@ -940,6 +960,11 @@
           "username": "Darkside",
           "comments": 2,
           "substantiveComments": 2
+        },
+        {
+          "username": "Finkla",
+          "comments": 1,
+          "substantiveComments": 1
         },
         {
           "username": "Hesket",
@@ -2618,8 +2643,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35651",
       "author": "beeeecki",
       "publishedAt": "2026-10-23T14:21+02:00",
-      "comments": 93,
-      "substantiveComments": 86,
+      "comments": 94,
+      "substantiveComments": 87,
       "commenters": [
         {
           "username": "beeeecki",
@@ -2652,14 +2677,14 @@
           "substantiveComments": 4
         },
         {
-          "username": "Zielony_Rycerz",
+          "username": "ac",
           "comments": 3,
           "substantiveComments": 3
         },
         {
-          "username": "ac",
-          "comments": 2,
-          "substantiveComments": 2
+          "username": "Zielony_Rycerz",
+          "comments": 3,
+          "substantiveComments": 3
         },
         {
           "username": "Ajas",
