@@ -2,27 +2,27 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-06T05:26:22+01:00",
+  "updatedAt": "2026-12-06T11:28:34+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1437,
-    "substantiveComments": 1295
+    "comments": 1443,
+    "substantiveComments": 1301
   },
   "users": [
     {
       "username": "Szafirowy Smok",
       "submittedStories": 1,
-      "comments": 149,
-      "substantiveComments": 128,
+      "comments": 150,
+      "substantiveComments": 129,
       "ownStoryComments": 35,
       "storiesCommented": 35
     },
     {
       "username": "marzan",
       "submittedStories": 1,
-      "comments": 136,
-      "substantiveComments": 132,
+      "comments": 138,
+      "substantiveComments": 134,
       "ownStoryComments": 35,
       "storiesCommented": 31
     },
@@ -77,10 +77,10 @@
     {
       "username": "OneTwo",
       "submittedStories": 1,
-      "comments": 48,
-      "substantiveComments": 47,
+      "comments": 49,
+      "substantiveComments": 48,
       "ownStoryComments": 14,
-      "storiesCommented": 30
+      "storiesCommented": 31
     },
     {
       "username": "tlok303",
@@ -133,9 +133,9 @@
     {
       "username": "AP",
       "submittedStories": 1,
-      "comments": 27,
-      "substantiveComments": 25,
-      "ownStoryComments": 9,
+      "comments": 28,
+      "substantiveComments": 26,
+      "ownStoryComments": 10,
       "storiesCommented": 13
     },
     {
@@ -499,6 +499,14 @@
       "storiesCommented": 1
     },
     {
+      "username": "Outta Sewer",
+      "submittedStories": 0,
+      "comments": 1,
+      "substantiveComments": 1,
+      "ownStoryComments": 0,
+      "storiesCommented": 1
+    },
+    {
       "username": "pszemeksz",
       "submittedStories": 0,
       "comments": 1,
@@ -553,8 +561,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35857",
       "author": "Eldil",
       "publishedAt": "2026-12-01T01:18+01:00",
-      "comments": 6,
-      "substantiveComments": 6,
+      "comments": 7,
+      "substantiveComments": 7,
       "commenters": [
         {
           "username": "ac",
@@ -573,6 +581,11 @@
         },
         {
           "username": "marzan",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "OneTwo",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -628,8 +641,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35856",
       "author": "Sagitt",
       "publishedAt": "2026-11-30T23:59+01:00",
-      "comments": 15,
-      "substantiveComments": 15,
+      "comments": 16,
+      "substantiveComments": 16,
       "commenters": [
         {
           "username": "Sagitt",
@@ -640,6 +653,11 @@
           "username": "Szafirowy Smok",
           "comments": 4,
           "substantiveComments": 4
+        },
+        {
+          "username": "marzan",
+          "comments": 2,
+          "substantiveComments": 2
         },
         {
           "username": "OneTwo",
@@ -653,11 +671,6 @@
         },
         {
           "username": "Hesket",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
-          "username": "marzan",
           "comments": 1,
           "substantiveComments": 1
         }
@@ -703,8 +716,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35855",
       "author": "Lolainchaos",
       "publishedAt": "2026-11-30T23:04+01:00",
-      "comments": 12,
-      "substantiveComments": 12,
+      "comments": 15,
+      "substantiveComments": 15,
       "commenters": [
         {
           "username": "Lolainchaos",
@@ -713,6 +726,11 @@
         },
         {
           "username": "marzan",
+          "comments": 4,
+          "substantiveComments": 4
+        },
+        {
+          "username": "Szafirowy Smok",
           "comments": 3,
           "substantiveComments": 3
         },
@@ -722,12 +740,12 @@
           "substantiveComments": 2
         },
         {
-          "username": "Szafirowy Smok",
-          "comments": 2,
-          "substantiveComments": 2
+          "username": "Hesket",
+          "comments": 1,
+          "substantiveComments": 1
         },
         {
-          "username": "Hesket",
+          "username": "Outta Sewer",
           "comments": 1,
           "substantiveComments": 1
         }
@@ -943,13 +961,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35783",
       "author": "AP",
       "publishedAt": "2026-11-27T10:17+01:00",
-      "comments": 21,
-      "substantiveComments": 18,
+      "comments": 22,
+      "substantiveComments": 19,
       "commenters": [
         {
           "username": "AP",
-          "comments": 9,
-          "substantiveComments": 7
+          "comments": 10,
+          "substantiveComments": 8
         },
         {
           "username": "Szafirowy Smok",
