@@ -2,11 +2,11 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-07T05:35:09+01:00",
+  "updatedAt": "2026-12-07T09:10:27+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1461,
+    "comments": 1462,
     "substantiveComments": 1318
   },
   "users": [
@@ -45,7 +45,7 @@
     {
       "username": "bruce",
       "submittedStories": 0,
-      "comments": 71,
+      "comments": 72,
       "substantiveComments": 60,
       "ownStoryComments": 0,
       "storiesCommented": 19
@@ -806,7 +806,7 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 18,
+      "comments": 19,
       "substantiveComments": 17,
       "commenters": [
         {
@@ -825,14 +825,14 @@
           "substantiveComments": 3
         },
         {
+          "username": "bruce",
+          "comments": 2,
+          "substantiveComments": 1
+        },
+        {
           "username": "Szafirowy Smok",
           "comments": 2,
           "substantiveComments": 2
-        },
-        {
-          "username": "bruce",
-          "comments": 1,
-          "substantiveComments": 1
         },
         {
           "username": "Hesket",
