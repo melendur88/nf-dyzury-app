@@ -2,7 +2,7 @@ import argparse
 import json
 import os
 import time
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -13,6 +13,7 @@ from app import (
     create_session,
     current_report_month,
     fetch_stories,
+    month_bounds,
     report_period,
     normalize_username,
     parse_qualifying_commenters,
@@ -72,6 +73,7 @@ def load_duty_schedule(path: Path) -> dict[str, set[int]]:
 
 def build_report(month: str, duty_schedule: dict[str, set[int]]) -> dict[str, object]:
     start, end = report_period(month)
+    _, next_month = month_bounds(month)
     progress = lambda _text, _current, _total: None
     session = create_session()
     users = {
@@ -103,7 +105,7 @@ def build_report(month: str, duty_schedule: dict[str, set[int]]) -> dict[str, ob
             if character_count >= MAX_STORY_CHARACTERS:
                 continue
 
-            commenters = parse_qualifying_commenters(response.text, 10)
+            commenters = parse_qualifying_commenters(response.text, 10, before=end)
             author = normalize_username(story.author)
             for user in relevant:
                 if normalize_username(str(user["username"])) == author:
@@ -136,7 +138,8 @@ def build_report(month: str, duty_schedule: dict[str, set[int]]) -> dict[str, ob
     now = datetime.now(ZoneInfo("Europe/Warsaw"))
     return {
         "month": month,
-        "period": f"{start:%d.%m.%Y} - {end:%d.%m.%Y}",
+        "period": f"{start:%d.%m.%Y} - {next_month - timedelta(days=1):%d.%m.%Y}",
+        "commentsThrough": f"{end - timedelta(days=1):%d.%m.%Y}",
         "updatedAt": now.isoformat(timespec="seconds"),
         "results": results,
     }

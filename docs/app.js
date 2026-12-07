@@ -1,7 +1,10 @@
 const meta = document.querySelector("#meta");
 const results = document.querySelector("#results");
 
-fetch("report.json", { cache: "no-store" })
+const month = new URLSearchParams(location.search).get("miesiac");
+const archive = /^\d{4}-(0[1-9]|1[0-2])$/.test(month ?? "");
+
+fetch(archive ? `raporty/${month}.json` : "report.json", { cache: "no-store" })
   .then((response) => {
     if (!response.ok) throw new Error("Brak raportu");
     return response.json();
@@ -12,10 +15,19 @@ fetch("report.json", { cache: "no-store" })
       timeStyle: "short",
       timeZone: "Europe/Warsaw",
     });
-    meta.textContent = `Okres: ${report.period}. Ostatnie odświeżenie: ${updated}.`;
+    const deadline = report.commentsThrough ? ` Komentarze do ${report.commentsThrough} włącznie.` : "";
+    meta.textContent = `${archive ? "Raport końcowy. " : ""}Okres: ${report.period}.${deadline} Ostatnie odświeżenie: ${updated}.`;
     results.replaceChildren(...report.results.map((result) => {
       const row = document.createElement("tr");
-      row.innerHTML = `<td>${result.username}</td><td>${result.weekdays.join(", ")}</td><td>${result.commented}/${result.eligible} (${result.percentage.toFixed(1)}%)</td><td><strong class="${result.passed ? "pass" : "fail"}">${result.passed ? "TAK" : "NIE"}</strong></td>`;
+      row.insertCell().textContent = result.username;
+      row.insertCell().textContent = result.weekdays.join(", ");
+      row.insertCell().textContent = result.eligible
+        ? `${result.commented}/${result.eligible} (${result.percentage.toFixed(1)}%)`
+        : "0/0";
+      const status = document.createElement("strong");
+      status.className = result.passed ? "pass" : "fail";
+      status.textContent = result.eligible ? (result.passed ? "TAK" : "NIE") : "Brak tekstów";
+      row.insertCell().append(status);
       return row;
     }));
   })

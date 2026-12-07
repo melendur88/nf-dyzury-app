@@ -33,7 +33,10 @@ def test_december_change_preserves_oldguard_in_previous_months():
     assert "OldGuard" in october
     assert november["OldGuard"] == ["pt"]
     assert "OldGuard" not in december
-    assert december == {name: days for name, days in november.items() if name != "OldGuard"}
+    assert november["bruce"] == ["sob"]
+    expected = {name: days for name, days in november.items() if name != "OldGuard"}
+    expected["bruce"] = ["pt", "sob"]  # Zatwierdzona zmiana grafiku w grudniu.
+    assert december == expected
 
 
 def test_directory_filenames_are_sufficient_to_select_effective_changes():

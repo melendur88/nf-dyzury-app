@@ -110,11 +110,11 @@ def month_bounds(value: str) -> tuple[datetime, datetime]:
 
 def report_period(value: str) -> tuple[datetime, datetime]:
     start, next_month = month_bounds(value)
-    return start, next_month.replace(day=15)
+    return start, next_month.replace(day=13)
 
 
 def current_report_month(now: datetime) -> str:
-    if now.day <= 15:
+    if now.day <= 13:
         return (now.replace(day=1) - timedelta(days=1)).strftime("%Y-%m")
     return now.strftime("%Y-%m")
 
@@ -252,12 +252,16 @@ def parse_comment_counts(html: str, min_words: int) -> dict[str, tuple[str, int,
     return commenters
 
 
-def has_qualifying_comment(html: str, username: str, min_words: int) -> bool:
+def has_qualifying_comment(
+    html: str, username: str, min_words: int, *, before: datetime | None = None
+) -> bool:
     expected = normalize_username(username)
-    return expected in parse_qualifying_commenters(html, min_words)
+    return expected in parse_qualifying_commenters(html, min_words, before=before)
 
 
-def parse_qualifying_commenters(html: str, min_words: int) -> set[str]:
+def parse_qualifying_commenters(
+    html: str, min_words: int, *, before: datetime | None = None
+) -> set[str]:
     soup = BeautifulSoup(html, "html.parser")
     commenters: set[str] = set()
     for article in soup.select("section.kom > article"):
@@ -265,6 +269,13 @@ def parse_qualifying_commenters(html: str, min_words: int) -> set[str]:
         body = article.select_one("div.avek-tekst")
         if link is None or body is None:
             continue
+        if before is not None:
+            metadata = link.parent.find_next_sibling("p", class_="data") or link.parent
+            stamp = parse_datetime(metadata.get_text(" ", strip=True))
+            if stamp is None:
+                raise RuntimeError("Brak daty komentarza NF; raport nie jest wiarygodny")
+            if stamp >= before:
+                continue
         commenter = normalize_username(link.get_text(" ", strip=True))
         aside = body.select_one("aside")
         if aside is not None:
@@ -361,6 +372,7 @@ def analyze(
 
     session = create_session()
     try:
+        _, cutoff = report_period(month)
         stories = fetch_stories(session, month, progress)
         assigned = [story for story in stories if story.published_at.weekday() in weekdays]
         expected = normalize_username(username)
@@ -391,7 +403,7 @@ def analyze(
             eligible += 1
             day_result = by_day.setdefault(story.published_at.date(), [0, 0])
             day_result[0] += 1
-            if has_qualifying_comment(response.text, username, min_words):
+            if has_qualifying_comment(response.text, username, min_words, before=cutoff):
                 commented += 1
                 day_result[1] += 1
             time.sleep(0.75)
@@ -416,11 +428,13 @@ def analyze(
 
 def format_report(report: Report) -> str:
     start, end = report_period(report.month)
+    _, next_month = month_bounds(report.month)
     weekdays = ", ".join(WEEKDAY_NAMES[day] for day in report.weekdays)
     own_note = f", wlasne pominiete: {report.own_stories}" if report.own_stories else ""
     lines = [
         "**Raport dyzurnych NF**",
-        f"Okres publikacji: **{start:%d.%m.%Y} - {end:%d.%m.%Y}**",
+        f"Okres publikacji: **{start:%d.%m.%Y} - {next_month - timedelta(days=1):%d.%m.%Y}**",
+        f"Komentarze do: **{end - timedelta(days=1):%d.%m.%Y} włącznie**",
         f"- **{report.username}** | dni dyzuru: **{weekdays}** | "
         f"wynik: **{report.commented}/{report.eligible} "
         f"({report.percentage:.1f}%)** | "
