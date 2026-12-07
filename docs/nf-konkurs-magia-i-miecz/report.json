@@ -2,19 +2,19 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-07T09:16:44+01:00",
+  "updatedAt": "2026-12-07T15:18:58+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1462,
-    "substantiveComments": 1318
+    "comments": 1469,
+    "substantiveComments": 1324
   },
   "users": [
     {
       "username": "Szafirowy Smok",
       "submittedStories": 1,
-      "comments": 150,
-      "substantiveComments": 129,
+      "comments": 151,
+      "substantiveComments": 130,
       "ownStoryComments": 35,
       "storiesCommented": 35
     },
@@ -133,9 +133,9 @@
     {
       "username": "AP",
       "submittedStories": 1,
-      "comments": 28,
-      "substantiveComments": 26,
-      "ownStoryComments": 10,
+      "comments": 29,
+      "substantiveComments": 27,
+      "ownStoryComments": 11,
       "storiesCommented": 13
     },
     {
@@ -149,9 +149,9 @@
     {
       "username": "Sanderka",
       "submittedStories": 1,
-      "comments": 25,
-      "substantiveComments": 24,
-      "ownStoryComments": 10,
+      "comments": 26,
+      "substantiveComments": 25,
+      "ownStoryComments": 11,
       "storiesCommented": 14
     },
     {
@@ -173,10 +173,10 @@
     {
       "username": "OldGuard",
       "submittedStories": 0,
-      "comments": 23,
+      "comments": 24,
       "substantiveComments": 2,
       "ownStoryComments": 0,
-      "storiesCommented": 19
+      "storiesCommented": 20
     },
     {
       "username": "JolkaK",
@@ -187,6 +187,14 @@
       "storiesCommented": 8
     },
     {
+      "username": "Darkside",
+      "submittedStories": 0,
+      "comments": 21,
+      "substantiveComments": 21,
+      "ownStoryComments": 0,
+      "storiesCommented": 17
+    },
+    {
       "username": "jonaszf",
       "submittedStories": 1,
       "comments": 20,
@@ -195,12 +203,12 @@
       "storiesCommented": 10
     },
     {
-      "username": "Darkside",
-      "submittedStories": 0,
+      "username": "dawidiq150",
+      "submittedStories": 1,
       "comments": 19,
-      "substantiveComments": 19,
-      "ownStoryComments": 0,
-      "storiesCommented": 15
+      "substantiveComments": 18,
+      "ownStoryComments": 9,
+      "storiesCommented": 9
     },
     {
       "username": "Hesket",
@@ -209,14 +217,6 @@
       "substantiveComments": 19,
       "ownStoryComments": 0,
       "storiesCommented": 18
-    },
-    {
-      "username": "dawidiq150",
-      "submittedStories": 1,
-      "comments": 18,
-      "substantiveComments": 17,
-      "ownStoryComments": 8,
-      "storiesCommented": 9
     },
     {
       "username": "mitr",
@@ -561,8 +561,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35857",
       "author": "Eldil",
       "publishedAt": "2026-12-01T01:18+01:00",
-      "comments": 8,
-      "substantiveComments": 8,
+      "comments": 9,
+      "substantiveComments": 9,
       "commenters": [
         {
           "username": "ac",
@@ -576,6 +576,11 @@
         },
         {
           "username": "barniusz",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "Darkside",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -611,8 +616,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35858",
       "author": "Asant297",
       "publishedAt": "2026-11-30T23:59+01:00",
-      "comments": 16,
-      "substantiveComments": 14,
+      "comments": 18,
+      "substantiveComments": 16,
       "commenters": [
         {
           "username": "marzan",
@@ -625,13 +630,18 @@
           "substantiveComments": 5
         },
         {
+          "username": "Szafirowy Smok",
+          "comments": 3,
+          "substantiveComments": 2
+        },
+        {
           "username": "Sagitt",
           "comments": 2,
           "substantiveComments": 2
         },
         {
-          "username": "Szafirowy Smok",
-          "comments": 2,
+          "username": "Darkside",
+          "comments": 1,
           "substantiveComments": 1
         },
         {
@@ -976,13 +986,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35783",
       "author": "AP",
       "publishedAt": "2026-11-27T10:17+01:00",
-      "comments": 23,
-      "substantiveComments": 20,
+      "comments": 24,
+      "substantiveComments": 21,
       "commenters": [
         {
           "username": "AP",
-          "comments": 10,
-          "substantiveComments": 8
+          "comments": 11,
+          "substantiveComments": 9
         },
         {
           "username": "Szafirowy Smok",
@@ -1076,13 +1086,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35825",
       "author": "Sanderka",
       "publishedAt": "2026-11-21T21:35+01:00",
-      "comments": 30,
-      "substantiveComments": 28,
+      "comments": 31,
+      "substantiveComments": 29,
       "commenters": [
         {
           "username": "Sanderka",
-          "comments": 10,
-          "substantiveComments": 9
+          "comments": 11,
+          "substantiveComments": 10
         },
         {
           "username": "marzan",
@@ -1351,7 +1361,7 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35800",
       "author": "BioHazard",
       "publishedAt": "2026-11-18T13:56+01:00",
-      "comments": 24,
+      "comments": 25,
       "substantiveComments": 21,
       "commenters": [
         {
@@ -1401,6 +1411,11 @@
         },
         {
           "username": "melendur88",
+          "comments": 1,
+          "substantiveComments": 0
+        },
+        {
+          "username": "OldGuard",
           "comments": 1,
           "substantiveComments": 0
         },
@@ -2856,13 +2871,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35662",
       "author": "dawidiq150",
       "publishedAt": "2026-10-19T14:30+02:00",
-      "comments": 25,
-      "substantiveComments": 23,
+      "comments": 26,
+      "substantiveComments": 24,
       "commenters": [
         {
           "username": "dawidiq150",
-          "comments": 8,
-          "substantiveComments": 8
+          "comments": 9,
+          "substantiveComments": 9
         },
         {
           "username": "bruce",
