@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-07T15:18:58+01:00",
+  "updatedAt": "2026-12-07T21:21:10+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1469,
-    "substantiveComments": 1324
+    "comments": 1474,
+    "substantiveComments": 1325
   },
   "users": [
     {
@@ -29,15 +29,15 @@
     {
       "username": "Finkla",
       "submittedStories": 1,
-      "comments": 89,
+      "comments": 90,
       "substantiveComments": 79,
-      "ownStoryComments": 42,
+      "ownStoryComments": 43,
       "storiesCommented": 18
     },
     {
       "username": "regulatorzy",
       "submittedStories": 0,
-      "comments": 88,
+      "comments": 89,
       "substantiveComments": 78,
       "ownStoryComments": 0,
       "storiesCommented": 34
@@ -155,6 +155,14 @@
       "storiesCommented": 14
     },
     {
+      "username": "OldGuard",
+      "submittedStories": 0,
+      "comments": 26,
+      "substantiveComments": 2,
+      "ownStoryComments": 0,
+      "storiesCommented": 22
+    },
+    {
       "username": "Storm",
       "submittedStories": 1,
       "comments": 25,
@@ -169,14 +177,6 @@
       "substantiveComments": 23,
       "ownStoryComments": 0,
       "storiesCommented": 10
-    },
-    {
-      "username": "OldGuard",
-      "submittedStories": 0,
-      "comments": 24,
-      "substantiveComments": 2,
-      "ownStoryComments": 0,
-      "storiesCommented": 20
     },
     {
       "username": "JolkaK",
@@ -211,20 +211,20 @@
       "storiesCommented": 9
     },
     {
+      "username": "mitr",
+      "submittedStories": 1,
+      "comments": 19,
+      "substantiveComments": 19,
+      "ownStoryComments": 9,
+      "storiesCommented": 6
+    },
+    {
       "username": "Hesket",
       "submittedStories": 0,
       "comments": 19,
       "substantiveComments": 19,
       "ownStoryComments": 0,
       "storiesCommented": 18
-    },
-    {
-      "username": "mitr",
-      "submittedStories": 1,
-      "comments": 18,
-      "substantiveComments": 18,
-      "ownStoryComments": 8,
-      "storiesCommented": 6
     },
     {
       "username": "ac",
@@ -696,17 +696,17 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35769",
       "author": "mitr",
       "publishedAt": "2026-11-30T23:55+01:00",
-      "comments": 19,
-      "substantiveComments": 19,
+      "comments": 21,
+      "substantiveComments": 20,
       "commenters": [
         {
           "username": "mitr",
-          "comments": 8,
-          "substantiveComments": 8
+          "comments": 9,
+          "substantiveComments": 9
         },
         {
           "username": "regulatorzy",
-          "comments": 5,
+          "comments": 6,
           "substantiveComments": 5
         },
         {
@@ -1156,12 +1156,12 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35810",
       "author": "Finkla",
       "publishedAt": "2026-11-20T15:14+01:00",
-      "comments": 92,
+      "comments": 94,
       "substantiveComments": 84,
       "commenters": [
         {
           "username": "Finkla",
-          "comments": 42,
+          "comments": 43,
           "substantiveComments": 38
         },
         {
@@ -1235,6 +1235,11 @@
           "substantiveComments": 1
         },
         {
+          "username": "OldGuard",
+          "comments": 1,
+          "substantiveComments": 0
+        },
+        {
           "username": "OneTwo",
           "comments": 1,
           "substantiveComments": 1
@@ -1256,7 +1261,7 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35752",
       "author": "Marszawa",
       "publishedAt": "2026-11-20T11:42+01:00",
-      "comments": 38,
+      "comments": 39,
       "substantiveComments": 34,
       "commenters": [
         {
@@ -1343,6 +1348,11 @@
           "username": "MichaelBullfinch",
           "comments": 1,
           "substantiveComments": 1
+        },
+        {
+          "username": "OldGuard",
+          "comments": 1,
+          "substantiveComments": 0
         },
         {
           "username": "OneTwo",
