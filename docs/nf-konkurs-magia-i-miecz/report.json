@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-07T21:21:10+01:00",
+  "updatedAt": "2026-12-08T03:23:26+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1474,
-    "substantiveComments": 1325
+    "comments": 1477,
+    "substantiveComments": 1328
   },
   "users": [
     {
@@ -99,20 +99,20 @@
       "storiesCommented": 20
     },
     {
+      "username": "Marszawa",
+      "submittedStories": 1,
+      "comments": 33,
+      "substantiveComments": 31,
+      "ownStoryComments": 14,
+      "storiesCommented": 15
+    },
+    {
       "username": "melendur88",
       "submittedStories": 1,
       "comments": 32,
       "substantiveComments": 12,
       "ownStoryComments": 9,
       "storiesCommented": 22
-    },
-    {
-      "username": "Marszawa",
-      "submittedStories": 1,
-      "comments": 31,
-      "substantiveComments": 29,
-      "ownStoryComments": 13,
-      "storiesCommented": 15
     },
     {
       "username": "GalicyjskiZakapior",
@@ -323,6 +323,14 @@
       "storiesCommented": 3
     },
     {
+      "username": "Asant297",
+      "submittedStories": 1,
+      "comments": 6,
+      "substantiveComments": 6,
+      "ownStoryComments": 6,
+      "storiesCommented": 1
+    },
+    {
       "username": "mcharazka",
       "submittedStories": 1,
       "comments": 6,
@@ -353,14 +361,6 @@
       "substantiveComments": 5,
       "ownStoryComments": 0,
       "storiesCommented": 5
-    },
-    {
-      "username": "Asant297",
-      "submittedStories": 1,
-      "comments": 5,
-      "substantiveComments": 5,
-      "ownStoryComments": 5,
-      "storiesCommented": 1
     },
     {
       "username": "Rafael Sanki",
@@ -616,17 +616,17 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35858",
       "author": "Asant297",
       "publishedAt": "2026-11-30T23:59+01:00",
-      "comments": 18,
-      "substantiveComments": 16,
+      "comments": 19,
+      "substantiveComments": 17,
       "commenters": [
+        {
+          "username": "Asant297",
+          "comments": 6,
+          "substantiveComments": 6
+        },
         {
           "username": "marzan",
           "comments": 6,
-          "substantiveComments": 5
-        },
-        {
-          "username": "Asant297",
-          "comments": 5,
           "substantiveComments": 5
         },
         {
@@ -1086,8 +1086,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35825",
       "author": "Sanderka",
       "publishedAt": "2026-11-21T21:35+01:00",
-      "comments": 31,
-      "substantiveComments": 29,
+      "comments": 32,
+      "substantiveComments": 30,
       "commenters": [
         {
           "username": "Sanderka",
@@ -1115,6 +1115,11 @@
           "substantiveComments": 2
         },
         {
+          "username": "Marszawa",
+          "comments": 2,
+          "substantiveComments": 2
+        },
+        {
           "username": "melendur88",
           "comments": 2,
           "substantiveComments": 1
@@ -1131,11 +1136,6 @@
         },
         {
           "username": "jonaszf",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
-          "username": "Marszawa",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -1261,13 +1261,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35752",
       "author": "Marszawa",
       "publishedAt": "2026-11-20T11:42+01:00",
-      "comments": 39,
-      "substantiveComments": 34,
+      "comments": 40,
+      "substantiveComments": 35,
       "commenters": [
         {
           "username": "Marszawa",
-          "comments": 13,
-          "substantiveComments": 12
+          "comments": 14,
+          "substantiveComments": 13
         },
         {
           "username": "Ajas",
