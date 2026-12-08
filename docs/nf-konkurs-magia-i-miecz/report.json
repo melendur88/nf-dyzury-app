@@ -2,19 +2,19 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-08T03:23:26+01:00",
+  "updatedAt": "2026-12-08T09:25:39+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1477,
-    "substantiveComments": 1328
+    "comments": 1478,
+    "substantiveComments": 1329
   },
   "users": [
     {
       "username": "Szafirowy Smok",
       "submittedStories": 1,
-      "comments": 151,
-      "substantiveComments": 130,
+      "comments": 152,
+      "substantiveComments": 131,
       "ownStoryComments": 35,
       "storiesCommented": 35
     },
@@ -616,8 +616,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35858",
       "author": "Asant297",
       "publishedAt": "2026-11-30T23:59+01:00",
-      "comments": 19,
-      "substantiveComments": 17,
+      "comments": 20,
+      "substantiveComments": 18,
       "commenters": [
         {
           "username": "Asant297",
@@ -631,8 +631,8 @@
         },
         {
           "username": "Szafirowy Smok",
-          "comments": 3,
-          "substantiveComments": 2
+          "comments": 4,
+          "substantiveComments": 3
         },
         {
           "username": "Sagitt",
