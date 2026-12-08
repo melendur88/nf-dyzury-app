@@ -2,11 +2,11 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-08T15:27:52+01:00",
+  "updatedAt": "2026-12-08T21:30:06+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1483,
+    "comments": 1485,
     "substantiveComments": 1332
   },
   "users": [
@@ -101,15 +101,15 @@
     {
       "username": "Marszawa",
       "submittedStories": 1,
-      "comments": 33,
+      "comments": 34,
       "substantiveComments": 31,
-      "ownStoryComments": 14,
+      "ownStoryComments": 15,
       "storiesCommented": 15
     },
     {
       "username": "melendur88",
       "submittedStories": 1,
-      "comments": 32,
+      "comments": 33,
       "substantiveComments": 12,
       "ownStoryComments": 9,
       "storiesCommented": 22
@@ -1271,12 +1271,12 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35752",
       "author": "Marszawa",
       "publishedAt": "2026-11-20T11:42+01:00",
-      "comments": 40,
+      "comments": 42,
       "substantiveComments": 35,
       "commenters": [
         {
           "username": "Marszawa",
-          "comments": 14,
+          "comments": 15,
           "substantiveComments": 13
         },
         {
@@ -1296,6 +1296,11 @@
         },
         {
           "username": "marzan",
+          "comments": 2,
+          "substantiveComments": 1
+        },
+        {
+          "username": "melendur88",
           "comments": 2,
           "substantiveComments": 1
         },
@@ -1346,11 +1351,6 @@
         },
         {
           "username": "L.Keller",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
-          "username": "melendur88",
           "comments": 1,
           "substantiveComments": 1
         },
