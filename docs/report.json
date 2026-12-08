@@ -2,7 +2,7 @@
   "month": "2026-11",
   "period": "01.11.2026 - 30.11.2026",
   "commentsThrough": "12.12.2026",
-  "updatedAt": "2026-12-07T21:31:55+01:00",
+  "updatedAt": "2026-12-08T21:31:56+01:00",
   "results": [
     {
       "username": "Ambush",
@@ -43,10 +43,10 @@
         "wtorek"
       ],
       "eligible": 6,
-      "commented": 2,
+      "commented": 3,
       "ownStories": 0,
-      "percentage": 33.3,
-      "passed": false
+      "percentage": 50.0,
+      "passed": true
     },
     {
       "username": "ManeTekelFares",
