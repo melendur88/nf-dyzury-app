@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-09T09:34:26+01:00",
+  "updatedAt": "2026-12-09T15:36:43+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1489,
-    "substantiveComments": 1336
+    "comments": 1494,
+    "substantiveComments": 1340
   },
   "users": [
     {
@@ -45,8 +45,8 @@
     {
       "username": "bruce",
       "submittedStories": 0,
-      "comments": 73,
-      "substantiveComments": 61,
+      "comments": 75,
+      "substantiveComments": 62,
       "ownStoryComments": 0,
       "storiesCommented": 19
     },
@@ -181,9 +181,9 @@
     {
       "username": "JolkaK",
       "submittedStories": 1,
-      "comments": 21,
-      "substantiveComments": 21,
-      "ownStoryComments": 13,
+      "comments": 22,
+      "substantiveComments": 22,
+      "ownStoryComments": 14,
       "storiesCommented": 8
     },
     {
@@ -243,6 +243,14 @@
       "storiesCommented": 6
     },
     {
+      "username": "BioHazard",
+      "submittedStories": 1,
+      "comments": 16,
+      "substantiveComments": 16,
+      "ownStoryComments": 8,
+      "storiesCommented": 9
+    },
+    {
       "username": "Robert Raks",
       "submittedStories": 0,
       "comments": 16,
@@ -257,14 +265,6 @@
       "substantiveComments": 14,
       "ownStoryComments": 0,
       "storiesCommented": 2
-    },
-    {
-      "username": "BioHazard",
-      "submittedStories": 1,
-      "comments": 15,
-      "substantiveComments": 15,
-      "ownStoryComments": 8,
-      "storiesCommented": 8
     },
     {
       "username": "CZARNA2",
@@ -363,6 +363,14 @@
       "storiesCommented": 5
     },
     {
+      "username": "Karplona",
+      "submittedStories": 1,
+      "comments": 5,
+      "substantiveComments": 5,
+      "ownStoryComments": 5,
+      "storiesCommented": 1
+    },
+    {
       "username": "Rafael Sanki",
       "submittedStories": 1,
       "comments": 5,
@@ -377,14 +385,6 @@
       "substantiveComments": 5,
       "ownStoryComments": 0,
       "storiesCommented": 3
-    },
-    {
-      "username": "Karplona",
-      "submittedStories": 1,
-      "comments": 4,
-      "substantiveComments": 4,
-      "ownStoryComments": 4,
-      "storiesCommented": 1
     },
     {
       "username": "Lolainchaos",
@@ -816,18 +816,23 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 19,
-      "substantiveComments": 17,
+      "comments": 22,
+      "substantiveComments": 20,
       "commenters": [
+        {
+          "username": "Karplona",
+          "comments": 5,
+          "substantiveComments": 5
+        },
         {
           "username": "regulatorzy",
           "comments": 5,
           "substantiveComments": 4
         },
         {
-          "username": "Karplona",
-          "comments": 4,
-          "substantiveComments": 4
+          "username": "bruce",
+          "comments": 3,
+          "substantiveComments": 2
         },
         {
           "username": "marzan",
@@ -835,14 +840,14 @@
           "substantiveComments": 3
         },
         {
-          "username": "bruce",
-          "comments": 2,
-          "substantiveComments": 1
-        },
-        {
           "username": "Szafirowy Smok",
           "comments": 2,
           "substantiveComments": 2
+        },
+        {
+          "username": "BioHazard",
+          "comments": 1,
+          "substantiveComments": 1
         },
         {
           "username": "Hesket",
@@ -986,7 +991,7 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35783",
       "author": "AP",
       "publishedAt": "2026-11-27T10:17+01:00",
-      "comments": 26,
+      "comments": 27,
       "substantiveComments": 23,
       "commenters": [
         {
@@ -996,7 +1001,7 @@
         },
         {
           "username": "bruce",
-          "comments": 3,
+          "comments": 4,
           "substantiveComments": 3
         },
         {
@@ -2536,13 +2541,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35707",
       "author": "JolkaK",
       "publishedAt": "2026-10-28T21:05+01:00",
-      "comments": 44,
-      "substantiveComments": 41,
+      "comments": 45,
+      "substantiveComments": 42,
       "commenters": [
         {
           "username": "JolkaK",
-          "comments": 13,
-          "substantiveComments": 13
+          "comments": 14,
+          "substantiveComments": 14
         },
         {
           "username": "marzan",
