@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-08T21:30:06+01:00",
+  "updatedAt": "2026-12-09T03:32:13+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1485,
-    "substantiveComments": 1332
+    "comments": 1488,
+    "substantiveComments": 1335
   },
   "users": [
     {
@@ -139,6 +139,14 @@
       "storiesCommented": 3
     },
     {
+      "username": "Sanderka",
+      "submittedStories": 1,
+      "comments": 29,
+      "substantiveComments": 28,
+      "ownStoryComments": 12,
+      "storiesCommented": 16
+    },
+    {
       "username": "OldGuard",
       "submittedStories": 0,
       "comments": 28,
@@ -153,14 +161,6 @@
       "substantiveComments": 27,
       "ownStoryComments": 0,
       "storiesCommented": 13
-    },
-    {
-      "username": "Sanderka",
-      "submittedStories": 1,
-      "comments": 26,
-      "substantiveComments": 25,
-      "ownStoryComments": 11,
-      "storiesCommented": 14
     },
     {
       "username": "Storm",
@@ -1091,13 +1091,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35825",
       "author": "Sanderka",
       "publishedAt": "2026-11-21T21:35+01:00",
-      "comments": 33,
-      "substantiveComments": 30,
+      "comments": 34,
+      "substantiveComments": 31,
       "commenters": [
         {
           "username": "Sanderka",
-          "comments": 11,
-          "substantiveComments": 10
+          "comments": 12,
+          "substantiveComments": 11
         },
         {
           "username": "marzan",
@@ -2536,8 +2536,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35707",
       "author": "JolkaK",
       "publishedAt": "2026-10-28T21:05+01:00",
-      "comments": 43,
-      "substantiveComments": 40,
+      "comments": 44,
+      "substantiveComments": 41,
       "commenters": [
         {
           "username": "JolkaK",
@@ -2628,6 +2628,11 @@
           "username": "Robert Raks",
           "comments": 1,
           "substantiveComments": 1
+        },
+        {
+          "username": "Sanderka",
+          "comments": 1,
+          "substantiveComments": 1
         }
       ]
     },
@@ -2636,8 +2641,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35693",
       "author": "tlok303",
       "publishedAt": "2026-10-25T21:30+01:00",
-      "comments": 57,
-      "substantiveComments": 52,
+      "comments": 58,
+      "substantiveComments": 53,
       "commenters": [
         {
           "username": "tlok303",
@@ -2711,6 +2716,11 @@
         },
         {
           "username": "Robert Raks",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "Sanderka",
           "comments": 1,
           "substantiveComments": 1
         },
