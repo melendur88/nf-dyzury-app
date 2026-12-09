@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-09T03:32:13+01:00",
+  "updatedAt": "2026-12-09T09:34:26+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1488,
-    "substantiveComments": 1335
+    "comments": 1489,
+    "substantiveComments": 1336
   },
   "users": [
     {
@@ -85,9 +85,9 @@
     {
       "username": "tlok303",
       "submittedStories": 1,
-      "comments": 43,
-      "substantiveComments": 41,
-      "ownStoryComments": 22,
+      "comments": 44,
+      "substantiveComments": 42,
+      "ownStoryComments": 23,
       "storiesCommented": 12
     },
     {
@@ -2641,13 +2641,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35693",
       "author": "tlok303",
       "publishedAt": "2026-10-25T21:30+01:00",
-      "comments": 58,
-      "substantiveComments": 53,
+      "comments": 59,
+      "substantiveComments": 54,
       "commenters": [
         {
           "username": "tlok303",
-          "comments": 22,
-          "substantiveComments": 21
+          "comments": 23,
+          "substantiveComments": 22
         },
         {
           "username": "Tarnina",
