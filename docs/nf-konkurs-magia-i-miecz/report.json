@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-09T15:36:43+01:00",
+  "updatedAt": "2026-12-09T21:39:03+01:00",
   "summary": {
     "stories": 35,
     "authors": 35,
-    "comments": 1494,
-    "substantiveComments": 1340
+    "comments": 1495,
+    "substantiveComments": 1341
   },
   "users": [
     {
@@ -203,20 +203,20 @@
       "storiesCommented": 10
     },
     {
+      "username": "mitr",
+      "submittedStories": 1,
+      "comments": 20,
+      "substantiveComments": 20,
+      "ownStoryComments": 9,
+      "storiesCommented": 7
+    },
+    {
       "username": "dawidiq150",
       "submittedStories": 1,
       "comments": 19,
       "substantiveComments": 18,
       "ownStoryComments": 9,
       "storiesCommented": 9
-    },
-    {
-      "username": "mitr",
-      "submittedStories": 1,
-      "comments": 19,
-      "substantiveComments": 19,
-      "ownStoryComments": 9,
-      "storiesCommented": 6
     },
     {
       "username": "Hesket",
@@ -1996,8 +1996,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35663",
       "author": "OneTwo",
       "publishedAt": "2026-11-06T18:58+01:00",
-      "comments": 53,
-      "substantiveComments": 47,
+      "comments": 54,
+      "substantiveComments": 48,
       "commenters": [
         {
           "username": "OneTwo",
@@ -2073,6 +2073,11 @@
           "username": "melendur88",
           "comments": 1,
           "substantiveComments": 0
+        },
+        {
+          "username": "mitr",
+          "comments": 1,
+          "substantiveComments": 1
         },
         {
           "username": "nul",
