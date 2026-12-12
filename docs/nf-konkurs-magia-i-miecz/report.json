@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-12T03:59:15+01:00",
+  "updatedAt": "2026-12-12T10:01:34+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1415,
-    "substantiveComments": 1276
+    "comments": 1416,
+    "substantiveComments": 1277
   },
   "users": [
     {
@@ -21,10 +21,10 @@
     {
       "username": "marzan",
       "submittedStories": 1,
-      "comments": 138,
-      "substantiveComments": 134,
+      "comments": 139,
+      "substantiveComments": 135,
       "ownStoryComments": 35,
-      "storiesCommented": 31
+      "storiesCommented": 32
     },
     {
       "username": "regulatorzy",
@@ -978,8 +978,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35846",
       "author": "ManeTekelFares",
       "publishedAt": "2026-11-28T13:46+01:00",
-      "comments": 14,
-      "substantiveComments": 13,
+      "comments": 15,
+      "substantiveComments": 14,
       "commenters": [
         {
           "username": "ManeTekelFares",
@@ -1003,6 +1003,11 @@
         },
         {
           "username": "dawidiq150",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "marzan",
           "comments": 1,
           "substantiveComments": 1
         },
