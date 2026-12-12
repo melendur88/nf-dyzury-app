@@ -1,0 +1,163 @@
+{
+  "month": "2026-11",
+  "period": "01.11.2026 - 30.11.2026",
+  "commentsThrough": "12.12.2026",
+  "updatedAt": "2026-12-13T00:01:53+01:00",
+  "results": [
+    {
+      "username": "Ambush",
+      "weekdays": [
+        "poniedzialek"
+      ],
+      "eligible": 5,
+      "commented": 3,
+      "ownStories": 0,
+      "percentage": 60.0,
+      "passed": true
+    },
+    {
+      "username": "beeeecki",
+      "weekdays": [
+        "poniedzialek"
+      ],
+      "eligible": 5,
+      "commented": 4,
+      "ownStories": 0,
+      "percentage": 80.0,
+      "passed": true
+    },
+    {
+      "username": "zygfryd89",
+      "weekdays": [
+        "wtorek"
+      ],
+      "eligible": 6,
+      "commented": 4,
+      "ownStories": 0,
+      "percentage": 66.7,
+      "passed": true
+    },
+    {
+      "username": "Marszawa",
+      "weekdays": [
+        "wtorek"
+      ],
+      "eligible": 6,
+      "commented": 3,
+      "ownStories": 0,
+      "percentage": 50.0,
+      "passed": true
+    },
+    {
+      "username": "ManeTekelFares",
+      "weekdays": [
+        "wtorek"
+      ],
+      "eligible": 6,
+      "commented": 4,
+      "ownStories": 0,
+      "percentage": 66.7,
+      "passed": true
+    },
+    {
+      "username": "regulatorzy",
+      "weekdays": [
+        "sroda",
+        "sobota"
+      ],
+      "eligible": 11,
+      "commented": 11,
+      "ownStories": 0,
+      "percentage": 100.0,
+      "passed": true
+    },
+    {
+      "username": "marzan",
+      "weekdays": [
+        "sroda"
+      ],
+      "eligible": 5,
+      "commented": 5,
+      "ownStories": 0,
+      "percentage": 100.0,
+      "passed": true
+    },
+    {
+      "username": "Sagitt",
+      "weekdays": [
+        "czwartek"
+      ],
+      "eligible": 2,
+      "commented": 0,
+      "ownStories": 0,
+      "percentage": 0.0,
+      "passed": false
+    },
+    {
+      "username": "barniusz",
+      "weekdays": [
+        "czwartek"
+      ],
+      "eligible": 2,
+      "commented": 2,
+      "ownStories": 0,
+      "percentage": 100.0,
+      "passed": true
+    },
+    {
+      "username": "MichaelBullfinch",
+      "weekdays": [
+        "piatek"
+      ],
+      "eligible": 3,
+      "commented": 1,
+      "ownStories": 0,
+      "percentage": 33.3,
+      "passed": false
+    },
+    {
+      "username": "OldGuard",
+      "weekdays": [
+        "piatek"
+      ],
+      "eligible": 3,
+      "commented": 0,
+      "ownStories": 0,
+      "percentage": 0.0,
+      "passed": false
+    },
+    {
+      "username": "bruce",
+      "weekdays": [
+        "sobota"
+      ],
+      "eligible": 6,
+      "commented": 6,
+      "ownStories": 0,
+      "percentage": 100.0,
+      "passed": true
+    },
+    {
+      "username": "Bardjaskier",
+      "weekdays": [
+        "niedziela"
+      ],
+      "eligible": 8,
+      "commented": 8,
+      "ownStories": 0,
+      "percentage": 100.0,
+      "passed": true
+    },
+    {
+      "username": "OneTwo",
+      "weekdays": [
+        "niedziela"
+      ],
+      "eligible": 8,
+      "commented": 8,
+      "ownStories": 0,
+      "percentage": 100.0,
+      "passed": true
+    }
+  ]
+}
