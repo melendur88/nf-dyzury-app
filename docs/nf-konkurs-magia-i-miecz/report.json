@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-13T16:12:35+01:00",
+  "updatedAt": "2026-12-13T22:14:52+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1428,
-    "substantiveComments": 1289
+    "comments": 1432,
+    "substantiveComments": 1293
   },
   "users": [
     {
@@ -53,17 +53,17 @@
     {
       "username": "beeeecki",
       "submittedStories": 1,
-      "comments": 56,
-      "substantiveComments": 53,
+      "comments": 57,
+      "substantiveComments": 54,
       "ownStoryComments": 32,
-      "storiesCommented": 13
+      "storiesCommented": 14
     },
     {
       "username": "OneTwo",
       "submittedStories": 1,
-      "comments": 52,
-      "substantiveComments": 51,
-      "ownStoryComments": 15,
+      "comments": 53,
+      "substantiveComments": 52,
+      "ownStoryComments": 16,
       "storiesCommented": 33
     },
     {
@@ -171,20 +171,20 @@
       "storiesCommented": 11
     },
     {
+      "username": "mitr",
+      "submittedStories": 1,
+      "comments": 23,
+      "substantiveComments": 23,
+      "ownStoryComments": 12,
+      "storiesCommented": 7
+    },
+    {
       "username": "Darkside",
       "submittedStories": 0,
       "comments": 23,
       "substantiveComments": 23,
       "ownStoryComments": 0,
       "storiesCommented": 19
-    },
-    {
-      "username": "mitr",
-      "submittedStories": 1,
-      "comments": 22,
-      "substantiveComments": 22,
-      "ownStoryComments": 11,
-      "storiesCommented": 7
     },
     {
       "username": "Ajas",
@@ -467,6 +467,14 @@
       "storiesCommented": 1
     },
     {
+      "username": "krar85",
+      "submittedStories": 0,
+      "comments": 1,
+      "substantiveComments": 1,
+      "ownStoryComments": 0,
+      "storiesCommented": 1
+    },
+    {
       "username": "L.Keller",
       "submittedStories": 0,
       "comments": 1,
@@ -731,13 +739,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35769",
       "author": "mitr",
       "publishedAt": "2026-11-30T23:55+01:00",
-      "comments": 30,
-      "substantiveComments": 29,
+      "comments": 31,
+      "substantiveComments": 30,
       "commenters": [
         {
           "username": "mitr",
-          "comments": 11,
-          "substantiveComments": 11
+          "comments": 12,
+          "substantiveComments": 12
         },
         {
           "username": "regulatorzy",
@@ -876,8 +884,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 27,
-      "substantiveComments": 25,
+      "comments": 28,
+      "substantiveComments": 26,
       "commenters": [
         {
           "username": "Karplona",
@@ -906,6 +914,11 @@
         },
         {
           "username": "ac",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "beeeecki",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -2096,13 +2109,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35663",
       "author": "OneTwo",
       "publishedAt": "2026-11-06T18:58+01:00",
-      "comments": 57,
-      "substantiveComments": 51,
+      "comments": 58,
+      "substantiveComments": 52,
       "commenters": [
         {
           "username": "OneTwo",
-          "comments": 15,
-          "substantiveComments": 15
+          "comments": 16,
+          "substantiveComments": 16
         },
         {
           "username": "Szafirowy Smok",
@@ -2681,8 +2694,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35651",
       "author": "beeeecki",
       "publishedAt": "2026-10-23T14:21+02:00",
-      "comments": 95,
-      "substantiveComments": 88,
+      "comments": 96,
+      "substantiveComments": 89,
       "commenters": [
         {
           "username": "beeeecki",
@@ -2796,6 +2809,11 @@
         },
         {
           "username": "jonaszf",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "krar85",
           "comments": 1,
           "substantiveComments": 1
         },
