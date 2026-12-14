@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-13T22:14:52+01:00",
+  "updatedAt": "2026-12-14T04:17:03+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1432,
-    "substantiveComments": 1293
+    "comments": 1434,
+    "substantiveComments": 1295
   },
   "users": [
     {
@@ -163,20 +163,20 @@
       "storiesCommented": 12
     },
     {
+      "username": "mitr",
+      "submittedStories": 1,
+      "comments": 24,
+      "substantiveComments": 24,
+      "ownStoryComments": 12,
+      "storiesCommented": 8
+    },
+    {
       "username": "Storm",
       "submittedStories": 1,
       "comments": 24,
       "substantiveComments": 23,
       "ownStoryComments": 13,
       "storiesCommented": 11
-    },
-    {
-      "username": "mitr",
-      "submittedStories": 1,
-      "comments": 23,
-      "substantiveComments": 23,
-      "ownStoryComments": 12,
-      "storiesCommented": 7
     },
     {
       "username": "Darkside",
@@ -235,20 +235,20 @@
       "storiesCommented": 17
     },
     {
+      "username": "BioHazard",
+      "submittedStories": 1,
+      "comments": 17,
+      "substantiveComments": 17,
+      "ownStoryComments": 8,
+      "storiesCommented": 10
+    },
+    {
       "username": "MeridaHolmes",
       "submittedStories": 1,
       "comments": 17,
       "substantiveComments": 17,
       "ownStoryComments": 8,
       "storiesCommented": 4
-    },
-    {
-      "username": "BioHazard",
-      "submittedStories": 1,
-      "comments": 16,
-      "substantiveComments": 16,
-      "ownStoryComments": 8,
-      "storiesCommented": 9
     },
     {
       "username": "Tarnina",
@@ -569,8 +569,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35857",
       "author": "Eldil",
       "publishedAt": "2026-12-01T01:18+01:00",
-      "comments": 10,
-      "substantiveComments": 10,
+      "comments": 11,
+      "substantiveComments": 11,
       "commenters": [
         {
           "username": "ac",
@@ -589,6 +589,11 @@
         },
         {
           "username": "barniusz",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "BioHazard",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -839,8 +844,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35853",
       "author": "ac",
       "publishedAt": "2026-11-30T20:59+01:00",
-      "comments": 22,
-      "substantiveComments": 20,
+      "comments": 23,
+      "substantiveComments": 21,
       "commenters": [
         {
           "username": "ac",
@@ -871,6 +876,11 @@
           "username": "marzan",
           "comments": 2,
           "substantiveComments": 2
+        },
+        {
+          "username": "mitr",
+          "comments": 1,
+          "substantiveComments": 1
         },
         {
           "username": "OneTwo",
