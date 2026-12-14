@@ -1,63 +1,63 @@
 {
-  "month": "2026-11",
-  "period": "01.11.2026 - 30.11.2026",
-  "commentsThrough": "12.12.2026",
-  "updatedAt": "2026-12-13T21:32:06+01:00",
+  "month": "2026-12",
+  "period": "01.12.2026 - 31.12.2026",
+  "commentsThrough": "12.01.2027",
+  "updatedAt": "2026-12-14T21:30:51+01:00",
   "results": [
     {
       "username": "Ambush",
       "weekdays": [
         "poniedzialek"
       ],
-      "eligible": 5,
-      "commented": 3,
+      "eligible": 1,
+      "commented": 0,
       "ownStories": 0,
-      "percentage": 60.0,
-      "passed": true
+      "percentage": 0.0,
+      "passed": false
     },
     {
       "username": "beeeecki",
       "weekdays": [
         "poniedzialek"
       ],
-      "eligible": 5,
-      "commented": 4,
+      "eligible": 1,
+      "commented": 0,
       "ownStories": 0,
-      "percentage": 80.0,
-      "passed": true
+      "percentage": 0.0,
+      "passed": false
     },
     {
       "username": "zygfryd89",
       "weekdays": [
         "wtorek"
       ],
-      "eligible": 6,
-      "commented": 4,
+      "eligible": 1,
+      "commented": 0,
       "ownStories": 0,
-      "percentage": 66.7,
-      "passed": true
+      "percentage": 0.0,
+      "passed": false
     },
     {
       "username": "Marszawa",
       "weekdays": [
         "wtorek"
       ],
-      "eligible": 6,
-      "commented": 3,
+      "eligible": 1,
+      "commented": 0,
       "ownStories": 0,
-      "percentage": 50.0,
-      "passed": true
+      "percentage": 0.0,
+      "passed": false
     },
     {
       "username": "ManeTekelFares",
       "weekdays": [
         "wtorek"
       ],
-      "eligible": 6,
-      "commented": 4,
+      "eligible": 1,
+      "commented": 0,
       "ownStories": 0,
-      "percentage": 66.7,
-      "passed": true
+      "percentage": 0.0,
+      "passed": false
     },
     {
       "username": "regulatorzy",
@@ -65,8 +65,8 @@
         "sroda",
         "sobota"
       ],
-      "eligible": 11,
-      "commented": 11,
+      "eligible": 6,
+      "commented": 6,
       "ownStories": 0,
       "percentage": 100.0,
       "passed": true
@@ -76,8 +76,8 @@
       "weekdays": [
         "sroda"
       ],
-      "eligible": 5,
-      "commented": 5,
+      "eligible": 4,
+      "commented": 4,
       "ownStories": 0,
       "percentage": 100.0,
       "passed": true
@@ -87,7 +87,7 @@
       "weekdays": [
         "czwartek"
       ],
-      "eligible": 2,
+      "eligible": 1,
       "commented": 0,
       "ownStories": 0,
       "percentage": 0.0,
@@ -98,8 +98,8 @@
       "weekdays": [
         "czwartek"
       ],
-      "eligible": 2,
-      "commented": 2,
+      "eligible": 1,
+      "commented": 1,
       "ownStories": 0,
       "percentage": 100.0,
       "passed": true
@@ -109,18 +109,7 @@
       "weekdays": [
         "piatek"
       ],
-      "eligible": 3,
-      "commented": 1,
-      "ownStories": 0,
-      "percentage": 33.3,
-      "passed": false
-    },
-    {
-      "username": "OldGuard",
-      "weekdays": [
-        "piatek"
-      ],
-      "eligible": 3,
+      "eligible": 1,
       "commented": 0,
       "ownStories": 0,
       "percentage": 0.0,
@@ -129,10 +118,11 @@
     {
       "username": "bruce",
       "weekdays": [
+        "piatek",
         "sobota"
       ],
-      "eligible": 6,
-      "commented": 6,
+      "eligible": 3,
+      "commented": 3,
       "ownStories": 0,
       "percentage": 100.0,
       "passed": true
@@ -142,9 +132,9 @@
       "weekdays": [
         "niedziela"
       ],
-      "eligible": 8,
-      "commented": 8,
-      "ownStories": 0,
+      "eligible": 5,
+      "commented": 5,
+      "ownStories": 1,
       "percentage": 100.0,
       "passed": true
     },
@@ -153,10 +143,10 @@
       "weekdays": [
         "niedziela"
       ],
-      "eligible": 8,
-      "commented": 8,
+      "eligible": 6,
+      "commented": 3,
       "ownStories": 0,
-      "percentage": 100.0,
+      "percentage": 50.0,
       "passed": true
     }
   ]
