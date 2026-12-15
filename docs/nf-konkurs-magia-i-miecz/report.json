@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-15T16:30:24+01:00",
+  "updatedAt": "2026-12-15T22:32:41+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1446,
-    "substantiveComments": 1307
+    "comments": 1448,
+    "substantiveComments": 1309
   },
   "users": [
     {
@@ -37,9 +37,9 @@
     {
       "username": "Finkla",
       "submittedStories": 1,
-      "comments": 81,
-      "substantiveComments": 72,
-      "ownStoryComments": 43,
+      "comments": 82,
+      "substantiveComments": 73,
+      "ownStoryComments": 44,
       "storiesCommented": 18
     },
     {
@@ -125,10 +125,10 @@
     {
       "username": "ac",
       "submittedStories": 1,
-      "comments": 28,
-      "substantiveComments": 27,
+      "comments": 29,
+      "substantiveComments": 28,
       "ownStoryComments": 10,
-      "storiesCommented": 14
+      "storiesCommented": 15
     },
     {
       "username": "AP",
@@ -1289,13 +1289,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35810",
       "author": "Finkla",
       "publishedAt": "2026-11-20T15:14+01:00",
-      "comments": 94,
-      "substantiveComments": 84,
+      "comments": 96,
+      "substantiveComments": 86,
       "commenters": [
         {
           "username": "Finkla",
-          "comments": 43,
-          "substantiveComments": 38
+          "comments": 44,
+          "substantiveComments": 39
         },
         {
           "username": "bruce",
@@ -1341,6 +1341,11 @@
           "username": "Marszawa",
           "comments": 2,
           "substantiveComments": 2
+        },
+        {
+          "username": "ac",
+          "comments": 1,
+          "substantiveComments": 1
         },
         {
           "username": "AP",
