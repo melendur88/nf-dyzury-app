@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-14T22:23:48+01:00",
+  "updatedAt": "2026-12-15T04:25:58+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1438,
-    "substantiveComments": 1299
+    "comments": 1440,
+    "substantiveComments": 1301
   },
   "users": [
     {
@@ -117,10 +117,10 @@
     {
       "username": "Sanderka",
       "submittedStories": 1,
-      "comments": 29,
-      "substantiveComments": 28,
+      "comments": 30,
+      "substantiveComments": 29,
       "ownStoryComments": 12,
-      "storiesCommented": 15
+      "storiesCommented": 16
     },
     {
       "username": "AP",
@@ -355,6 +355,14 @@
       "storiesCommented": 2
     },
     {
+      "username": "nul",
+      "submittedStories": 0,
+      "comments": 6,
+      "substantiveComments": 6,
+      "ownStoryComments": 0,
+      "storiesCommented": 4
+    },
+    {
       "username": "Rafael Sanki",
       "submittedStories": 1,
       "comments": 5,
@@ -369,14 +377,6 @@
       "substantiveComments": 5,
       "ownStoryComments": 0,
       "storiesCommented": 5
-    },
-    {
-      "username": "nul",
-      "submittedStories": 0,
-      "comments": 5,
-      "substantiveComments": 5,
-      "ownStoryComments": 0,
-      "storiesCommented": 3
     },
     {
       "username": "Lolainchaos",
@@ -894,8 +894,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 28,
-      "substantiveComments": 26,
+      "comments": 29,
+      "substantiveComments": 27,
       "commenters": [
         {
           "username": "Karplona",
@@ -949,6 +949,11 @@
         },
         {
           "username": "MeridaHolmes",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "nul",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -2709,8 +2714,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35651",
       "author": "beeeecki",
       "publishedAt": "2026-10-23T14:21+02:00",
-      "comments": 97,
-      "substantiveComments": 90,
+      "comments": 98,
+      "substantiveComments": 91,
       "commenters": [
         {
           "username": "beeeecki",
@@ -2854,6 +2859,11 @@
         },
         {
           "username": "Robert Raks",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "Sanderka",
           "comments": 1,
           "substantiveComments": 1
         },
