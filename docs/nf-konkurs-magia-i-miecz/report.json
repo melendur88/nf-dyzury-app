@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-15T04:25:58+01:00",
+  "updatedAt": "2026-12-15T10:28:10+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1440,
-    "substantiveComments": 1301
+    "comments": 1442,
+    "substantiveComments": 1303
   },
   "users": [
     {
@@ -45,8 +45,8 @@
     {
       "username": "bruce",
       "submittedStories": 0,
-      "comments": 70,
-      "substantiveComments": 58,
+      "comments": 71,
+      "substantiveComments": 59,
       "ownStoryComments": 0,
       "storiesCommented": 18
     },
@@ -315,6 +315,14 @@
       "storiesCommented": 7
     },
     {
+      "username": "ManeTekelFares",
+      "submittedStories": 1,
+      "comments": 8,
+      "substantiveComments": 8,
+      "ownStoryComments": 6,
+      "storiesCommented": 3
+    },
+    {
       "username": "Ślimak Zagłady",
       "submittedStories": 0,
       "comments": 8,
@@ -329,14 +337,6 @@
       "substantiveComments": 7,
       "ownStoryComments": 7,
       "storiesCommented": 1
-    },
-    {
-      "username": "ManeTekelFares",
-      "submittedStories": 1,
-      "comments": 7,
-      "substantiveComments": 7,
-      "ownStoryComments": 5,
-      "storiesCommented": 3
     },
     {
       "username": "mcharazka",
@@ -894,8 +894,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 29,
-      "substantiveComments": 27,
+      "comments": 30,
+      "substantiveComments": 28,
       "commenters": [
         {
           "username": "Karplona",
@@ -909,8 +909,8 @@
         },
         {
           "username": "bruce",
-          "comments": 3,
-          "substantiveComments": 2
+          "comments": 4,
+          "substantiveComments": 3
         },
         {
           "username": "marzan",
@@ -1039,13 +1039,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35846",
       "author": "ManeTekelFares",
       "publishedAt": "2026-11-28T13:46+01:00",
-      "comments": 15,
-      "substantiveComments": 14,
+      "comments": 16,
+      "substantiveComments": 15,
       "commenters": [
         {
           "username": "ManeTekelFares",
-          "comments": 5,
-          "substantiveComments": 5
+          "comments": 6,
+          "substantiveComments": 6
         },
         {
           "username": "bruce",
