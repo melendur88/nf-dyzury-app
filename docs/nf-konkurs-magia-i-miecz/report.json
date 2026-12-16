@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-16T16:39:19+01:00",
+  "updatedAt": "2026-12-16T22:41:33+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1457,
-    "substantiveComments": 1318
+    "comments": 1461,
+    "substantiveComments": 1321
   },
   "users": [
     {
@@ -21,9 +21,9 @@
     {
       "username": "marzan",
       "submittedStories": 1,
-      "comments": 140,
-      "substantiveComments": 136,
-      "ownStoryComments": 35,
+      "comments": 141,
+      "substantiveComments": 137,
+      "ownStoryComments": 36,
       "storiesCommented": 32
     },
     {
@@ -53,9 +53,9 @@
     {
       "username": "beeeecki",
       "submittedStories": 1,
-      "comments": 59,
-      "substantiveComments": 56,
-      "ownStoryComments": 33,
+      "comments": 61,
+      "substantiveComments": 58,
+      "ownStoryComments": 34,
       "storiesCommented": 14
     },
     {
@@ -91,6 +91,14 @@
       "storiesCommented": 11
     },
     {
+      "username": "melendur88",
+      "submittedStories": 1,
+      "comments": 33,
+      "substantiveComments": 12,
+      "ownStoryComments": 9,
+      "storiesCommented": 22
+    },
+    {
       "username": "GalicyjskiZakapior",
       "submittedStories": 1,
       "comments": 32,
@@ -105,14 +113,6 @@
       "substantiveComments": 30,
       "ownStoryComments": 15,
       "storiesCommented": 14
-    },
-    {
-      "username": "melendur88",
-      "submittedStories": 1,
-      "comments": 32,
-      "substantiveComments": 12,
-      "ownStoryComments": 9,
-      "storiesCommented": 21
     },
     {
       "username": "Sanderka",
@@ -899,8 +899,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 33,
-      "substantiveComments": 31,
+      "comments": 34,
+      "substantiveComments": 32,
       "commenters": [
         {
           "username": "Karplona",
@@ -923,17 +923,17 @@
           "substantiveComments": 3
         },
         {
+          "username": "beeeecki",
+          "comments": 2,
+          "substantiveComments": 2
+        },
+        {
           "username": "Szafirowy Smok",
           "comments": 2,
           "substantiveComments": 2
         },
         {
           "username": "ac",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
-          "username": "beeeecki",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -1119,7 +1119,7 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35783",
       "author": "AP",
       "publishedAt": "2026-11-27T10:17+01:00",
-      "comments": 27,
+      "comments": 28,
       "substantiveComments": 23,
       "commenters": [
         {
@@ -1156,6 +1156,11 @@
           "username": "marzan",
           "comments": 1,
           "substantiveComments": 1
+        },
+        {
+          "username": "melendur88",
+          "comments": 1,
+          "substantiveComments": 0
         },
         {
           "username": "OneTwo",
@@ -2739,13 +2744,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35651",
       "author": "beeeecki",
       "publishedAt": "2026-10-23T14:21+02:00",
-      "comments": 98,
-      "substantiveComments": 91,
+      "comments": 99,
+      "substantiveComments": 92,
       "commenters": [
         {
           "username": "beeeecki",
-          "comments": 33,
-          "substantiveComments": 32
+          "comments": 34,
+          "substantiveComments": 33
         },
         {
           "username": "Finkla",
@@ -3579,13 +3584,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35638",
       "author": "marzan",
       "publishedAt": "2026-10-16T00:02+02:00",
-      "comments": 95,
-      "substantiveComments": 91,
+      "comments": 96,
+      "substantiveComments": 92,
       "commenters": [
         {
           "username": "marzan",
-          "comments": 35,
-          "substantiveComments": 35
+          "comments": 36,
+          "substantiveComments": 36
         },
         {
           "username": "Szafirowy Smok",
