@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-16T04:34:51+01:00",
+  "updatedAt": "2026-12-16T10:37:06+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1451,
-    "substantiveComments": 1312
+    "comments": 1453,
+    "substantiveComments": 1314
   },
   "users": [
     {
@@ -45,8 +45,8 @@
     {
       "username": "bruce",
       "submittedStories": 0,
-      "comments": 71,
-      "substantiveComments": 59,
+      "comments": 72,
+      "substantiveComments": 60,
       "ownStoryComments": 0,
       "storiesCommented": 18
     },
@@ -125,8 +125,8 @@
     {
       "username": "ac",
       "submittedStories": 1,
-      "comments": 29,
-      "substantiveComments": 28,
+      "comments": 30,
+      "substantiveComments": 29,
       "ownStoryComments": 10,
       "storiesCommented": 15
     },
@@ -894,8 +894,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 31,
-      "substantiveComments": 29,
+      "comments": 32,
+      "substantiveComments": 30,
       "commenters": [
         {
           "username": "Karplona",
@@ -903,14 +903,14 @@
           "substantiveComments": 8
         },
         {
-          "username": "regulatorzy",
+          "username": "bruce",
           "comments": 5,
           "substantiveComments": 4
         },
         {
-          "username": "bruce",
-          "comments": 4,
-          "substantiveComments": 3
+          "username": "regulatorzy",
+          "comments": 5,
+          "substantiveComments": 4
         },
         {
           "username": "marzan",
@@ -1289,8 +1289,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35810",
       "author": "Finkla",
       "publishedAt": "2026-11-20T15:14+01:00",
-      "comments": 96,
-      "substantiveComments": 86,
+      "comments": 97,
+      "substantiveComments": 87,
       "commenters": [
         {
           "username": "Finkla",
@@ -1328,6 +1328,11 @@
           "substantiveComments": 3
         },
         {
+          "username": "ac",
+          "comments": 2,
+          "substantiveComments": 2
+        },
+        {
           "username": "barniusz",
           "comments": 2,
           "substantiveComments": 2
@@ -1341,11 +1346,6 @@
           "username": "Marszawa",
           "comments": 2,
           "substantiveComments": 2
-        },
-        {
-          "username": "ac",
-          "comments": 1,
-          "substantiveComments": 1
         },
         {
           "username": "AP",
