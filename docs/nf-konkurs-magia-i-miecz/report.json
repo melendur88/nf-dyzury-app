@@ -2,20 +2,20 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-17T16:48:17+01:00",
+  "updatedAt": "2026-12-17T22:50:27+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1469,
-    "substantiveComments": 1327
+    "comments": 1472,
+    "substantiveComments": 1330
   },
   "users": [
     {
       "username": "Szafirowy Smok",
       "submittedStories": 1,
-      "comments": 151,
-      "substantiveComments": 131,
-      "ownStoryComments": 36,
+      "comments": 152,
+      "substantiveComments": 132,
+      "ownStoryComments": 37,
       "storiesCommented": 34
     },
     {
@@ -355,6 +355,14 @@
       "storiesCommented": 2
     },
     {
+      "username": "Ambush",
+      "submittedStories": 0,
+      "comments": 6,
+      "substantiveComments": 6,
+      "ownStoryComments": 0,
+      "storiesCommented": 6
+    },
+    {
       "username": "nul",
       "submittedStories": 0,
       "comments": 6,
@@ -369,14 +377,6 @@
       "substantiveComments": 5,
       "ownStoryComments": 5,
       "storiesCommented": 1
-    },
-    {
-      "username": "Ambush",
-      "submittedStories": 0,
-      "comments": 5,
-      "substantiveComments": 5,
-      "ownStoryComments": 0,
-      "storiesCommented": 5
     },
     {
       "username": "Lolainchaos",
@@ -427,6 +427,14 @@
       "storiesCommented": 1
     },
     {
+      "username": "krar85",
+      "submittedStories": 0,
+      "comments": 2,
+      "substantiveComments": 2,
+      "ownStoryComments": 0,
+      "storiesCommented": 2
+    },
+    {
       "username": "Eldil",
       "submittedStories": 1,
       "comments": 1,
@@ -460,14 +468,6 @@
     },
     {
       "username": "Grzesiek12",
-      "submittedStories": 0,
-      "comments": 1,
-      "substantiveComments": 1,
-      "ownStoryComments": 0,
-      "storiesCommented": 1
-    },
-    {
-      "username": "krar85",
       "submittedStories": 0,
       "comments": 1,
       "substantiveComments": 1,
@@ -2159,8 +2159,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35663",
       "author": "OneTwo",
       "publishedAt": "2026-11-06T18:58+01:00",
-      "comments": 61,
-      "substantiveComments": 55,
+      "comments": 62,
+      "substantiveComments": 56,
       "commenters": [
         {
           "username": "OneTwo",
@@ -2221,6 +2221,11 @@
           "username": "regulatorzy",
           "comments": 2,
           "substantiveComments": 2
+        },
+        {
+          "username": "Ambush",
+          "comments": 1,
+          "substantiveComments": 1
         },
         {
           "username": "CZARNA2",
@@ -3289,13 +3294,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35590",
       "author": "Szafirowy Smok",
       "publishedAt": "2026-10-16T05:33+02:00",
-      "comments": 86,
-      "substantiveComments": 78,
+      "comments": 88,
+      "substantiveComments": 80,
       "commenters": [
         {
           "username": "Szafirowy Smok",
-          "comments": 36,
-          "substantiveComments": 34
+          "comments": 37,
+          "substantiveComments": 35
         },
         {
           "username": "marzan",
@@ -3399,6 +3404,11 @@
         },
         {
           "username": "JolkaK",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "krar85",
           "comments": 1,
           "substantiveComments": 1
         },
