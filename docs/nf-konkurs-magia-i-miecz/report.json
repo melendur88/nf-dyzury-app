@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-17T04:43:42+01:00",
+  "updatedAt": "2026-12-17T10:45:58+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1464,
-    "substantiveComments": 1322
+    "comments": 1468,
+    "substantiveComments": 1326
   },
   "users": [
     {
@@ -61,9 +61,9 @@
     {
       "username": "OneTwo",
       "submittedStories": 1,
-      "comments": 53,
-      "substantiveComments": 52,
-      "ownStoryComments": 16,
+      "comments": 54,
+      "substantiveComments": 53,
+      "ownStoryComments": 17,
       "storiesCommented": 33
     },
     {
@@ -171,6 +171,14 @@
       "storiesCommented": 12
     },
     {
+      "username": "JolkaK",
+      "submittedStories": 1,
+      "comments": 24,
+      "substantiveComments": 24,
+      "ownStoryComments": 14,
+      "storiesCommented": 9
+    },
+    {
       "username": "Storm",
       "submittedStories": 1,
       "comments": 24,
@@ -185,14 +193,6 @@
       "substantiveComments": 23,
       "ownStoryComments": 0,
       "storiesCommented": 19
-    },
-    {
-      "username": "JolkaK",
-      "submittedStories": 1,
-      "comments": 22,
-      "substantiveComments": 22,
-      "ownStoryComments": 14,
-      "storiesCommented": 9
     },
     {
       "username": "Ajas",
@@ -235,20 +235,20 @@
       "storiesCommented": 11
     },
     {
+      "username": "MeridaHolmes",
+      "submittedStories": 1,
+      "comments": 18,
+      "substantiveComments": 18,
+      "ownStoryComments": 9,
+      "storiesCommented": 4
+    },
+    {
       "username": "Hesket",
       "submittedStories": 0,
       "comments": 18,
       "substantiveComments": 18,
       "ownStoryComments": 0,
       "storiesCommented": 17
-    },
-    {
-      "username": "MeridaHolmes",
-      "submittedStories": 1,
-      "comments": 17,
-      "substantiveComments": 17,
-      "ownStoryComments": 8,
-      "storiesCommented": 4
     },
     {
       "username": "Tarnina",
@@ -899,8 +899,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 35,
-      "substantiveComments": 33,
+      "comments": 36,
+      "substantiveComments": 34,
       "commenters": [
         {
           "username": "Karplona",
@@ -928,6 +928,11 @@
           "substantiveComments": 2
         },
         {
+          "username": "JolkaK",
+          "comments": 2,
+          "substantiveComments": 2
+        },
+        {
           "username": "Szafirowy Smok",
           "comments": 2,
           "substantiveComments": 2
@@ -949,11 +954,6 @@
         },
         {
           "username": "Hesket",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
-          "username": "JolkaK",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -984,13 +984,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35851",
       "author": "MeridaHolmes",
       "publishedAt": "2026-11-29T14:07+01:00",
-      "comments": 26,
-      "substantiveComments": 26,
+      "comments": 27,
+      "substantiveComments": 27,
       "commenters": [
         {
           "username": "MeridaHolmes",
-          "comments": 8,
-          "substantiveComments": 8
+          "comments": 9,
+          "substantiveComments": 9
         },
         {
           "username": "marzan",
@@ -2159,13 +2159,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35663",
       "author": "OneTwo",
       "publishedAt": "2026-11-06T18:58+01:00",
-      "comments": 59,
-      "substantiveComments": 53,
+      "comments": 61,
+      "substantiveComments": 55,
       "commenters": [
         {
           "username": "OneTwo",
-          "comments": 16,
-          "substantiveComments": 16
+          "comments": 17,
+          "substantiveComments": 17
         },
         {
           "username": "Szafirowy Smok",
@@ -2208,6 +2208,11 @@
           "substantiveComments": 2
         },
         {
+          "username": "JolkaK",
+          "comments": 2,
+          "substantiveComments": 2
+        },
+        {
           "username": "MichaelBullfinch",
           "comments": 2,
           "substantiveComments": 2
@@ -2229,11 +2234,6 @@
         },
         {
           "username": "GalicyjskiZakapior",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
-          "username": "JolkaK",
           "comments": 1,
           "substantiveComments": 1
         },
