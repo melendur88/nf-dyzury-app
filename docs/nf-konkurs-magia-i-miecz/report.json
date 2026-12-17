@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-16T22:41:33+01:00",
+  "updatedAt": "2026-12-17T04:43:42+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1461,
-    "substantiveComments": 1321
+    "comments": 1464,
+    "substantiveComments": 1322
   },
   "users": [
     {
@@ -93,10 +93,10 @@
     {
       "username": "melendur88",
       "submittedStories": 1,
-      "comments": 33,
+      "comments": 34,
       "substantiveComments": 12,
       "ownStoryComments": 9,
-      "storiesCommented": 22
+      "storiesCommented": 23
     },
     {
       "username": "GalicyjskiZakapior",
@@ -133,9 +133,9 @@
     {
       "username": "AP",
       "submittedStories": 1,
-      "comments": 28,
+      "comments": 29,
       "substantiveComments": 26,
-      "ownStoryComments": 12,
+      "ownStoryComments": 13,
       "storiesCommented": 12
     },
     {
@@ -291,20 +291,20 @@
       "storiesCommented": 7
     },
     {
+      "username": "Karplona",
+      "submittedStories": 1,
+      "comments": 12,
+      "substantiveComments": 12,
+      "ownStoryComments": 9,
+      "storiesCommented": 4
+    },
+    {
       "username": "Paweł_Sawicki",
       "submittedStories": 0,
       "comments": 12,
       "substantiveComments": 11,
       "ownStoryComments": 0,
       "storiesCommented": 3
-    },
-    {
-      "username": "Karplona",
-      "submittedStories": 1,
-      "comments": 11,
-      "substantiveComments": 11,
-      "ownStoryComments": 8,
-      "storiesCommented": 4
     },
     {
       "username": "freki",
@@ -899,13 +899,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 34,
-      "substantiveComments": 32,
+      "comments": 35,
+      "substantiveComments": 33,
       "commenters": [
         {
           "username": "Karplona",
-          "comments": 8,
-          "substantiveComments": 8
+          "comments": 9,
+          "substantiveComments": 9
         },
         {
           "username": "bruce",
@@ -1094,13 +1094,18 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35844",
       "author": "mszop",
       "publishedAt": "2026-11-27T22:32+01:00",
-      "comments": 3,
+      "comments": 4,
       "substantiveComments": 3,
       "commenters": [
         {
           "username": "Darkside",
           "comments": 1,
           "substantiveComments": 1
+        },
+        {
+          "username": "melendur88",
+          "comments": 1,
+          "substantiveComments": 0
         },
         {
           "username": "regulatorzy",
@@ -1119,12 +1124,12 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35783",
       "author": "AP",
       "publishedAt": "2026-11-27T10:17+01:00",
-      "comments": 28,
+      "comments": 29,
       "substantiveComments": 23,
       "commenters": [
         {
           "username": "AP",
-          "comments": 12,
+          "comments": 13,
           "substantiveComments": 10
         },
         {
