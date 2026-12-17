@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-17T10:45:58+01:00",
+  "updatedAt": "2026-12-17T16:48:17+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1468,
-    "substantiveComments": 1326
+    "comments": 1469,
+    "substantiveComments": 1327
   },
   "users": [
     {
@@ -99,6 +99,14 @@
       "storiesCommented": 23
     },
     {
+      "username": "Sanderka",
+      "submittedStories": 1,
+      "comments": 33,
+      "substantiveComments": 32,
+      "ownStoryComments": 12,
+      "storiesCommented": 18
+    },
+    {
       "username": "GalicyjskiZakapior",
       "submittedStories": 1,
       "comments": 32,
@@ -113,14 +121,6 @@
       "substantiveComments": 30,
       "ownStoryComments": 15,
       "storiesCommented": 14
-    },
-    {
-      "username": "Sanderka",
-      "submittedStories": 1,
-      "comments": 32,
-      "substantiveComments": 31,
-      "ownStoryComments": 12,
-      "storiesCommented": 18
     },
     {
       "username": "ac",
@@ -2749,8 +2749,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35651",
       "author": "beeeecki",
       "publishedAt": "2026-10-23T14:21+02:00",
-      "comments": 99,
-      "substantiveComments": 92,
+      "comments": 100,
+      "substantiveComments": 93,
       "commenters": [
         {
           "username": "beeeecki",
@@ -2814,6 +2814,11 @@
         },
         {
           "username": "regulatorzy",
+          "comments": 2,
+          "substantiveComments": 2
+        },
+        {
+          "username": "Sanderka",
           "comments": 2,
           "substantiveComments": 2
         },
@@ -2894,11 +2899,6 @@
         },
         {
           "username": "Robert Raks",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
-          "username": "Sanderka",
           "comments": 1,
           "substantiveComments": 1
         },
