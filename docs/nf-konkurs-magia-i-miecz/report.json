@@ -2,20 +2,20 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-18T10:54:52+01:00",
+  "updatedAt": "2026-12-18T16:57:07+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1483,
-    "substantiveComments": 1341
+    "comments": 1487,
+    "substantiveComments": 1345
   },
   "users": [
     {
       "username": "Szafirowy Smok",
       "submittedStories": 1,
-      "comments": 153,
-      "substantiveComments": 133,
-      "ownStoryComments": 38,
+      "comments": 154,
+      "substantiveComments": 134,
+      "ownStoryComments": 39,
       "storiesCommented": 34
     },
     {
@@ -61,17 +61,17 @@
     {
       "username": "OneTwo",
       "submittedStories": 1,
-      "comments": 55,
-      "substantiveComments": 54,
-      "ownStoryComments": 18,
+      "comments": 56,
+      "substantiveComments": 55,
+      "ownStoryComments": 19,
       "storiesCommented": 33
     },
     {
       "username": "Bardjaskier",
       "submittedStories": 1,
-      "comments": 51,
-      "substantiveComments": 43,
-      "ownStoryComments": 38,
+      "comments": 52,
+      "substantiveComments": 44,
+      "ownStoryComments": 39,
       "storiesCommented": 7
     },
     {
@@ -227,6 +227,14 @@
       "storiesCommented": 9
     },
     {
+      "username": "Hesket",
+      "submittedStories": 0,
+      "comments": 19,
+      "substantiveComments": 19,
+      "ownStoryComments": 0,
+      "storiesCommented": 18
+    },
+    {
       "username": "BioHazard",
       "submittedStories": 1,
       "comments": 18,
@@ -241,14 +249,6 @@
       "substantiveComments": 18,
       "ownStoryComments": 9,
       "storiesCommented": 4
-    },
-    {
-      "username": "Hesket",
-      "submittedStories": 0,
-      "comments": 18,
-      "substantiveComments": 18,
-      "ownStoryComments": 0,
-      "storiesCommented": 17
     },
     {
       "username": "Tarnina",
@@ -2159,13 +2159,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35663",
       "author": "OneTwo",
       "publishedAt": "2026-11-06T18:58+01:00",
-      "comments": 63,
-      "substantiveComments": 57,
+      "comments": 65,
+      "substantiveComments": 59,
       "commenters": [
         {
           "username": "OneTwo",
-          "comments": 18,
-          "substantiveComments": 18
+          "comments": 19,
+          "substantiveComments": 19
         },
         {
           "username": "Szafirowy Smok",
@@ -2239,6 +2239,11 @@
         },
         {
           "username": "GalicyjskiZakapior",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "Hesket",
           "comments": 1,
           "substantiveComments": 1
         },
@@ -3299,13 +3304,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35590",
       "author": "Szafirowy Smok",
       "publishedAt": "2026-10-16T05:33+02:00",
-      "comments": 91,
-      "substantiveComments": 83,
+      "comments": 92,
+      "substantiveComments": 84,
       "commenters": [
         {
           "username": "Szafirowy Smok",
-          "comments": 38,
-          "substantiveComments": 36
+          "comments": 39,
+          "substantiveComments": 37
         },
         {
           "username": "marzan",
@@ -3469,13 +3474,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35647",
       "author": "Bardjaskier",
       "publishedAt": "2026-10-16T05:29+02:00",
-      "comments": 96,
-      "substantiveComments": 86,
+      "comments": 97,
+      "substantiveComments": 87,
       "commenters": [
         {
           "username": "Bardjaskier",
-          "comments": 38,
-          "substantiveComments": 32
+          "comments": 39,
+          "substantiveComments": 33
         },
         {
           "username": "bruce",
