@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-18T16:57:07+01:00",
+  "updatedAt": "2026-12-18T22:59:23+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1487,
-    "substantiveComments": 1345
+    "comments": 1490,
+    "substantiveComments": 1348
   },
   "users": [
     {
@@ -53,9 +53,9 @@
     {
       "username": "beeeecki",
       "submittedStories": 1,
-      "comments": 61,
-      "substantiveComments": 58,
-      "ownStoryComments": 34,
+      "comments": 62,
+      "substantiveComments": 59,
+      "ownStoryComments": 35,
       "storiesCommented": 14
     },
     {
@@ -107,18 +107,18 @@
       "storiesCommented": 23
     },
     {
+      "username": "Marszawa",
+      "submittedStories": 1,
+      "comments": 33,
+      "substantiveComments": 31,
+      "ownStoryComments": 16,
+      "storiesCommented": 14
+    },
+    {
       "username": "GalicyjskiZakapior",
       "submittedStories": 1,
       "comments": 32,
       "substantiveComments": 31,
-      "ownStoryComments": 15,
-      "storiesCommented": 14
-    },
-    {
-      "username": "Marszawa",
-      "submittedStories": 1,
-      "comments": 32,
-      "substantiveComments": 30,
       "ownStoryComments": 15,
       "storiesCommented": 14
     },
@@ -315,20 +315,20 @@
       "storiesCommented": 7
     },
     {
+      "username": "Ślimak Zagłady",
+      "submittedStories": 0,
+      "comments": 9,
+      "substantiveComments": 9,
+      "ownStoryComments": 0,
+      "storiesCommented": 6
+    },
+    {
       "username": "ManeTekelFares",
       "submittedStories": 1,
       "comments": 8,
       "substantiveComments": 8,
       "ownStoryComments": 6,
       "storiesCommented": 3
-    },
-    {
-      "username": "Ślimak Zagłady",
-      "submittedStories": 0,
-      "comments": 8,
-      "substantiveComments": 8,
-      "ownStoryComments": 0,
-      "storiesCommented": 5
     },
     {
       "username": "Asant297",
@@ -1419,13 +1419,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35752",
       "author": "Marszawa",
       "publishedAt": "2026-11-20T11:42+01:00",
-      "comments": 42,
-      "substantiveComments": 35,
+      "comments": 44,
+      "substantiveComments": 37,
       "commenters": [
         {
           "username": "Marszawa",
-          "comments": 15,
-          "substantiveComments": 13
+          "comments": 16,
+          "substantiveComments": 14
         },
         {
           "username": "Ajas",
@@ -1519,6 +1519,11 @@
         },
         {
           "username": "Sanderka",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "Ślimak Zagłady",
           "comments": 1,
           "substantiveComments": 1
         }
@@ -2759,13 +2764,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35651",
       "author": "beeeecki",
       "publishedAt": "2026-10-23T14:21+02:00",
-      "comments": 100,
-      "substantiveComments": 93,
+      "comments": 101,
+      "substantiveComments": 94,
       "commenters": [
         {
           "username": "beeeecki",
-          "comments": 34,
-          "substantiveComments": 33
+          "comments": 35,
+          "substantiveComments": 34
         },
         {
           "username": "Finkla",
