@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-17T22:50:27+01:00",
+  "updatedAt": "2026-12-18T04:52:36+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1472,
-    "substantiveComments": 1330
+    "comments": 1476,
+    "substantiveComments": 1334
   },
   "users": [
     {
@@ -91,20 +91,20 @@
       "storiesCommented": 11
     },
     {
+      "username": "Sanderka",
+      "submittedStories": 1,
+      "comments": 37,
+      "substantiveComments": 36,
+      "ownStoryComments": 12,
+      "storiesCommented": 22
+    },
+    {
       "username": "melendur88",
       "submittedStories": 1,
       "comments": 34,
       "substantiveComments": 12,
       "ownStoryComments": 9,
       "storiesCommented": 23
-    },
-    {
-      "username": "Sanderka",
-      "submittedStories": 1,
-      "comments": 33,
-      "substantiveComments": 32,
-      "ownStoryComments": 12,
-      "storiesCommented": 18
     },
     {
       "username": "GalicyjskiZakapior",
@@ -3129,8 +3129,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35652",
       "author": "Jim",
       "publishedAt": "2026-10-17T18:54+02:00",
-      "comments": 57,
-      "substantiveComments": 51,
+      "comments": 58,
+      "substantiveComments": 52,
       "commenters": [
         {
           "username": "Jim",
@@ -3263,6 +3263,11 @@
           "substantiveComments": 1
         },
         {
+          "username": "Sanderka",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
           "username": "SknerusMacKwacz",
           "comments": 1,
           "substantiveComments": 1
@@ -3294,8 +3299,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35590",
       "author": "Szafirowy Smok",
       "publishedAt": "2026-10-16T05:33+02:00",
-      "comments": 88,
-      "substantiveComments": 80,
+      "comments": 89,
+      "substantiveComments": 81,
       "commenters": [
         {
           "username": "Szafirowy Smok",
@@ -3438,6 +3443,11 @@
           "substantiveComments": 1
         },
         {
+          "username": "Sanderka",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
           "username": "SknerusMacKwacz",
           "comments": 1,
           "substantiveComments": 1
@@ -3459,8 +3469,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35647",
       "author": "Bardjaskier",
       "publishedAt": "2026-10-16T05:29+02:00",
-      "comments": 93,
-      "substantiveComments": 83,
+      "comments": 94,
+      "substantiveComments": 84,
       "commenters": [
         {
           "username": "Bardjaskier",
@@ -3578,6 +3588,11 @@
           "substantiveComments": 1
         },
         {
+          "username": "Sanderka",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
           "username": "SknerusMacKwacz",
           "comments": 1,
           "substantiveComments": 1
@@ -3599,8 +3614,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35638",
       "author": "marzan",
       "publishedAt": "2026-10-16T00:02+02:00",
-      "comments": 96,
-      "substantiveComments": 92,
+      "comments": 97,
+      "substantiveComments": 93,
       "commenters": [
         {
           "username": "marzan",
@@ -3739,6 +3754,11 @@
         },
         {
           "username": "Robert Raks",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "Sanderka",
           "comments": 1,
           "substantiveComments": 1
         },
