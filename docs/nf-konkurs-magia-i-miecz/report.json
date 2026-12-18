@@ -2,28 +2,28 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-18T04:52:36+01:00",
+  "updatedAt": "2026-12-18T10:54:52+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1476,
-    "substantiveComments": 1334
+    "comments": 1483,
+    "substantiveComments": 1341
   },
   "users": [
     {
       "username": "Szafirowy Smok",
       "submittedStories": 1,
-      "comments": 152,
-      "substantiveComments": 132,
-      "ownStoryComments": 37,
+      "comments": 153,
+      "substantiveComments": 133,
+      "ownStoryComments": 38,
       "storiesCommented": 34
     },
     {
       "username": "marzan",
       "submittedStories": 1,
-      "comments": 141,
-      "substantiveComments": 137,
-      "ownStoryComments": 36,
+      "comments": 142,
+      "substantiveComments": 138,
+      "ownStoryComments": 37,
       "storiesCommented": 32
     },
     {
@@ -61,17 +61,17 @@
     {
       "username": "OneTwo",
       "submittedStories": 1,
-      "comments": 54,
-      "substantiveComments": 53,
-      "ownStoryComments": 17,
+      "comments": 55,
+      "substantiveComments": 54,
+      "ownStoryComments": 18,
       "storiesCommented": 33
     },
     {
       "username": "Bardjaskier",
       "submittedStories": 1,
-      "comments": 50,
-      "substantiveComments": 42,
-      "ownStoryComments": 37,
+      "comments": 51,
+      "substantiveComments": 43,
+      "ownStoryComments": 38,
       "storiesCommented": 7
     },
     {
@@ -83,20 +83,20 @@
       "storiesCommented": 20
     },
     {
+      "username": "Sanderka",
+      "submittedStories": 1,
+      "comments": 40,
+      "substantiveComments": 39,
+      "ownStoryComments": 12,
+      "storiesCommented": 22
+    },
+    {
       "username": "tlok303",
       "submittedStories": 1,
       "comments": 40,
       "substantiveComments": 38,
       "ownStoryComments": 23,
       "storiesCommented": 11
-    },
-    {
-      "username": "Sanderka",
-      "submittedStories": 1,
-      "comments": 37,
-      "substantiveComments": 36,
-      "ownStoryComments": 12,
-      "storiesCommented": 22
     },
     {
       "username": "melendur88",
@@ -2159,13 +2159,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35663",
       "author": "OneTwo",
       "publishedAt": "2026-11-06T18:58+01:00",
-      "comments": 62,
-      "substantiveComments": 56,
+      "comments": 63,
+      "substantiveComments": 57,
       "commenters": [
         {
           "username": "OneTwo",
-          "comments": 17,
-          "substantiveComments": 17
+          "comments": 18,
+          "substantiveComments": 18
         },
         {
           "username": "Szafirowy Smok",
@@ -3299,13 +3299,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35590",
       "author": "Szafirowy Smok",
       "publishedAt": "2026-10-16T05:33+02:00",
-      "comments": 89,
-      "substantiveComments": 81,
+      "comments": 91,
+      "substantiveComments": 83,
       "commenters": [
         {
           "username": "Szafirowy Smok",
-          "comments": 37,
-          "substantiveComments": 35
+          "comments": 38,
+          "substantiveComments": 36
         },
         {
           "username": "marzan",
@@ -3359,6 +3359,11 @@
         },
         {
           "username": "regulatorzy",
+          "comments": 2,
+          "substantiveComments": 2
+        },
+        {
+          "username": "Sanderka",
           "comments": 2,
           "substantiveComments": 2
         },
@@ -3443,11 +3448,6 @@
           "substantiveComments": 1
         },
         {
-          "username": "Sanderka",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
           "username": "SknerusMacKwacz",
           "comments": 1,
           "substantiveComments": 1
@@ -3469,13 +3469,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35647",
       "author": "Bardjaskier",
       "publishedAt": "2026-10-16T05:29+02:00",
-      "comments": 94,
-      "substantiveComments": 84,
+      "comments": 96,
+      "substantiveComments": 86,
       "commenters": [
         {
           "username": "Bardjaskier",
-          "comments": 37,
-          "substantiveComments": 31
+          "comments": 38,
+          "substantiveComments": 32
         },
         {
           "username": "bruce",
@@ -3524,6 +3524,11 @@
         },
         {
           "username": "Robert Raks",
+          "comments": 2,
+          "substantiveComments": 2
+        },
+        {
+          "username": "Sanderka",
           "comments": 2,
           "substantiveComments": 2
         },
@@ -3588,11 +3593,6 @@
           "substantiveComments": 1
         },
         {
-          "username": "Sanderka",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
           "username": "SknerusMacKwacz",
           "comments": 1,
           "substantiveComments": 1
@@ -3614,13 +3614,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35638",
       "author": "marzan",
       "publishedAt": "2026-10-16T00:02+02:00",
-      "comments": 97,
-      "substantiveComments": 93,
+      "comments": 99,
+      "substantiveComments": 95,
       "commenters": [
         {
           "username": "marzan",
-          "comments": 36,
-          "substantiveComments": 36
+          "comments": 37,
+          "substantiveComments": 37
         },
         {
           "username": "Szafirowy Smok",
@@ -3664,6 +3664,11 @@
         },
         {
           "username": "GalicyjskiZakapior",
+          "comments": 2,
+          "substantiveComments": 2
+        },
+        {
+          "username": "Sanderka",
           "comments": 2,
           "substantiveComments": 2
         },
@@ -3754,11 +3759,6 @@
         },
         {
           "username": "Robert Raks",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
-          "username": "Sanderka",
           "comments": 1,
           "substantiveComments": 1
         },
