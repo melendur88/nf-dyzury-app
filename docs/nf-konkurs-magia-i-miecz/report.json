@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-19T11:03:49+01:00",
+  "updatedAt": "2026-12-19T17:05:59+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1492,
-    "substantiveComments": 1350
+    "comments": 1493,
+    "substantiveComments": 1351
   },
   "users": [
     {
@@ -309,10 +309,10 @@
     {
       "username": "Ślimak Zagłady",
       "submittedStories": 0,
-      "comments": 10,
-      "substantiveComments": 10,
+      "comments": 11,
+      "substantiveComments": 11,
       "ownStoryComments": 0,
-      "storiesCommented": 7
+      "storiesCommented": 8
     },
     {
       "username": "freki",
@@ -2174,8 +2174,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35663",
       "author": "OneTwo",
       "publishedAt": "2026-11-06T18:58+01:00",
-      "comments": 65,
-      "substantiveComments": 59,
+      "comments": 66,
+      "substantiveComments": 60,
       "commenters": [
         {
           "username": "OneTwo",
@@ -2294,6 +2294,11 @@
         },
         {
           "username": "Zielony_Rycerz",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "Ślimak Zagłady",
           "comments": 1,
           "substantiveComments": 1
         }
