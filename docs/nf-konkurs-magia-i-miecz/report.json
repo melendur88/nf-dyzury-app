@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-19T17:05:59+01:00",
+  "updatedAt": "2026-12-19T23:08:16+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1493,
-    "substantiveComments": 1351
+    "comments": 1495,
+    "substantiveComments": 1353
   },
   "users": [
     {
@@ -37,10 +37,10 @@
     {
       "username": "Finkla",
       "submittedStories": 1,
-      "comments": 83,
-      "substantiveComments": 74,
+      "comments": 84,
+      "substantiveComments": 75,
       "ownStoryComments": 45,
-      "storiesCommented": 18
+      "storiesCommented": 19
     },
     {
       "username": "bruce",
@@ -331,20 +331,20 @@
       "storiesCommented": 3
     },
     {
+      "username": "Ambush",
+      "submittedStories": 0,
+      "comments": 8,
+      "substantiveComments": 8,
+      "ownStoryComments": 0,
+      "storiesCommented": 8
+    },
+    {
       "username": "Asant297",
       "submittedStories": 1,
       "comments": 7,
       "substantiveComments": 7,
       "ownStoryComments": 7,
       "storiesCommented": 1
-    },
-    {
-      "username": "Ambush",
-      "submittedStories": 0,
-      "comments": 7,
-      "substantiveComments": 7,
-      "ownStoryComments": 0,
-      "storiesCommented": 7
     },
     {
       "username": "mcharazka",
@@ -1429,8 +1429,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35752",
       "author": "Marszawa",
       "publishedAt": "2026-11-20T11:42+01:00",
-      "comments": 44,
-      "substantiveComments": 37,
+      "comments": 45,
+      "substantiveComments": 38,
       "commenters": [
         {
           "username": "Marszawa",
@@ -1466,6 +1466,11 @@
           "username": "regulatorzy",
           "comments": 2,
           "substantiveComments": 2
+        },
+        {
+          "username": "Ambush",
+          "comments": 1,
+          "substantiveComments": 1
         },
         {
           "username": "AP",
@@ -2174,8 +2179,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35663",
       "author": "OneTwo",
       "publishedAt": "2026-11-06T18:58+01:00",
-      "comments": 66,
-      "substantiveComments": 60,
+      "comments": 67,
+      "substantiveComments": 61,
       "commenters": [
         {
           "username": "OneTwo",
@@ -2244,6 +2249,11 @@
         },
         {
           "username": "CZARNA2",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "Finkla",
           "comments": 1,
           "substantiveComments": 1
         },
