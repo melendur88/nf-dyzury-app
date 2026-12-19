@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": "01.12.2026 - 31.12.2026",
   "commentsThrough": "12.01.2027",
-  "updatedAt": "2026-12-18T21:31:19+01:00",
+  "updatedAt": "2026-12-19T21:31:30+01:00",
   "results": [
     {
       "username": "Ambush",
@@ -10,10 +10,10 @@
         "poniedzialek"
       ],
       "eligible": 1,
-      "commented": 0,
+      "commented": 1,
       "ownStories": 0,
-      "percentage": 0.0,
-      "passed": false
+      "percentage": 100.0,
+      "passed": true
     },
     {
       "username": "beeeecki",
@@ -65,10 +65,10 @@
         "sroda",
         "sobota"
       ],
-      "eligible": 8,
-      "commented": 4,
+      "eligible": 9,
+      "commented": 7,
       "ownStories": 0,
-      "percentage": 50.0,
+      "percentage": 77.8,
       "passed": true
     },
     {
@@ -87,7 +87,7 @@
       "weekdays": [
         "czwartek"
       ],
-      "eligible": 2,
+      "eligible": 3,
       "commented": 0,
       "ownStories": 0,
       "percentage": 0.0,
@@ -98,8 +98,8 @@
       "weekdays": [
         "czwartek"
       ],
-      "eligible": 2,
-      "commented": 2,
+      "eligible": 3,
+      "commented": 3,
       "ownStories": 0,
       "percentage": 100.0,
       "passed": true
@@ -121,11 +121,11 @@
         "piatek",
         "sobota"
       ],
-      "eligible": 2,
+      "eligible": 3,
       "commented": 1,
       "ownStories": 0,
-      "percentage": 50.0,
-      "passed": true
+      "percentage": 33.3,
+      "passed": false
     },
     {
       "username": "Bardjaskier",
