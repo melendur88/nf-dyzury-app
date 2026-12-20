@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": "01.12.2026 - 31.12.2026",
   "commentsThrough": "12.01.2027",
-  "updatedAt": "2026-12-19T21:31:30+01:00",
+  "updatedAt": "2026-12-20T21:31:29+01:00",
   "results": [
     {
       "username": "Ambush",
@@ -66,9 +66,9 @@
         "sobota"
       ],
       "eligible": 9,
-      "commented": 7,
+      "commented": 8,
       "ownStories": 0,
-      "percentage": 77.8,
+      "percentage": 88.9,
       "passed": true
     },
     {
@@ -132,10 +132,10 @@
       "weekdays": [
         "niedziela"
       ],
-      "eligible": 5,
+      "eligible": 6,
       "commented": 5,
       "ownStories": 1,
-      "percentage": 100.0,
+      "percentage": 83.3,
       "passed": true
     },
     {
@@ -143,10 +143,10 @@
       "weekdays": [
         "niedziela"
       ],
-      "eligible": 6,
+      "eligible": 7,
       "commented": 6,
       "ownStories": 0,
-      "percentage": 100.0,
+      "percentage": 85.7,
       "passed": true
     }
   ]
