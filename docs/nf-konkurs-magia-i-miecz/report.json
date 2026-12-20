@@ -2,19 +2,19 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-20T05:10:26+01:00",
+  "updatedAt": "2026-12-20T11:12:45+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1495,
-    "substantiveComments": 1353
+    "comments": 1499,
+    "substantiveComments": 1357
   },
   "users": [
     {
       "username": "Szafirowy Smok",
       "submittedStories": 1,
-      "comments": 154,
-      "substantiveComments": 134,
+      "comments": 156,
+      "substantiveComments": 136,
       "ownStoryComments": 39,
       "storiesCommented": 34
     },
@@ -61,17 +61,17 @@
     {
       "username": "OneTwo",
       "submittedStories": 1,
-      "comments": 56,
-      "substantiveComments": 55,
-      "ownStoryComments": 19,
+      "comments": 57,
+      "substantiveComments": 56,
+      "ownStoryComments": 20,
       "storiesCommented": 33
     },
     {
       "username": "Bardjaskier",
       "submittedStories": 1,
-      "comments": 52,
-      "substantiveComments": 44,
-      "ownStoryComments": 39,
+      "comments": 53,
+      "substantiveComments": 45,
+      "ownStoryComments": 40,
       "storiesCommented": 7
     },
     {
@@ -2179,13 +2179,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35663",
       "author": "OneTwo",
       "publishedAt": "2026-11-06T18:58+01:00",
-      "comments": 67,
-      "substantiveComments": 61,
+      "comments": 68,
+      "substantiveComments": 62,
       "commenters": [
         {
           "username": "OneTwo",
-          "comments": 19,
-          "substantiveComments": 19
+          "comments": 20,
+          "substantiveComments": 20
         },
         {
           "username": "Szafirowy Smok",
@@ -3504,13 +3504,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35647",
       "author": "Bardjaskier",
       "publishedAt": "2026-10-16T05:29+02:00",
-      "comments": 97,
-      "substantiveComments": 87,
+      "comments": 100,
+      "substantiveComments": 90,
       "commenters": [
         {
           "username": "Bardjaskier",
-          "comments": 39,
-          "substantiveComments": 33
+          "comments": 40,
+          "substantiveComments": 34
         },
         {
           "username": "bruce",
@@ -3539,6 +3539,11 @@
         },
         {
           "username": "barniusz",
+          "comments": 3,
+          "substantiveComments": 3
+        },
+        {
+          "username": "Szafirowy Smok",
           "comments": 3,
           "substantiveComments": 3
         },
@@ -3629,11 +3634,6 @@
         },
         {
           "username": "SknerusMacKwacz",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
-          "username": "Szafirowy Smok",
           "comments": 1,
           "substantiveComments": 1
         },
