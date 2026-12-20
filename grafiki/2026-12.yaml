@@ -31,10 +31,6 @@ dyzurni:
 - name: MichaelBullfinch
   days:
   - pt
-- name: bruce
-  days:
-  - pt
-  - sob
 - name: Bardjaskier
   days:
   - nd
