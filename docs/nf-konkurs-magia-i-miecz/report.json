@@ -2,19 +2,19 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-20T11:12:45+01:00",
+  "updatedAt": "2026-12-20T17:14:58+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1499,
-    "substantiveComments": 1357
+    "comments": 1502,
+    "substantiveComments": 1360
   },
   "users": [
     {
       "username": "Szafirowy Smok",
       "submittedStories": 1,
-      "comments": 156,
-      "substantiveComments": 136,
+      "comments": 158,
+      "substantiveComments": 138,
       "ownStoryComments": 39,
       "storiesCommented": 34
     },
@@ -283,20 +283,20 @@
       "storiesCommented": 6
     },
     {
+      "username": "Karplona",
+      "submittedStories": 1,
+      "comments": 13,
+      "substantiveComments": 13,
+      "ownStoryComments": 10,
+      "storiesCommented": 4
+    },
+    {
       "username": "Sagitt",
       "submittedStories": 1,
       "comments": 13,
       "substantiveComments": 13,
       "ownStoryComments": 6,
       "storiesCommented": 7
-    },
-    {
-      "username": "Karplona",
-      "submittedStories": 1,
-      "comments": 12,
-      "substantiveComments": 12,
-      "ownStoryComments": 9,
-      "storiesCommented": 4
     },
     {
       "username": "Paweł_Sawicki",
@@ -899,13 +899,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 38,
-      "substantiveComments": 36,
+      "comments": 41,
+      "substantiveComments": 39,
       "commenters": [
         {
           "username": "Karplona",
-          "comments": 9,
-          "substantiveComments": 9
+          "comments": 10,
+          "substantiveComments": 10
         },
         {
           "username": "bruce",
@@ -915,6 +915,11 @@
         {
           "username": "regulatorzy",
           "comments": 5,
+          "substantiveComments": 4
+        },
+        {
+          "username": "Szafirowy Smok",
+          "comments": 4,
           "substantiveComments": 4
         },
         {
@@ -929,11 +934,6 @@
         },
         {
           "username": "JolkaK",
-          "comments": 2,
-          "substantiveComments": 2
-        },
-        {
-          "username": "Szafirowy Smok",
           "comments": 2,
           "substantiveComments": 2
         },
