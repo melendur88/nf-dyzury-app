@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-20T21:59:29+01:00",
+  "updatedAt": "2026-12-21T00:07:35+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1502,
-    "substantiveComments": 1360
+    "comments": 1503,
+    "substantiveComments": 1361
   },
   "users": [
     {
@@ -435,6 +435,14 @@
       "storiesCommented": 2
     },
     {
+      "username": "Młody pisarz",
+      "submittedStories": 0,
+      "comments": 2,
+      "substantiveComments": 2,
+      "ownStoryComments": 0,
+      "storiesCommented": 2
+    },
+    {
       "username": "Eldil",
       "submittedStories": 1,
       "comments": 1,
@@ -492,14 +500,6 @@
     },
     {
       "username": "maciekzolnowski",
-      "submittedStories": 0,
-      "comments": 1,
-      "substantiveComments": 1,
-      "ownStoryComments": 0,
-      "storiesCommented": 1
-    },
-    {
-      "username": "Młody pisarz",
       "submittedStories": 0,
       "comments": 1,
       "substantiveComments": 1,
@@ -1319,8 +1319,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35810",
       "author": "Finkla",
       "publishedAt": "2026-11-20T15:14+01:00",
-      "comments": 98,
-      "substantiveComments": 88,
+      "comments": 99,
+      "substantiveComments": 89,
       "commenters": [
         {
           "username": "Finkla",
@@ -1399,6 +1399,11 @@
         },
         {
           "username": "marzan",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "Młody pisarz",
           "comments": 1,
           "substantiveComments": 1
         },
