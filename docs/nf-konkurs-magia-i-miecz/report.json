@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-21T00:07:35+01:00",
+  "updatedAt": "2026-12-21T06:09:43+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1503,
-    "substantiveComments": 1361
+    "comments": 1505,
+    "substantiveComments": 1363
   },
   "users": [
     {
@@ -27,20 +27,20 @@
       "storiesCommented": 32
     },
     {
+      "username": "Finkla",
+      "submittedStories": 1,
+      "comments": 85,
+      "substantiveComments": 76,
+      "ownStoryComments": 46,
+      "storiesCommented": 19
+    },
+    {
       "username": "regulatorzy",
       "submittedStories": 0,
       "comments": 85,
       "substantiveComments": 75,
       "ownStoryComments": 0,
       "storiesCommented": 33
-    },
-    {
-      "username": "Finkla",
-      "submittedStories": 1,
-      "comments": 84,
-      "substantiveComments": 75,
-      "ownStoryComments": 45,
-      "storiesCommented": 19
     },
     {
       "username": "bruce",
@@ -275,20 +275,20 @@
       "storiesCommented": 1
     },
     {
+      "username": "Karplona",
+      "submittedStories": 1,
+      "comments": 14,
+      "substantiveComments": 14,
+      "ownStoryComments": 11,
+      "storiesCommented": 4
+    },
+    {
       "username": "CZARNA2",
       "submittedStories": 1,
       "comments": 13,
       "substantiveComments": 9,
       "ownStoryComments": 8,
       "storiesCommented": 6
-    },
-    {
-      "username": "Karplona",
-      "submittedStories": 1,
-      "comments": 13,
-      "substantiveComments": 13,
-      "ownStoryComments": 10,
-      "storiesCommented": 4
     },
     {
       "username": "Sagitt",
@@ -899,13 +899,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 41,
-      "substantiveComments": 39,
+      "comments": 42,
+      "substantiveComments": 40,
       "commenters": [
         {
           "username": "Karplona",
-          "comments": 10,
-          "substantiveComments": 10
+          "comments": 11,
+          "substantiveComments": 11
         },
         {
           "username": "bruce",
@@ -1319,13 +1319,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35810",
       "author": "Finkla",
       "publishedAt": "2026-11-20T15:14+01:00",
-      "comments": 99,
-      "substantiveComments": 89,
+      "comments": 100,
+      "substantiveComments": 90,
       "commenters": [
         {
           "username": "Finkla",
-          "comments": 45,
-          "substantiveComments": 40
+          "comments": 46,
+          "substantiveComments": 41
         },
         {
           "username": "bruce",
