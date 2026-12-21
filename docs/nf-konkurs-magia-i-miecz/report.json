@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-21T18:14:08+01:00",
+  "updatedAt": "2026-12-22T00:16:20+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1509,
-    "substantiveComments": 1367
+    "comments": 1510,
+    "substantiveComments": 1368
   },
   "users": [
     {
@@ -443,6 +443,14 @@
       "storiesCommented": 2
     },
     {
+      "username": "zygfryd89",
+      "submittedStories": 0,
+      "comments": 2,
+      "substantiveComments": 2,
+      "ownStoryComments": 0,
+      "storiesCommented": 2
+    },
+    {
       "username": "Eldil",
       "submittedStories": 1,
       "comments": 1,
@@ -540,14 +548,6 @@
     },
     {
       "username": "ZapałaPol",
-      "submittedStories": 0,
-      "comments": 1,
-      "substantiveComments": 1,
-      "ownStoryComments": 0,
-      "storiesCommented": 1
-    },
-    {
-      "username": "zygfryd89",
       "submittedStories": 0,
       "comments": 1,
       "substantiveComments": 1,
@@ -1444,8 +1444,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35752",
       "author": "Marszawa",
       "publishedAt": "2026-11-20T11:42+01:00",
-      "comments": 45,
-      "substantiveComments": 38,
+      "comments": 46,
+      "substantiveComments": 39,
       "commenters": [
         {
           "username": "Marszawa",
@@ -1549,6 +1549,11 @@
         },
         {
           "username": "Sanderka",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "zygfryd89",
           "comments": 1,
           "substantiveComments": 1
         },
