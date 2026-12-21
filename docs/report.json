@@ -2,25 +2,25 @@
   "month": "2026-12",
   "period": "01.12.2026 - 31.12.2026",
   "commentsThrough": "12.01.2027",
-  "updatedAt": "2026-12-20T21:31:29+01:00",
+  "updatedAt": "2026-12-21T21:31:35+01:00",
   "results": [
     {
       "username": "Ambush",
       "weekdays": [
         "poniedzialek"
       ],
-      "eligible": 1,
+      "eligible": 3,
       "commented": 1,
       "ownStories": 0,
-      "percentage": 100.0,
-      "passed": true
+      "percentage": 33.3,
+      "passed": false
     },
     {
       "username": "beeeecki",
       "weekdays": [
         "poniedzialek"
       ],
-      "eligible": 1,
+      "eligible": 3,
       "commented": 0,
       "ownStories": 0,
       "percentage": 0.0,
@@ -132,10 +132,10 @@
       "weekdays": [
         "niedziela"
       ],
-      "eligible": 6,
+      "eligible": 5,
       "commented": 5,
       "ownStories": 1,
-      "percentage": 83.3,
+      "percentage": 100.0,
       "passed": true
     },
     {
@@ -143,10 +143,10 @@
       "weekdays": [
         "niedziela"
       ],
-      "eligible": 7,
+      "eligible": 6,
       "commented": 6,
       "ownStories": 0,
-      "percentage": 85.7,
+      "percentage": 100.0,
       "passed": true
     }
   ]
