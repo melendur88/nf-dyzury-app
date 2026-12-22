@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-22T06:18:32+01:00",
+  "updatedAt": "2026-12-22T12:20:51+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1510,
-    "substantiveComments": 1368
+    "comments": 1511,
+    "substantiveComments": 1369
   },
   "users": [
     {
@@ -155,6 +155,14 @@
       "storiesCommented": 2
     },
     {
+      "username": "JolkaK",
+      "submittedStories": 1,
+      "comments": 25,
+      "substantiveComments": 25,
+      "ownStoryComments": 14,
+      "storiesCommented": 10
+    },
+    {
       "username": "mitr",
       "submittedStories": 1,
       "comments": 25,
@@ -169,14 +177,6 @@
       "substantiveComments": 25,
       "ownStoryComments": 0,
       "storiesCommented": 12
-    },
-    {
-      "username": "JolkaK",
-      "submittedStories": 1,
-      "comments": 24,
-      "substantiveComments": 24,
-      "ownStoryComments": 14,
-      "storiesCommented": 9
     },
     {
       "username": "Storm",
@@ -1444,8 +1444,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35752",
       "author": "Marszawa",
       "publishedAt": "2026-11-20T11:42+01:00",
-      "comments": 46,
-      "substantiveComments": 39,
+      "comments": 47,
+      "substantiveComments": 40,
       "commenters": [
         {
           "username": "Marszawa",
@@ -1519,6 +1519,11 @@
         },
         {
           "username": "Hesket",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "JolkaK",
           "comments": 1,
           "substantiveComments": 1
         },
