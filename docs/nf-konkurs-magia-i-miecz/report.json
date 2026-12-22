@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-22T12:20:51+01:00",
+  "updatedAt": "2026-12-22T18:23:09+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1511,
-    "substantiveComments": 1369
+    "comments": 1513,
+    "substantiveComments": 1371
   },
   "users": [
     {
@@ -107,20 +107,20 @@
       "storiesCommented": 23
     },
     {
+      "username": "ac",
+      "submittedStories": 1,
+      "comments": 33,
+      "substantiveComments": 32,
+      "ownStoryComments": 10,
+      "storiesCommented": 18
+    },
+    {
       "username": "Marszawa",
       "submittedStories": 1,
       "comments": 33,
       "substantiveComments": 31,
       "ownStoryComments": 16,
       "storiesCommented": 14
-    },
-    {
-      "username": "ac",
-      "submittedStories": 1,
-      "comments": 32,
-      "substantiveComments": 31,
-      "ownStoryComments": 10,
-      "storiesCommented": 17
     },
     {
       "username": "GalicyjskiZakapior",
@@ -309,8 +309,8 @@
     {
       "username": "Ślimak Zagłady",
       "submittedStories": 0,
-      "comments": 11,
-      "substantiveComments": 11,
+      "comments": 12,
+      "substantiveComments": 12,
       "ownStoryComments": 0,
       "storiesCommented": 8
     },
@@ -904,8 +904,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35852",
       "author": "Karplona",
       "publishedAt": "2026-11-30T18:24+01:00",
-      "comments": 43,
-      "substantiveComments": 41,
+      "comments": 44,
+      "substantiveComments": 42,
       "commenters": [
         {
           "username": "Karplona",
@@ -939,6 +939,11 @@
         },
         {
           "username": "JolkaK",
+          "comments": 2,
+          "substantiveComments": 2
+        },
+        {
+          "username": "Ślimak Zagłady",
           "comments": 2,
           "substantiveComments": 2
         },
@@ -984,11 +989,6 @@
         },
         {
           "username": "tylkoniebarbara",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
-          "username": "Ślimak Zagłady",
           "comments": 1,
           "substantiveComments": 1
         }
@@ -1444,8 +1444,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35752",
       "author": "Marszawa",
       "publishedAt": "2026-11-20T11:42+01:00",
-      "comments": 47,
-      "substantiveComments": 40,
+      "comments": 48,
+      "substantiveComments": 41,
       "commenters": [
         {
           "username": "Marszawa",
@@ -1481,6 +1481,11 @@
           "username": "regulatorzy",
           "comments": 2,
           "substantiveComments": 2
+        },
+        {
+          "username": "ac",
+          "comments": 1,
+          "substantiveComments": 1
         },
         {
           "username": "Ambush",
