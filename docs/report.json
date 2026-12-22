@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": "01.12.2026 - 31.12.2026",
   "commentsThrough": "12.01.2027",
-  "updatedAt": "2026-12-21T21:31:35+01:00",
+  "updatedAt": "2026-12-22T21:31:38+01:00",
   "results": [
     {
       "username": "Ambush",
@@ -31,7 +31,7 @@
       "weekdays": [
         "wtorek"
       ],
-      "eligible": 4,
+      "eligible": 7,
       "commented": 0,
       "ownStories": 0,
       "percentage": 0.0,
@@ -42,22 +42,22 @@
       "weekdays": [
         "wtorek"
       ],
-      "eligible": 4,
+      "eligible": 7,
       "commented": 2,
       "ownStories": 0,
-      "percentage": 50.0,
-      "passed": true
+      "percentage": 28.6,
+      "passed": false
     },
     {
       "username": "ManeTekelFares",
       "weekdays": [
         "wtorek"
       ],
-      "eligible": 4,
+      "eligible": 7,
       "commented": 2,
       "ownStories": 0,
-      "percentage": 50.0,
-      "passed": true
+      "percentage": 28.6,
+      "passed": false
     },
     {
       "username": "regulatorzy",
