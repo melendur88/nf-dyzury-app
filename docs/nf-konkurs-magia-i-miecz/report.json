@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-22T18:23:09+01:00",
+  "updatedAt": "2026-12-23T00:25:20+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1513,
-    "substantiveComments": 1371
+    "comments": 1517,
+    "substantiveComments": 1375
   },
   "users": [
     {
@@ -53,10 +53,10 @@
     {
       "username": "beeeecki",
       "submittedStories": 1,
-      "comments": 62,
-      "substantiveComments": 59,
-      "ownStoryComments": 35,
-      "storiesCommented": 14
+      "comments": 65,
+      "substantiveComments": 62,
+      "ownStoryComments": 36,
+      "storiesCommented": 15
     },
     {
       "username": "OneTwo",
@@ -85,9 +85,9 @@
     {
       "username": "Sanderka",
       "submittedStories": 1,
-      "comments": 41,
-      "substantiveComments": 40,
-      "ownStoryComments": 12,
+      "comments": 42,
+      "substantiveComments": 41,
+      "ownStoryComments": 13,
       "storiesCommented": 22
     },
     {
@@ -1249,13 +1249,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35825",
       "author": "Sanderka",
       "publishedAt": "2026-11-21T21:35+01:00",
-      "comments": 35,
-      "substantiveComments": 32,
+      "comments": 38,
+      "substantiveComments": 35,
       "commenters": [
         {
           "username": "Sanderka",
-          "comments": 12,
-          "substantiveComments": 11
+          "comments": 13,
+          "substantiveComments": 12
         },
         {
           "username": "marzan",
@@ -1271,6 +1271,11 @@
           "username": "Szafirowy Smok",
           "comments": 3,
           "substantiveComments": 3
+        },
+        {
+          "username": "beeeecki",
+          "comments": 2,
+          "substantiveComments": 2
         },
         {
           "username": "bruce",
@@ -2819,13 +2824,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35651",
       "author": "beeeecki",
       "publishedAt": "2026-10-23T14:21+02:00",
-      "comments": 102,
-      "substantiveComments": 95,
+      "comments": 103,
+      "substantiveComments": 96,
       "commenters": [
         {
           "username": "beeeecki",
-          "comments": 35,
-          "substantiveComments": 34
+          "comments": 36,
+          "substantiveComments": 35
         },
         {
           "username": "Finkla",
