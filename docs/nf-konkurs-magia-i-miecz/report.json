@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-23T06:27:32+01:00",
+  "updatedAt": "2026-12-23T12:29:44+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1518,
-    "substantiveComments": 1376
+    "comments": 1519,
+    "substantiveComments": 1377
   },
   "users": [
     {
@@ -75,20 +75,20 @@
       "storiesCommented": 7
     },
     {
+      "username": "Sanderka",
+      "submittedStories": 1,
+      "comments": 43,
+      "substantiveComments": 42,
+      "ownStoryComments": 14,
+      "storiesCommented": 22
+    },
+    {
       "username": "barniusz",
       "submittedStories": 1,
       "comments": 42,
       "substantiveComments": 39,
       "ownStoryComments": 11,
       "storiesCommented": 20
-    },
-    {
-      "username": "Sanderka",
-      "submittedStories": 1,
-      "comments": 42,
-      "substantiveComments": 41,
-      "ownStoryComments": 13,
-      "storiesCommented": 22
     },
     {
       "username": "tlok303",
@@ -1249,13 +1249,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35825",
       "author": "Sanderka",
       "publishedAt": "2026-11-21T21:35+01:00",
-      "comments": 38,
-      "substantiveComments": 35,
+      "comments": 39,
+      "substantiveComments": 36,
       "commenters": [
         {
           "username": "Sanderka",
-          "comments": 13,
-          "substantiveComments": 12
+          "comments": 14,
+          "substantiveComments": 13
         },
         {
           "username": "marzan",
