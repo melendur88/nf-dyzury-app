@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": "01.12.2026 - 31.12.2026",
   "commentsThrough": "12.01.2027",
-  "updatedAt": "2026-12-22T21:31:38+01:00",
+  "updatedAt": "2026-12-23T21:31:47+01:00",
   "results": [
     {
       "username": "Ambush",
@@ -31,7 +31,7 @@
       "weekdays": [
         "wtorek"
       ],
-      "eligible": 7,
+      "eligible": 8,
       "commented": 0,
       "ownStories": 0,
       "percentage": 0.0,
@@ -42,10 +42,10 @@
       "weekdays": [
         "wtorek"
       ],
-      "eligible": 7,
+      "eligible": 8,
       "commented": 2,
       "ownStories": 0,
-      "percentage": 28.6,
+      "percentage": 25.0,
       "passed": false
     },
     {
@@ -53,10 +53,10 @@
       "weekdays": [
         "wtorek"
       ],
-      "eligible": 7,
+      "eligible": 8,
       "commented": 2,
       "ownStories": 0,
-      "percentage": 28.6,
+      "percentage": 25.0,
       "passed": false
     },
     {
@@ -65,10 +65,10 @@
         "sroda",
         "sobota"
       ],
-      "eligible": 9,
+      "eligible": 10,
       "commented": 8,
       "ownStories": 0,
-      "percentage": 88.9,
+      "percentage": 80.0,
       "passed": true
     },
     {
@@ -76,10 +76,10 @@
       "weekdays": [
         "sroda"
       ],
-      "eligible": 8,
+      "eligible": 9,
       "commented": 7,
       "ownStories": 0,
-      "percentage": 87.5,
+      "percentage": 77.8,
       "passed": true
     },
     {
