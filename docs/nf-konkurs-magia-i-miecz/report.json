@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-23T18:31:55+01:00",
+  "updatedAt": "2026-12-23T21:40:55+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1520,
-    "substantiveComments": 1378
+    "comments": 1521,
+    "substantiveComments": 1379
   },
   "users": [
     {
@@ -61,9 +61,9 @@
     {
       "username": "OneTwo",
       "submittedStories": 1,
-      "comments": 57,
-      "substantiveComments": 56,
-      "ownStoryComments": 20,
+      "comments": 58,
+      "substantiveComments": 57,
+      "ownStoryComments": 21,
       "storiesCommented": 33
     },
     {
@@ -2219,13 +2219,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35663",
       "author": "OneTwo",
       "publishedAt": "2026-11-06T18:58+01:00",
-      "comments": 69,
-      "substantiveComments": 63,
+      "comments": 70,
+      "substantiveComments": 64,
       "commenters": [
         {
           "username": "OneTwo",
-          "comments": 20,
-          "substantiveComments": 20
+          "comments": 21,
+          "substantiveComments": 21
         },
         {
           "username": "Szafirowy Smok",
