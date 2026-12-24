@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": "01.12.2026 - 31.12.2026",
   "commentsThrough": "12.01.2027",
-  "updatedAt": "2026-12-23T21:31:47+01:00",
+  "updatedAt": "2026-12-24T21:31:49+01:00",
   "results": [
     {
       "username": "Ambush",
@@ -54,10 +54,10 @@
         "wtorek"
       ],
       "eligible": 8,
-      "commented": 2,
+      "commented": 4,
       "ownStories": 0,
-      "percentage": 25.0,
-      "passed": false
+      "percentage": 50.0,
+      "passed": true
     },
     {
       "username": "regulatorzy",
@@ -77,9 +77,9 @@
         "sroda"
       ],
       "eligible": 9,
-      "commented": 7,
+      "commented": 8,
       "ownStories": 0,
-      "percentage": 77.8,
+      "percentage": 88.9,
       "passed": true
     },
     {
@@ -87,7 +87,7 @@
       "weekdays": [
         "czwartek"
       ],
-      "eligible": 3,
+      "eligible": 5,
       "commented": 0,
       "ownStories": 0,
       "percentage": 0.0,
@@ -98,10 +98,10 @@
       "weekdays": [
         "czwartek"
       ],
-      "eligible": 3,
+      "eligible": 5,
       "commented": 3,
       "ownStories": 0,
-      "percentage": 100.0,
+      "percentage": 60.0,
       "passed": true
     },
     {
