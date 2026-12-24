@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-24T09:45:25+01:00",
+  "updatedAt": "2026-12-24T15:47:36+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1523,
-    "substantiveComments": 1381
+    "comments": 1525,
+    "substantiveComments": 1382
   },
   "users": [
     {
@@ -61,9 +61,9 @@
     {
       "username": "OneTwo",
       "submittedStories": 1,
-      "comments": 58,
-      "substantiveComments": 57,
-      "ownStoryComments": 21,
+      "comments": 59,
+      "substantiveComments": 58,
+      "ownStoryComments": 22,
       "storiesCommented": 33
     },
     {
@@ -317,7 +317,7 @@
     {
       "username": "ManeTekelFares",
       "submittedStories": 1,
-      "comments": 9,
+      "comments": 10,
       "substantiveComments": 9,
       "ownStoryComments": 6,
       "storiesCommented": 4
@@ -2224,13 +2224,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35663",
       "author": "OneTwo",
       "publishedAt": "2026-11-06T18:58+01:00",
-      "comments": 71,
-      "substantiveComments": 65,
+      "comments": 73,
+      "substantiveComments": 66,
       "commenters": [
         {
           "username": "OneTwo",
-          "comments": 21,
-          "substantiveComments": 21
+          "comments": 22,
+          "substantiveComments": 22
         },
         {
           "username": "Szafirowy Smok",
@@ -2278,6 +2278,11 @@
           "substantiveComments": 2
         },
         {
+          "username": "ManeTekelFares",
+          "comments": 2,
+          "substantiveComments": 1
+        },
+        {
           "username": "MichaelBullfinch",
           "comments": 2,
           "substantiveComments": 2
@@ -2319,11 +2324,6 @@
         },
         {
           "username": "Login1",
-          "comments": 1,
-          "substantiveComments": 1
-        },
-        {
-          "username": "ManeTekelFares",
           "comments": 1,
           "substantiveComments": 1
         },
