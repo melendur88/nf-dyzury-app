@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-23T21:40:55+01:00",
+  "updatedAt": "2026-12-24T03:43:06+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1521,
-    "substantiveComments": 1379
+    "comments": 1522,
+    "substantiveComments": 1380
   },
   "users": [
     {
@@ -211,15 +211,15 @@
       "storiesCommented": 12
     },
     {
-      "username": "dawidiq150",
+      "username": "jonaszf",
       "submittedStories": 1,
-      "comments": 19,
-      "substantiveComments": 18,
+      "comments": 20,
+      "substantiveComments": 19,
       "ownStoryComments": 9,
-      "storiesCommented": 9
+      "storiesCommented": 10
     },
     {
-      "username": "jonaszf",
+      "username": "dawidiq150",
       "submittedStories": 1,
       "comments": 19,
       "substantiveComments": 18,
@@ -1204,8 +1204,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35832",
       "author": "mcharazka",
       "publishedAt": "2026-11-26T22:50+01:00",
-      "comments": 23,
-      "substantiveComments": 18,
+      "comments": 24,
+      "substantiveComments": 19,
       "commenters": [
         {
           "username": "mcharazka",
@@ -1234,6 +1234,11 @@
         },
         {
           "username": "Hesket",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "jonaszf",
           "comments": 1,
           "substantiveComments": 1
         },
