@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-24T03:43:06+01:00",
+  "updatedAt": "2026-12-24T09:45:25+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1522,
-    "substantiveComments": 1380
+    "comments": 1523,
+    "substantiveComments": 1381
   },
   "users": [
     {
@@ -315,20 +315,20 @@
       "storiesCommented": 8
     },
     {
+      "username": "ManeTekelFares",
+      "submittedStories": 1,
+      "comments": 9,
+      "substantiveComments": 9,
+      "ownStoryComments": 6,
+      "storiesCommented": 4
+    },
+    {
       "username": "freki",
       "submittedStories": 0,
       "comments": 9,
       "substantiveComments": 9,
       "ownStoryComments": 0,
       "storiesCommented": 7
-    },
-    {
-      "username": "ManeTekelFares",
-      "submittedStories": 1,
-      "comments": 8,
-      "substantiveComments": 8,
-      "ownStoryComments": 6,
-      "storiesCommented": 3
     },
     {
       "username": "Ambush",
@@ -2224,8 +2224,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35663",
       "author": "OneTwo",
       "publishedAt": "2026-11-06T18:58+01:00",
-      "comments": 70,
-      "substantiveComments": 64,
+      "comments": 71,
+      "substantiveComments": 65,
       "commenters": [
         {
           "username": "OneTwo",
@@ -2319,6 +2319,11 @@
         },
         {
           "username": "Login1",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "ManeTekelFares",
           "comments": 1,
           "substantiveComments": 1
         },
