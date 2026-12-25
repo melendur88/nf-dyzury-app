@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": "01.12.2026 - 31.12.2026",
   "commentsThrough": "12.01.2027",
-  "updatedAt": "2026-12-24T21:31:49+01:00",
+  "updatedAt": "2026-12-25T21:31:57+01:00",
   "results": [
     {
       "username": "Ambush",
@@ -77,9 +77,9 @@
         "sroda"
       ],
       "eligible": 9,
-      "commented": 8,
+      "commented": 9,
       "ownStories": 0,
-      "percentage": 88.9,
+      "percentage": 100.0,
       "passed": true
     },
     {
@@ -109,7 +109,7 @@
       "weekdays": [
         "piatek"
       ],
-      "eligible": 2,
+      "eligible": 4,
       "commented": 0,
       "ownStories": 0,
       "percentage": 0.0,
@@ -121,10 +121,10 @@
         "piatek",
         "sobota"
       ],
-      "eligible": 3,
+      "eligible": 5,
       "commented": 1,
       "ownStories": 0,
-      "percentage": 33.3,
+      "percentage": 20.0,
       "passed": false
     },
     {
