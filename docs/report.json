@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": "01.12.2026 - 31.12.2026",
   "commentsThrough": "12.01.2027",
-  "updatedAt": "2026-12-26T21:32:11+01:00",
+  "updatedAt": "2026-12-27T21:32:14+01:00",
   "results": [
     {
       "username": "Ambush",
@@ -65,10 +65,10 @@
         "sroda",
         "sobota"
       ],
-      "eligible": 13,
+      "eligible": 12,
       "commented": 9,
       "ownStories": 0,
-      "percentage": 69.2,
+      "percentage": 75.0,
       "passed": true
     },
     {
@@ -99,9 +99,9 @@
         "czwartek"
       ],
       "eligible": 5,
-      "commented": 3,
+      "commented": 5,
       "ownStories": 0,
-      "percentage": 60.0,
+      "percentage": 100.0,
       "passed": true
     },
     {
@@ -121,10 +121,10 @@
         "piatek",
         "sobota"
       ],
-      "eligible": 8,
+      "eligible": 7,
       "commented": 1,
       "ownStories": 0,
-      "percentage": 12.5,
+      "percentage": 14.3,
       "passed": false
     },
     {
@@ -132,10 +132,10 @@
       "weekdays": [
         "niedziela"
       ],
-      "eligible": 5,
+      "eligible": 8,
       "commented": 5,
       "ownStories": 1,
-      "percentage": 100.0,
+      "percentage": 62.5,
       "passed": true
     },
     {
@@ -143,10 +143,10 @@
       "weekdays": [
         "niedziela"
       ],
-      "eligible": 6,
-      "commented": 6,
+      "eligible": 9,
+      "commented": 7,
       "ownStories": 0,
-      "percentage": 100.0,
+      "percentage": 77.8,
       "passed": true
     }
   ]
