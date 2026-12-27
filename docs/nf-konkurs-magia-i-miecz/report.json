@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-26T22:07:42+01:00",
+  "updatedAt": "2026-12-27T04:09:55+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1525,
-    "substantiveComments": 1382
+    "comments": 1526,
+    "substantiveComments": 1383
   },
   "users": [
     {
@@ -147,6 +147,14 @@
       "storiesCommented": 23
     },
     {
+      "username": "mitr",
+      "submittedStories": 1,
+      "comments": 26,
+      "substantiveComments": 26,
+      "ownStoryComments": 12,
+      "storiesCommented": 8
+    },
+    {
       "username": "HollyHell91",
       "submittedStories": 1,
       "comments": 25,
@@ -161,14 +169,6 @@
       "substantiveComments": 25,
       "ownStoryComments": 14,
       "storiesCommented": 10
-    },
-    {
-      "username": "mitr",
-      "submittedStories": 1,
-      "comments": 25,
-      "substantiveComments": 25,
-      "ownStoryComments": 12,
-      "storiesCommented": 8
     },
     {
       "username": "Zielony_Rycerz",
@@ -854,8 +854,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35853",
       "author": "ac",
       "publishedAt": "2026-11-30T20:59+01:00",
-      "comments": 26,
-      "substantiveComments": 24,
+      "comments": 27,
+      "substantiveComments": 25,
       "commenters": [
         {
           "username": "ac",
@@ -864,6 +864,11 @@
         },
         {
           "username": "beeeecki",
+          "comments": 3,
+          "substantiveComments": 3
+        },
+        {
+          "username": "mitr",
           "comments": 3,
           "substantiveComments": 3
         },
@@ -884,11 +889,6 @@
         },
         {
           "username": "marzan",
-          "comments": 2,
-          "substantiveComments": 2
-        },
-        {
-          "username": "mitr",
           "comments": 2,
           "substantiveComments": 2
         },
