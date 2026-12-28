@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-28T10:21:31+01:00",
+  "updatedAt": "2026-12-28T16:23:50+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1526,
-    "substantiveComments": 1383
+    "comments": 1528,
+    "substantiveComments": 1385
   },
   "users": [
     {
@@ -99,20 +99,20 @@
       "storiesCommented": 11
     },
     {
+      "username": "ac",
+      "submittedStories": 1,
+      "comments": 35,
+      "substantiveComments": 34,
+      "ownStoryComments": 10,
+      "storiesCommented": 20
+    },
+    {
       "username": "melendur88",
       "submittedStories": 1,
       "comments": 34,
       "substantiveComments": 12,
       "ownStoryComments": 9,
       "storiesCommented": 23
-    },
-    {
-      "username": "ac",
-      "submittedStories": 1,
-      "comments": 33,
-      "substantiveComments": 32,
-      "ownStoryComments": 10,
-      "storiesCommented": 18
     },
     {
       "username": "Marszawa",
@@ -1144,8 +1144,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35783",
       "author": "AP",
       "publishedAt": "2026-11-27T10:17+01:00",
-      "comments": 29,
-      "substantiveComments": 23,
+      "comments": 30,
+      "substantiveComments": 24,
       "commenters": [
         {
           "username": "AP",
@@ -1171,6 +1171,11 @@
           "username": "Finkla",
           "comments": 2,
           "substantiveComments": 2
+        },
+        {
+          "username": "ac",
+          "comments": 1,
+          "substantiveComments": 1
         },
         {
           "username": "Hesket",
@@ -1674,8 +1679,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35552",
       "author": "Unfall",
       "publishedAt": "2026-11-16T23:00+01:00",
-      "comments": 28,
-      "substantiveComments": 24,
+      "comments": 29,
+      "substantiveComments": 25,
       "commenters": [
         {
           "username": "Unfall",
@@ -1696,6 +1701,11 @@
           "username": "regulatorzy",
           "comments": 2,
           "substantiveComments": 2
+        },
+        {
+          "username": "ac",
+          "comments": 1,
+          "substantiveComments": 1
         },
         {
           "username": "Anet",
