@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2026-12-28T16:23:50+01:00",
+  "updatedAt": "2026-12-28T22:26:04+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1528,
-    "substantiveComments": 1385
+    "comments": 1529,
+    "substantiveComments": 1386
   },
   "users": [
     {
@@ -171,20 +171,20 @@
       "storiesCommented": 10
     },
     {
+      "username": "Storm",
+      "submittedStories": 1,
+      "comments": 25,
+      "substantiveComments": 24,
+      "ownStoryComments": 14,
+      "storiesCommented": 11
+    },
+    {
       "username": "Zielony_Rycerz",
       "submittedStories": 0,
       "comments": 25,
       "substantiveComments": 25,
       "ownStoryComments": 0,
       "storiesCommented": 12
-    },
-    {
-      "username": "Storm",
-      "submittedStories": 1,
-      "comments": 24,
-      "substantiveComments": 23,
-      "ownStoryComments": 13,
-      "storiesCommented": 11
     },
     {
       "username": "Darkside",
@@ -3119,13 +3119,13 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35562",
       "author": "Storm",
       "publishedAt": "2026-10-18T16:46+02:00",
-      "comments": 42,
-      "substantiveComments": 36,
+      "comments": 43,
+      "substantiveComments": 37,
       "commenters": [
         {
           "username": "Storm",
-          "comments": 13,
-          "substantiveComments": 12
+          "comments": 14,
+          "substantiveComments": 13
         },
         {
           "username": "bruce",
