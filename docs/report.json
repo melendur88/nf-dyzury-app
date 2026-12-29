@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": "01.12.2026 - 31.12.2026",
   "commentsThrough": "12.01.2027",
-  "updatedAt": "2026-12-28T21:32:24+01:00",
+  "updatedAt": "2026-12-29T21:32:22+01:00",
   "results": [
     {
       "username": "Ambush",
@@ -31,7 +31,7 @@
       "weekdays": [
         "wtorek"
       ],
-      "eligible": 8,
+      "eligible": 9,
       "commented": 0,
       "ownStories": 0,
       "percentage": 0.0,
@@ -42,10 +42,10 @@
       "weekdays": [
         "wtorek"
       ],
-      "eligible": 8,
+      "eligible": 9,
       "commented": 2,
       "ownStories": 0,
-      "percentage": 25.0,
+      "percentage": 22.2,
       "passed": false
     },
     {
@@ -53,11 +53,11 @@
       "weekdays": [
         "wtorek"
       ],
-      "eligible": 8,
+      "eligible": 9,
       "commented": 4,
       "ownStories": 0,
-      "percentage": 50.0,
-      "passed": true
+      "percentage": 44.4,
+      "passed": false
     },
     {
       "username": "regulatorzy",
@@ -66,9 +66,9 @@
         "sobota"
       ],
       "eligible": 12,
-      "commented": 10,
+      "commented": 11,
       "ownStories": 0,
-      "percentage": 83.3,
+      "percentage": 91.7,
       "passed": true
     },
     {
@@ -132,10 +132,10 @@
       "weekdays": [
         "niedziela"
       ],
-      "eligible": 8,
+      "eligible": 7,
       "commented": 5,
       "ownStories": 1,
-      "percentage": 62.5,
+      "percentage": 71.4,
       "passed": true
     },
     {
@@ -143,10 +143,10 @@
       "weekdays": [
         "niedziela"
       ],
-      "eligible": 9,
+      "eligible": 8,
       "commented": 8,
       "ownStories": 0,
-      "percentage": 88.9,
+      "percentage": 100.0,
       "passed": true
     }
   ]
