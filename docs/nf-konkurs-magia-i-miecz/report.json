@@ -2,12 +2,12 @@
   "contest": "Magia, miecz i przygoda",
   "contestId": 220,
   "since": "2026-09-27",
-  "updatedAt": "2027-01-01T17:00:40+01:00",
+  "updatedAt": "2027-01-01T23:02:55+01:00",
   "summary": {
     "stories": 34,
     "authors": 34,
-    "comments": 1531,
-    "substantiveComments": 1388
+    "comments": 1532,
+    "substantiveComments": 1389
   },
   "users": [
     {
@@ -379,6 +379,14 @@
       "storiesCommented": 1
     },
     {
+      "username": "zygfryd89",
+      "submittedStories": 0,
+      "comments": 5,
+      "substantiveComments": 5,
+      "ownStoryComments": 0,
+      "storiesCommented": 5
+    },
+    {
       "username": "Lolainchaos",
       "submittedStories": 1,
       "comments": 4,
@@ -409,14 +417,6 @@
       "substantiveComments": 4,
       "ownStoryComments": 0,
       "storiesCommented": 3
-    },
-    {
-      "username": "zygfryd89",
-      "submittedStories": 0,
-      "comments": 4,
-      "substantiveComments": 4,
-      "ownStoryComments": 0,
-      "storiesCommented": 4
     },
     {
       "username": "Grzesiek_W",
@@ -569,8 +569,8 @@
       "url": "https://www.fantastyka.pl/opowiadania/pokaz/35857",
       "author": "Eldil",
       "publishedAt": "2026-12-01T01:18+01:00",
-      "comments": 11,
-      "substantiveComments": 11,
+      "comments": 12,
+      "substantiveComments": 12,
       "commenters": [
         {
           "username": "ac",
@@ -624,6 +624,11 @@
         },
         {
           "username": "Szafirowy Smok",
+          "comments": 1,
+          "substantiveComments": 1
+        },
+        {
+          "username": "zygfryd89",
           "comments": 1,
           "substantiveComments": 1
         }
